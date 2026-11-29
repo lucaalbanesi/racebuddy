@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "contenuti": [
   {
    "id": "a26980dbfa0d",
@@ -21,6 +21,20 @@
    ]
   },
   {
+   "id": "ca4bf1632d28",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Stian Angermund si ritira: tra il doppio mondiale e il controverso caso di doping",
+   "estratto": "L'atleta norvegese, al centro anche di un discusso caso di doping negli scorsi anni, ha annunciato il ritiro da atleta élite sui propri canali social",
+   "link": "https://www.runnersworld.com/it/news/a74553371/ritiro-stian-angermund/",
+   "data": "2026-11-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cd5422a0-9865-4692-94c9-7b30792b41c3.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "53b35c58cf8d",
    "tipo": "articolo",
    "fonte": "Garmin Blog Italia",
@@ -38,6 +52,45 @@
    "fasi": [
     "costruzione"
    ]
+  },
+  {
+   "id": "4c700480d827",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Perché d’inverno cala la sete e come bere abbastanza con il freddo",
+   "estratto": "Il freddo spegne la spia della riserva mentre il serbatoio continua a scendere: perché d’inverno bevi meno e come regolarsi. Con il freddo i vasi della pelle si restringono e il…",
+   "link": "https://runlovers.it/2026/sete-inverno-bere-meno-freddo/",
+   "data": "2026-11-28",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/08-202611281235-Sete-W-Unsolash-Jisu-Han.jpg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "rifornimento",
+    "alimentazione",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "f428f1d3fab4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare di trail running da correre in Italia a dicembre 2026",
+   "estratto": "Dalla montagna al mare, passando per colline e laghi: ecco le gare da non perdere per correre nella natura anche a dicembre",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74486991/gare-trail-running-italia-dicembre-2026/",
+   "data": "2026-11-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/91a07546-6cfd-45da-a6ad-2c839a26cc6b.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "ea5c7f8cc058",
@@ -80,6 +133,31 @@
     "si_parte",
     "costruzione",
     "picco"
+   ]
+  },
+  {
+   "id": "c3c764904cb4",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il ritiro a metà gara e la scelta che nessuno applaude",
+   "estratto": "Fermarsi a metà gara con le gambe ancora capaci di spingere: il silenzio del pullman dei ritirati e il peso della scelta. Il ritiro scelto avviene mentre le gambe potrebbero…",
+   "link": "https://runlovers.it/2026/ritiro-meta-gara-scelta-fermarsi/",
+   "data": "2026-11-28",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/09-202611281730-Ritiro-L-Unsplash-Vinicius-de-Paula.jpg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "rifornimento",
+    "allenamento",
+    "gara",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
    ]
   },
   {
