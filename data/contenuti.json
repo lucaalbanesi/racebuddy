@@ -2,6 +2,185 @@
  "aggiornato": "2026-11-29",
  "contenuti": [
   {
+   "id": "3010b2f8ac88",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Zaki Yassine e Francesca Palomba vincono a Pomigliano per Telethon",
+   "estratto": "681 arrivati alla quarta edizione della 10 km: l’atleta dell’International Security Service precede Kadiri Yahya di appena due secondi, mentre Francesca Palomba firma il successo…",
+   "link": "https://podisti.net/zaki-yassine-e-francesca-palomba-vincono-a-pomigliano-per-telethon/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Screenshot_2026-11-29-11-09-57-065_com.android.chrome-edit.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "5c080f2cdd65",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Stramilano SottoZero: la classica meneghina invernale, i risultati",
+   "estratto": "Grande successo per la 10 chilometri competitiva nel quartiere CityLife. Ecco com’è andata",
+   "link": "https://www.runnersworld.com/it/eventi/a74556665/stramilano-sottozero-risultati-2026/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4a1a08d3-cd4a-405f-9177-3dc47a33d986.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "abe91619fe31",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Perché camminare dopo i pasti aiuta la digestione (e la tua corsa)",
+   "estratto": "Prova ad aggiungere questa azione alla tua routine per godere di una vasta gamma di benefici per la salute e per la tua corsa",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74546304/abitudine-camminata-dopo-pasti-correre-meglio/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5e86e917-8979-4f7e-9e60-6d9c5478ff40.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "d5d7b6b5eec9",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le maratone hanno cominciato a commissionare arte",
+   "estratto": "Da Tokyo a Minneapolis fino a Santa Barbara, le maratone commissionano e pagano opere d’arte per lasciare un segno oltre il traguardo. Il Tokyo Marathon Art Project coinvolge…",
+   "link": "https://runlovers.it/2026/maratone-commissionano-arte-artisti/",
+   "data": "2026-11-29",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/10-202611290930-Arte-maratone-C-Tokyo-Art-Project.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "gara",
+    "racconti"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
+   "id": "212a1e8ef602",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La meditazione camminata per chi non riesce a stare fermo",
+   "estratto": "Dieci minuti di passi lentissimi, in un corridoio o in un cortile, con l’attenzione sul piede che si solleva, avanza e si appoggia: la meditazione per chi da seduto si agita. In…",
+   "link": "https://runlovers.it/2026/meditazione-camminata-passo-consapevole/",
+   "data": "2026-11-29",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/meditazione-camminata-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "mente",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "6d228975a9eb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Ho evitato il tapis roulant per anni: ecco cosa è successo quando gli ho dato una possibilità",
+   "estratto": "Le giornate fredde e buie non devono per forza compromettere i tuoi allenamenti di corsa. Il tapis roulant potrebbe essere la soluzione che fa per te",
+   "link": "https://www.runnersworld.com/it/allenamento/a74515835/correre-tapis-roulant-inverno/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cd155d75-dbe7-46a2-917b-336a7da92fc0.jpg",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "ff68e13dbcfa",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Firenze Marathon da record, 13mila al via: bene gli azzurri. I risultati",
+   "estratto": "Tredicimila maratoneti al via, vincono il sorprendente etiope Diriba e la keniana Chelele. Mugnosso è quinto tra gli uomini, quarta Tuccitto. Quattro italiane nelle prime dieci",
+   "link": "https://www.runnersworld.com/it/news/a74556472/firenze-maratona-2026-risultati/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c3fd1276-2b48-414e-8574-779b2c7a594f.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "1b224d490b6b",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Firenze Marathon 2026: trionfano Diriba Tola e Lucy Chelele",
+   "estratto": "Nella città di Michelangelo e Brunelleschi, sono l’etiope Siyum Diriba Tola e la keniana Lucy Chepoghon Chelele a tagliare per primi il traguardo della Firenze Marathon 2026. Per…",
+   "link": "https://correre.it/firenze-marathon-2026-trionfano-diriba-tola-e-lucy-chelele/",
+   "data": "2026-11-29",
+   "immagine": "https://correre.it/wp-content/uploads/2026/11/Lucy-Chepoghon.jpeg",
+   "argomenti": [
+    "gara",
+    "mente",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "5f910b149a68",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come allenare la forza nella preparazione invernale: il minimo che serve ai runner",
+   "estratto": "Tra una gara e il successivo blocco di allenamento si può correre meno e dedicare più spazio ai pesi. Gli esperti spiegano quanto lavoro di forza serve davvero",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a74531149/preparazione-invernale-runner-allenamento-forza/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9170e628-5f0c-4085-a224-d130c21ee66a.jpeg",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
    "id": "a26980dbfa0d",
    "tipo": "video",
    "fonte": "Personal Running Coach",
