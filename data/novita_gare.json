@@ -1,6 +1,48 @@
 {
- "aggiornato": "2026-11-29T09:50Z",
+ "aggiornato": "2026-11-29T15:50Z",
  "novita": [
+  {
+   "id": "ne65d6a489ef",
+   "gara": "H88b48310e5-42",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "L’etiope Siyum Diriba Tola e la keniana Lucy Chepoghon Chelele vincono la 42^ Estra Firenze Marathon",
+   "link": "https://www.firenzemarathon.it/letiope-siyum-diriba-tola-e-la-keniana-lucy-chepoghon-chelele-vincono-la-42-estra-firenze-marathon/",
+   "data": "2026-11-29",
+   "fonte": "Sito ufficiale",
+   "ufficiale": true,
+   "tipo": "articolo",
+   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/11/IMG-20261129-WA0022.jpg",
+   "trovato": "2026-11-29T15:50Z"
+  },
+  {
+   "id": "n45d64e433c6",
+   "gara": "H88b48310e5-42",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Firenze Marathon 2026: trionfano Diriba Tola e Lucy Chelele",
+   "link": "https://correre.it/firenze-marathon-2026-trionfano-diriba-tola-e-lucy-chelele/",
+   "data": "2026-11-29",
+   "fonte": "Correre",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://correre.it/wp-content/uploads/2026/11/Lucy-Chepoghon.jpeg",
+   "trovato": "2026-11-29T15:50Z"
+  },
+  {
+   "id": "n307b7569314",
+   "gara": "H88b48310e5-42",
+   "tema": "risultati",
+   "urgenza": "subito",
+   "titolo": "Firenze Marathon da record, 13mila al via: bene gli azzurri. I risultati",
+   "link": "https://www.runnersworld.com/it/news/a74556472/firenze-maratona-2026-risultati/",
+   "data": "2026-11-29",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c3fd1276-2b48-414e-8574-779b2c7a594f.jpg",
+   "trovato": "2026-11-29T15:50Z"
+  },
   {
    "id": "n5cefd6093f0",
    "gara": "H88b48310e5-42",
@@ -1065,20 +1107,6 @@
    "ufficiale": true,
    "tipo": "articolo",
    "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/ART-PROMO-PATRONO-ITA.png",
-   "trovato": "2026-11-29T09:50Z"
-  },
-  {
-   "id": "ne57c1e8aad1",
-   "gara": "H88b48310e5-42",
-   "tema": "altro",
-   "urgenza": "app",
-   "titolo": "86^ Conad Notturna di San Giovanni di Firenze, un successo con 2mila persone",
-   "link": "https://www.firenzemarathon.it/86-conad-notturna-di-san-giovanni-di-firenze-un-successo-con-2mila-persone/",
-   "data": "2026-06-21",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/870A4983.jpeg",
    "trovato": "2026-11-29T09:50Z"
   },
   {
