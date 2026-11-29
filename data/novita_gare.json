@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T15:50Z",
+ "aggiornato": "2026-11-29T08:50Z",
  "novita": [
   {
    "id": "n5cefd6093f0",
@@ -56,20 +56,6 @@
    "tipo": "articolo",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/a14f4c09-0b99-4306-ab84-0ffd3c16db60.jpg",
    "trovato": "2026-11-27T15:50Z"
-  },
-  {
-   "id": "n376ca9e96e3",
-   "gara": "H88b48310e5-42",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "BLACK FRIDAY",
-   "link": "https://www.firenzemarathon.it/black-friday/",
-   "data": "2026-11-27",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/11/ART-BLACK-FRIDAY-ITA.png",
-   "trovato": "2026-11-27T07:50Z"
   },
   {
    "id": "neea81d3a927",
@@ -170,20 +156,6 @@
    "trovato": "2026-11-25T04:50Z"
   },
   {
-   "id": "n99dc28a3d75",
-   "gara": "H88b48310e5-42",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Presentata la 42^ Estra Firenze Marathon di domenica 29 novembre",
-   "link": "https://www.firenzemarathon.it/presentata-la-42-estra-firenze-marathon-di-domenica-29-novembre/",
-   "data": "2026-11-24",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/11/4P1A9606.jpeg",
-   "trovato": "2026-11-24T15:50Z"
-  },
-  {
    "id": "nd8153b5f483",
    "gara": "E-valencia-42-2026",
    "tema": "notizia",
@@ -266,20 +238,6 @@
    "tipo": "articolo",
    "immagine": "https://correre.it/wp-content/uploads/2026/11/joma_rs-9000_firenze_marathon_2026.png",
    "trovato": "2026-11-11T15:50Z"
-  },
-  {
-   "id": "n1e6f93eeda6",
-   "gara": "H88b48310e5-42",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Iris, la mascotte dei maratoneti",
-   "link": "https://www.firenzemarathon.it/iris-la-mascotte-dei-maratoneti/",
-   "data": "2026-11-11",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/11/IRIS-ARTICOLO-ITA.png",
-   "trovato": "2026-11-19T19:50Z"
   },
   {
    "id": "nd6e06463289",
@@ -448,20 +406,6 @@
    "tipo": "articolo",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1639674174-65eacc7dc044d.jpg",
    "trovato": "2026-10-18T15:50Z"
-  },
-  {
-   "id": "n571a21e4148",
-   "gara": "H88b48310e5-42",
-   "tema": "altro",
-   "urgenza": "app",
-   "titolo": "San Benedetto Ginky Family Run – iscrizioni aperte",
-   "link": "https://www.firenzemarathon.it/san-benedetto-ginky-family-run-iscrizioni-aperte/",
-   "data": "2026-10-15",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/10/ART-SITO-GINKY-2026.png",
-   "trovato": "2026-11-19T19:50Z"
   },
   {
    "id": "n9814ed1b366",
@@ -954,62 +898,6 @@
    "trovato": "2026-11-28T08:50Z"
   },
   {
-   "id": "nd27787873a2",
-   "gara": "H88b48310e5-42",
-   "tema": "iscrizioni",
-   "urgenza": "app",
-   "titolo": "Aperta la WAITING LIST ❗",
-   "link": "https://www.firenzemarathon.it/aperta-la-waiting-list-%e2%9d%97/",
-   "data": "2026-09-03",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/09/WAITING-LIST-ITA-2.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "n4ed6961df10",
-   "gara": "H88b48310e5-42",
-   "tema": "iscrizioni",
-   "urgenza": "app",
-   "titolo": "E’ sold out la 42^ Estra Firenze Marathon.",
-   "link": "https://www.firenzemarathon.it/e-sold-out-la-42-estra-firenze-marathon/",
-   "data": "2026-08-27",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/08/sold-out-42k-ita.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "na0ac7a647f2",
-   "gara": "H88b48310e5-42",
-   "tema": "iscrizioni",
-   "urgenza": "app",
-   "titolo": "ULTIMI PETTORALI DISPONIBILI",
-   "link": "https://www.firenzemarathon.it/ultimi-pettorali-disponibili/",
-   "data": "2026-08-26",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/08/ultimi-pettorali-42k-ita.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "n216ee2d2186",
-   "gara": "H88b48310e5-42",
-   "tema": "promo",
-   "urgenza": "app",
-   "titolo": "ACF Fiorentina e Firenze Marathon insieme per la solidarietà.",
-   "link": "https://www.firenzemarathon.it/acf-fiorentina-e-firenze-marathon-insieme-per-la-solidarieta-sabato-28-novembre-la3x7k-fiorentina-charity-runpowered-by-firenze-marathon/",
-   "data": "2026-07-31",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/07/ART-STAFFETTA_V2.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
    "id": "ndff74737156",
    "gara": "E-valencia-42-2026",
    "tema": "notizia",
@@ -1022,62 +910,6 @@
    "tipo": "video",
    "immagine": "https://i3.ytimg.com/vi/rVSbQykXdMk/hqdefault.jpg",
    "trovato": "2026-11-28T08:50Z"
-  },
-  {
-   "id": "nb5d25638a26",
-   "gara": "H88b48310e5-42",
-   "tema": "promo",
-   "urgenza": "app",
-   "titolo": "Il merchandising ufficiale è tornato ⚜️",
-   "link": "https://www.firenzemarathon.it/il-merchandising-ufficiale-e-tornato-%e2%9a%9c%ef%b8%8f/",
-   "data": "2026-07-01",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/MERC-ART-SITO-1.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "n1fa50b44d59",
-   "gara": "H88b48310e5-42",
-   "tema": "iscrizioni",
-   "urgenza": "app",
-   "titolo": "La domanda è semplice: ci sarai? CAMBIO QUOTA 30/06",
-   "link": "https://www.firenzemarathon.it/la-domanda-e-semplice-ci-sarai/",
-   "data": "2026-06-25",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/CAMBIO-QUOTA-30.06-ART-ITA.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "n77cd85b4da2",
-   "gara": "H88b48310e5-42",
-   "tema": "promo",
-   "urgenza": "app",
-   "titolo": "⚜️ PROMO PATRONO – 24|06|2026",
-   "link": "https://www.firenzemarathon.it/%e2%9a%9c%ef%b8%8f-promo-patrono-24062026/",
-   "data": "2026-06-23",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/ART-PROMO-PATRONO-ITA.png",
-   "trovato": "2026-11-19T19:50Z"
-  },
-  {
-   "id": "ne57c1e8aad1",
-   "gara": "H88b48310e5-42",
-   "tema": "altro",
-   "urgenza": "app",
-   "titolo": "86^ Conad Notturna di San Giovanni di Firenze, un successo con 2mila persone",
-   "link": "https://www.firenzemarathon.it/86-conad-notturna-di-san-giovanni-di-firenze-un-successo-con-2mila-persone/",
-   "data": "2026-06-21",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://www.firenzemarathon.it/wp-content/uploads/2026/06/870A4983.jpeg",
-   "trovato": "2026-11-19T19:50Z"
   },
   {
    "id": "ndb27656f8d7",
