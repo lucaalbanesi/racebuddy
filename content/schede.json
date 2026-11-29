@@ -270,7 +270,7 @@
  "P8cb521dda8-42": {
   "partenza": "8:30",
   "luogoPartenza": "Via dei Fori Imperiali, con il Colosseo alle spalle",
-  "pettorale": "Solo di persona all'Expo Village (date, luogo e orari 2027 da comunicare); niente spedizione né ritiro il giorno della gara.",
+  "pettorale": "Solo di persona all'Expo Village al Circo Massimo (metro B Circo Massimo): giovedì 11 e venerdì 12 marzo 9-20, sabato 13 marzo 9-18. Domenica niente ritiro, né spedizione.",
   "griglia": "Per personale in maratona (o mezza) degli ultimi 4 anni, da dichiarare entro il 17/02/2027; l'area è sul pettorale.",
   "deposito": "Compreso nella quota; luoghi e orari 2027 non ancora pubblicati.",
   "mappa": "Via dei Fori Imperiali, Roma",
@@ -285,14 +285,15 @@
    "Maratona di Roma",
    "Run Rome The Marathon"
   ],
-  "note": "Orario \"intorno alle 8:30\". Arrivo 2027 da confermare (Circo Massimo o Colosseo). Tempo limite 7 ore. Iscrizioni aperte su rrtm.endu.net; certificato agonistico da caricare entro 10 giorni dalla gara. Mappa, Expo, ristori 2027 non ancora pubblicati.",
+  "note": "Orario \"intorno alle 8:30\". Arrivo 2027 da confermare (Circo Massimo o Colosseo). Tempo limite 7 ore. Iscrizioni aperte su rrtm.endu.net; certificato agonistico da caricare entro 10 giorni dalla gara. Mappa e ristori 2027 non ancora pubblicati.",
   "fonti": [
    "https://www.runromethemarathon.com/wp-content/uploads/2026/04/RRTM27-regolamento-italiano-23-4-2026.pdf",
    "https://www.runromethemarathon.com/home-2025/maratona/",
    "https://www.runromethemarathon.com/en/home-2025-en-2/faq-maratona/",
-   "https://www.runromethemarathon.com/"
+   "https://www.runromethemarathon.com/",
+   "https://www.runromethemarathon.com/expo-village/"
   ],
-  "verificato": "2026-11-14",
+  "verificato": "2026-11-29",
   "edizione": "2027"
  },
  "H3e98ac2d78-10": {
@@ -338,13 +339,15 @@
    "Roma Urbs Mundi",
    "Urbs Mundi"
   ],
-  "note": "Tempo massimo 1h40. Orario della competitiva non ancora indicato (il regolamento della non competitiva dice 8:30). Ritiro pettorali e griglie: informazioni non ancora pubblicate.",
+  "note": "Tempo massimo 1h40. Orario della competitiva non indicato nel suo regolamento (quello della non competitiva dice partenza 8:30).",
   "fonti": [
    "https://www.romaurbsmundi.it/regolamento-2026/",
    "https://www.romaurbsmundi.it/regolamento-2/"
   ],
-  "verificato": "2026-11-21",
-  "edizione": "2026"
+  "verificato": "2026-11-29",
+  "edizione": "2026",
+  "pettorale": "Villaggio RUM nel Luneur Park (ingresso Viale dell'Industria 47, Cancello 11), sabato 12 dicembre 9-18. Società: ritiro cumulativo su appuntamento via email entro mercoledì 9 dicembre.",
+  "griglia": "3 griglie: top runner (pettorale verde), competitiva (giallo), non competitiva (rosa)."
  },
  "L12edf35333-10": {
   "partenza": "9:10",
