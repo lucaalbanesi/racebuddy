@@ -1,276 +1,7 @@
 {
-  "aggiornato": "2026-11-23T04:18:32Z",
+  "aggiornato": "2026-11-30T04:18:42Z",
   "fonte": "Calendario FIDAL (https://www.fidal.it/calendario.php), calendario FIDAL di maratone e mezze dell'anno successivo e calendario di Gare Podistiche Lazio (https://www.garepodistichelazio.it/gare-lazio.php)",
   "gare": [
-    {
-      "id": "Hcc1b41c975-10",
-      "nome": "CAMPIONATO ITALIANO INDIVIDUALE e DI SOCIETA' MASTER KM 10 su STRADA",
-      "data": "2026-11-29",
-      "luogo": "PORTO SAN GIORGIO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Hb19b83561a-k6",
-      "nome": "Callabiana (BI) - 1a Nativity Walk - Km. 6",
-      "data": "2026-11-29",
-      "luogo": "CALLABIANA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 6.0
-    },
-    {
-      "id": "Lf8633c5390-10",
-      "nome": "Corri a Terracina",
-      "data": "2026-11-29",
-      "luogo": "TERRACINA",
-      "provincia": "LT",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Corri-a-Terracina",
-      "ora": "09:30",
-      "quota": "Termine Iscrizione: 27/11/2026"
-    },
-    {
-      "id": "Hf77bd72603-10",
-      "nome": "Fiumicino Half Marathon - 9,980km",
-      "data": "2026-11-29",
-      "luogo": "FIUMICINO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "ora": "08:45",
-      "quota": "Termine Iscrizione: 23/11/2026 Ultimo Giorno",
-      "provincia": "RM",
-      "scheda_lazio": "https://www.garepodistichelazio.it/info-gara-Fiumicino-Half-Marathon-(10K)"
-    },
-    {
-      "id": "H16538e4778-k9.9",
-      "nome": "II RUNNING CUP MACERATESE - KM 9,900",
-      "data": "2026-11-29",
-      "luogo": "MACERATA CAMPANIA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "H6f0172616d-10",
-      "nome": "III^ 10K Firenze Marathon",
-      "data": "2026-11-29",
-      "luogo": "FIRENZE",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H1cda2bdc1d-10",
-      "nome": "III^ CorriaMola...Insieme",
-      "data": "2026-11-29",
-      "luogo": "MOLA DI BARI",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Heedbaea5fa-10",
-      "nome": "III^ Osteria dei Podisti Run",
-      "data": "2026-11-29",
-      "luogo": "MONTELABBATE",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Hbc4c9531f9-k9.9",
-      "nome": "IV POMIGLIANO PER TELETHON - KM 9,900",
-      "data": "2026-11-29",
-      "luogo": "POMIGLIANO D'ARCO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "Hcd9a6b2530-10",
-      "nome": "IV^ San Giovanni in Run",
-      "data": "2026-11-29",
-      "luogo": "SAN GIOVANNI ROTONDO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H75715bdf54-10",
-      "nome": "IV^ Stramilano SottoZero",
-      "data": "2026-11-29",
-      "luogo": "MILANO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Le7e16a2217-10",
-      "nome": "MARATONINA DELL'OLIO DOP CANINO",
-      "data": "2026-11-29",
-      "luogo": "CANINO",
-      "provincia": "VT",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Maratonina-dell'olio-DOP-Canino",
-      "ora": "10:30",
-      "quota": "Termine Iscrizione: 24/11/2026"
-    },
-    {
-      "id": "Hfac3650b74-k13",
-      "nome": "Madonna del Sasso (VB) - 6a Madonna del Sasso Run - Km.13/6",
-      "data": "2026-11-29",
-      "luogo": "MADONNA DEL SASSO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 13.0
-    },
-    {
-      "id": "Hfac3650b74-k6",
-      "nome": "Madonna del Sasso (VB) - 6a Madonna del Sasso Run - Km.13/6",
-      "data": "2026-11-29",
-      "luogo": "MADONNA DEL SASSO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 6.0
-    },
-    {
-      "id": "Hce5444c297-21",
-      "nome": "VII^ La Michettiana Running",
-      "data": "2026-11-29",
-      "luogo": "FRANCAVILLA LA MARE",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "He4c95e401a-21",
-      "nome": "VI^ Torino City Half Marathon",
-      "data": "2026-11-29",
-      "luogo": "TORINO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H043d655796-42",
-      "nome": "VI^ Torino City Marathon",
-      "data": "2026-11-29",
-      "luogo": "TORINO",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H8e657cb819-10",
-      "nome": "V^ La 10 di Malo - 5° Trofeo Sacme",
-      "data": "2026-11-29",
-      "luogo": "MALO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H3a762d8fcd-10",
-      "nome": "V^ Spotorno Run 10K",
-      "data": "2026-11-29",
-      "luogo": "SPOTORNO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H23f695ad17-21",
-      "nome": "X PODISTICA MAZARA",
-      "data": "2026-11-29",
-      "luogo": "MAZARA DEL VALLO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H60f5893e57-10",
-      "nome": "XI^ Cinque Fossi",
-      "data": "2026-11-29",
-      "luogo": "MINERBIO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H88b48310e5-42",
-      "nome": "XLII^ ESTRA Firenze Marathon",
-      "data": "2026-11-29",
-      "luogo": "FIRENZE",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H2fc67b4872-21",
-      "nome": "XXIII^ Fiumicino Half Marathon",
-      "data": "2026-11-29",
-      "luogo": "FIUMICINO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "ora": "08:45",
-      "quota": "Termine Iscrizione: 23/11/2026 Ultimo Giorno",
-      "provincia": "RM",
-      "scheda_lazio": "https://www.garepodistichelazio.it/info-gara-Fiumicino-Half-Marathon"
-    },
-    {
-      "id": "H0b3d8d0a6b-21",
-      "nome": "XXIV^ Mezza Maratona 'Citta' di Palmanova'",
-      "data": "2026-11-29",
-      "luogo": "PALMANOVA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H39519d2004-10",
-      "nome": "XXV^ Trofeo Santa Barbara",
-      "data": "2026-11-29",
-      "luogo": "PATERNò",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
     {
       "id": "H60f90dc0af-21",
       "nome": "18^ CAGLIARI RESPIRA - MEZZA MARATONA  INTERNAZIONALE",
@@ -556,7 +287,7 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/info-gara-Memorial-Bucci-Giuseppe",
       "km": 10.5,
-      "ora": "10:00",
+      "ora": "09:30",
       "quota": "Termine Iscrizione: 07/12/2026"
     },
     {
@@ -1089,34 +820,102 @@
       "iscrizioni": "2027-01-04"
     },
     {
-      "id": "Pb904b0d03e-21",
+      "id": "Hbcbec08830-10",
+      "nome": "V^ Diecimila sul Brembo",
+      "data": "2027-01-06",
+      "luogo": "DALMINE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hadb5bf510f-21",
       "nome": "XVII^ Mezza Maratona sul Brembo",
       "data": "2027-01-06",
       "luogo": "DALMINE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P82ebab11af-21",
+      "id": "H629dcc451c-k5",
+      "nome": "I^ La5K",
+      "data": "2027-01-09",
+      "luogo": "ROMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0,
+      "ora": "10:00",
+      "quota": "€ 10",
+      "iscrizioni": "2027-01-06",
+      "provincia": "RM",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-LA5K"
+    },
+    {
+      "id": "Ha94114ee43-k15",
+      "nome": "II^ 15 Km Del Mediterraneo",
+      "data": "2027-01-10",
+      "luogo": "LICATA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 15.0
+    },
+    {
+      "id": "H37bd3c45f3-k30",
+      "nome": "II^ 30 km Del Mediterraneo",
+      "data": "2027-01-10",
+      "luogo": "LICATA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 30.0
+    },
+    {
+      "id": "H0f8c9438a5-21",
       "nome": "II^ StraGardaLake - Run Your Dream",
       "data": "2027-01-10",
       "luogo": "DESENZANO DEL GARDA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P3098d13103-21",
+      "id": "H483e854801-10",
+      "nome": "II^ StraGardaLake - Run Your Dream 10K",
+      "data": "2027-01-10",
+      "luogo": "DESENZANO DEL GARDA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H82f8118017-10",
+      "nome": "I^ Losa Experience 10K",
+      "data": "2027-01-17",
+      "luogo": "ARCONATE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9aef5c4276-21",
       "nome": "I^ Losa Experience 21K Half Marathon",
       "data": "2027-01-17",
       "luogo": "ARCONATE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L12edf35333-k9.9",
@@ -1131,48 +930,78 @@
       "km": 9.9,
       "ora": "09:10",
       "quota": "€ 15-20",
-      "iscrizioni": "2027-01-08",
-      "sito": "http://www.lacorsadimiguel.it/"
+      "iscrizioni": "2027-01-08"
     },
     {
-      "id": "Pf7324ffc90-42",
+      "id": "H1323873e93-42",
       "nome": "XXII^ Mangia's Maratona di Ragusa",
       "data": "2027-01-17",
       "luogo": "RAGUSA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pe38f2e9fb7-21",
+      "id": "H265be8e990-21",
       "nome": "XXII^ Mangia's Straragusa",
       "data": "2027-01-17",
       "luogo": "RAGUSA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa1d6835b0e-21",
+      "id": "Ha0f87b7a4a-21",
+      "nome": "III^ Agnolotto Half Marathon di San Gaudenzio",
+      "data": "2027-01-24",
+      "luogo": "TRECATE",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc78390a6ca-10",
+      "nome": "I^ Immobiliare Gaia 10k",
+      "data": "2027-01-24",
+      "luogo": "TRECATE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb3ba68e323-21",
       "nome": "I^ iRun21 - La Mezza di Vicenza",
       "data": "2027-01-24",
       "luogo": "VICENZA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P4d407c5609-21",
+      "id": "H2215ab2470-21",
       "nome": "L^ Valli e Pinete Ravenna - 21K",
       "data": "2027-01-24",
       "luogo": "RAVENNA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf5832b5498-k30",
+      "nome": "L^ Valli e Pinete Ravenna - 30K",
+      "data": "2027-01-24",
+      "luogo": "RAVENNA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 30.0
     },
     {
       "id": "L5987ed9f2a-k9",
@@ -1185,18 +1014,17 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Scorrendo-Tra-Le-Fonti",
       "km": 9.0,
-      "ora": "10:00",
-      "sito": "https://www.fiuggiscorrendotralefonti.com/"
+      "ora": "10:00"
     },
     {
-      "id": "Pc47edf6bdd-21",
+      "id": "Hcc2168846c-21",
       "nome": "VIII^ Half Marathon Citta' di Montecatini Terme",
       "data": "2027-01-24",
       "luogo": "MONTECATINI-TERME",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P62ad75edb2-21",
@@ -1209,50 +1037,74 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "Pbb30c648c1-21",
+      "id": "Hfba82c5527-10",
+      "nome": "XIV^ Portofino Run",
+      "data": "2027-01-30",
+      "luogo": "RAPALLO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H51156be37a-21",
       "nome": "III^ Faenza Half Marathon",
       "data": "2027-01-31",
       "luogo": "FAENZA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pe6db33bfa0-21",
+      "id": "H976491d239-10",
+      "nome": "II^ Corri Garda 10 km",
+      "data": "2027-01-31",
+      "luogo": "GARDA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha04c946d28-10",
+      "nome": "II^ Faenza 10KM",
+      "data": "2027-01-31",
+      "luogo": "FAENZA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Heb553d408d-21",
       "nome": "II^ La Mezza di Garda",
       "data": "2027-01-31",
       "luogo": "GARDA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Ldbdba5e367-k9.6",
-      "nome": "Mezza Ciocia...ra (Short)",
-      "data": "2027-01-31",
-      "luogo": "FROSINONE",
-      "provincia": "FR",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/2027-info-gara-Mezza-Ciocia...ra-(Short)",
-      "km": 9.6,
-      "ora": "09:10",
-      "quota": "€ 11-15",
-      "iscrizioni": "2027-01-28",
-      "sito": "https://www.mezzaciociara.it/"
-    },
-    {
-      "id": "P446f2dfae7-42",
+      "id": "H150f5e9065-42",
       "nome": "Portofino Marathon",
       "data": "2027-01-31",
       "luogo": "RAPALLO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd0dc3394ea-10",
+      "nome": "Trofeo Carnevale di Acireale",
+      "data": "2027-01-31",
+      "luogo": "ACIREALE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "Le17a09149b-10",
@@ -1266,8 +1118,7 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Trofeo-Lidense-(10K)",
       "ora": "09:00",
       "quota": "€ 17",
-      "iscrizioni": "2027-01-28",
-      "sito": "https://racechronoservice.it/event/trofeo-lidense-2027/"
+      "iscrizioni": "2027-01-28"
     },
     {
       "id": "Lbc3a52354e-k15",
@@ -1282,74 +1133,168 @@
       "km": 15.0,
       "ora": "09:00",
       "quota": "€ 20",
-      "iscrizioni": "2027-01-28",
-      "sito": "https://racechronoservice.it/event/trofeo-lidense-2027/"
+      "iscrizioni": "2027-01-28"
     },
     {
-      "id": "P1a977f9b0f-21",
+      "id": "H887a1755b9-21",
+      "nome": "VI^ Novara Half Marathon",
+      "data": "2027-01-31",
+      "luogo": "NOVARA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha02667686c-10",
+      "nome": "VI^ San Gaudenzio Run",
+      "data": "2027-01-31",
+      "luogo": "NOVARA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H96e801c66b-21",
       "nome": "XIV^ Bergamo Half Marathon",
       "data": "2027-01-31",
       "luogo": "BERGAMO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pb024667078-21",
+      "id": "H7a9ce11bb1-21",
       "nome": "XI^ MezzaCiocia…ra",
       "data": "2027-01-31",
       "luogo": "FROSINONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
       "ora": "09:00",
       "quota": "€ 18-30",
       "iscrizioni": "2027-01-28",
-      "sito": "https://www.mezzaciociara.it/",
       "provincia": "FR",
       "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Mezza-Ciocia...ra"
     },
     {
-      "id": "P512d720ec4-21",
+      "id": "Hb0a5821719-10",
+      "nome": "XLIII^ Gennaiola",
+      "data": "2027-01-31",
+      "luogo": "ASSISI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8a9e332878-21",
       "nome": "XVIII^ Maratonina dello Jonio",
       "data": "2027-01-31",
       "luogo": "GALLIPOLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P9afe9063e4-21",
+      "id": "H939d0c5bca-21",
       "nome": "XXIV^ Nuceria Paganorum Half Marathon - XXIV Memorial Franco De Maio",
       "data": "2027-01-31",
       "luogo": "NOCERA INFERIORE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P62d9074120-21",
+      "id": "H52fc111ae4-10",
+      "nome": "XXVI^ Memorial Franco De Maio",
+      "data": "2027-01-31",
+      "luogo": "NOCERA INFERIORE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc012256230-21",
       "nome": "XX^ Mezza Maratona Int.le delle Due Perle",
       "data": "2027-01-31",
       "luogo": "RAPALLO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pb8a0fc1ede-21",
+      "id": "Hf70b238873-k9.6",
+      "nome": "“MezzaCiocia…ra”- km 9,600 (DA APPROVARE)",
+      "data": "2027-01-31",
+      "luogo": "FROSINONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.6,
+      "ora": "09:10",
+      "quota": "€ 11-15",
+      "iscrizioni": "2027-01-28",
+      "provincia": "FR",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Mezza-Ciocia...ra-(Short)"
+    },
+    {
+      "id": "Ha346694ce8-10",
+      "nome": "III^ Interporto Race",
+      "data": "2027-02-07",
+      "luogo": "BENTIVOGLIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9e98e58535-10",
+      "nome": "III^ Lazise Love Run",
+      "data": "2027-02-07",
+      "luogo": "LAZISE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4848f59bf2-21",
       "nome": "II^ Rovigo in Love Half Marathon",
       "data": "2027-02-07",
       "luogo": "ROVIGO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9850a0d393-21",
+      "nome": "I^ Sempredicorsa Forli' Half Marathon",
+      "data": "2027-02-07",
+      "luogo": "FORLì",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H52ab31a6a6-10",
+      "nome": "I^ Speedrun 10K",
+      "data": "2027-02-07",
+      "luogo": "VIGONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L086fea0a67-42",
@@ -1363,8 +1308,7 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Maratona-Maga-Circe",
       "ora": "09:30",
       "quota": "€ 35-45",
-      "iscrizioni": "2027-02-03",
-      "sito": "https://www.maratonamagacirce.it"
+      "iscrizioni": "2027-02-03"
     },
     {
       "id": "L2921b60179-k10.6",
@@ -1379,8 +1323,7 @@
       "km": 10.6,
       "ora": "09:30",
       "quota": "€ 15-18",
-      "iscrizioni": "2027-02-03",
-      "sito": "https://www.maratonamagacirce.it"
+      "iscrizioni": "2027-02-03"
     },
     {
       "id": "Lc49e123a49-k29",
@@ -1395,8 +1338,7 @@
       "km": 29.0,
       "ora": "09:30",
       "quota": "€ 22-27",
-      "iscrizioni": "2027-02-03",
-      "sito": "https://www.maratonamagacirce.it"
+      "iscrizioni": "2027-02-03"
     },
     {
       "id": "Le261ab75e1-10",
@@ -1410,38 +1352,57 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Maratonina-del-Tirreno",
       "ora": "09:00",
       "quota": "€ 16",
-      "iscrizioni": "2027-02-02",
-      "sito": "https://racechronoservice.it/event/maratonina-del-tirreno-2027/"
+      "iscrizioni": "2027-02-02"
     },
     {
-      "id": "P3ac0ef1304-42",
+      "id": "H7aabcdf5b9-42",
       "nome": "VII^ Maratona Maga Circe",
       "data": "2027-02-07",
       "luogo": "SAN FELICE CIRCEO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P6cf9104d72-21",
+      "id": "H8ca39a1d27-10",
+      "nome": "VI^ CorriFenice nel Paese Azzurro",
+      "data": "2027-02-07",
+      "luogo": "CASAMASSIMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haf685872c3-10",
+      "nome": "XIV^ Corsa del Ricordo",
+      "data": "2027-02-07",
+      "luogo": "ROMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H36c163e223-21",
       "nome": "XXII^ Mezza Maratona del Castello",
       "data": "2027-02-07",
       "luogo": "VITTUONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P85caf4ec7d-21",
+      "id": "H699f8d3a5b-21",
       "nome": "XXXVI^ Maratonina di Centobuchi",
       "data": "2027-02-07",
       "luogo": "MONTEPRANDONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L3dad1d8871-10",
@@ -1453,98 +1414,189 @@
       "annullata": false,
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Corri-Fregene",
-      "ora": "08:45",
-      "sito": "https://www.corrifregene.it/"
+      "ora": "08:45"
     },
     {
-      "id": "P04787cfced-42",
+      "id": "Ha2275e355b-42",
       "nome": "III^ Corime Barletta Marathon",
       "data": "2027-02-14",
       "luogo": "BARLETTA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5008429477-21",
+      "id": "H0a666cd844-10",
+      "nome": "VII^ Arona 10K",
+      "data": "2027-02-14",
+      "luogo": "ARONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4522acffc5-10",
+      "nome": "VI^ 10 km per Davide",
+      "data": "2027-02-14",
+      "luogo": "CARRARA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He0e28f411f-21",
       "nome": "XIII^ Maratonina dei Nebrodi - Memorial Finanziere Maurizio Gorgone",
       "data": "2027-02-14",
       "luogo": "SANT'AGATA DI MILITELLO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pee52db81c8-21",
+      "id": "H9d8f636521-21",
       "nome": "XIII^ Mezza Maratona di Oristano",
       "data": "2027-02-14",
       "luogo": "ORISTANO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P28edbecfa4-21",
+      "id": "Hf65b82c064-10",
+      "nome": "XIII^ Mezza Maratona di Oristano (10km)",
+      "data": "2027-02-14",
+      "luogo": "ORISTANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf78c644d94-21",
       "nome": "XIV^ Corime Barletta Half Marathon",
       "data": "2027-02-14",
       "luogo": "BARLETTA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P08cca4547f-21",
+      "id": "Hc4f11248d2-21",
       "nome": "XX^ Romeo & Giulietta Half Marathon",
       "data": "2027-02-14",
       "luogo": "VERONA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P2ece046ecd-42",
+      "id": "H2882cc5364-42",
       "nome": "X^ White Marble Marathon",
       "data": "2027-02-14",
       "luogo": "CARRARA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P06d3db5839-21",
+      "id": "H5a4b44c328-21",
       "nome": "X^ World Running Academy Half Marathon",
       "data": "2027-02-14",
       "luogo": "CARRARA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P95e43dd906-21",
+      "id": "H934c8dd9c9-10",
+      "nome": "VI^ Ultraconero - 10KM",
+      "data": "2027-02-20",
+      "luogo": "RECANATI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H106afd7bbe-k30",
+      "nome": "VI^ Ultraconero - 30KM",
+      "data": "2027-02-20",
+      "luogo": "RECANATI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 30.0
+    },
+    {
+      "id": "He8861882b8-k50",
+      "nome": "VI^ Ultraconero - 50KM",
+      "data": "2027-02-20",
+      "luogo": "RECANATI",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 50.0
+    },
+    {
+      "id": "Hb9da9a28bf-10",
+      "nome": "III^ Trofeo Pian Del Lago",
+      "data": "2027-02-21",
+      "luogo": "CALTANISSETTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd42d7ff976-10",
+      "nome": "II^ Magenta Run",
+      "data": "2027-02-21",
+      "luogo": "MAGENTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6def5fbac2-10",
+      "nome": "VI^ Trofeo Citta' di Ladispoli 'Memorial Roberto Minisini'",
+      "data": "2027-02-21",
+      "luogo": "LADISPOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H80ff1d64e1-21",
       "nome": "XIII^ COELMO Napoli City Half Marathon",
       "data": "2027-02-21",
       "luogo": "NAPOLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P3ea13701f1-21",
+      "id": "H594449fc9d-21",
       "nome": "XII^ La Mezza del Marchesato",
       "data": "2027-02-21",
       "luogo": "SALUZZO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P5e8df25d79-21",
@@ -1567,74 +1619,94 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "Pf4395f6d6a-42",
+      "id": "Hca77b8be87-42",
       "nome": "XVI^ Maratona di San Valentino",
       "data": "2027-02-21",
       "luogo": "TERNI",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P929d9d008e-21",
-      "nome": "XVI^ Mezza Maratona \"Eufemio da Messina\"",
+      "id": "H5d9a6295c1-21",
+      "nome": "XVI^ Mezza Maratona 'Eufemio da Messina'",
       "data": "2027-02-21",
       "luogo": "MESSINA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P9b3185c905-21",
+      "id": "H6c3dcbedb3-21",
       "nome": "XVI^ Mezza Maratona di San Valentino",
       "data": "2027-02-21",
       "luogo": "TERNI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf87c798a62-21",
+      "id": "Hf5864582e1-10",
+      "nome": "XV^ Misano GPrun",
+      "data": "2027-02-21",
+      "luogo": "MISANO ADRIATICO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc18a13d8d7-21",
       "nome": "XXVIII^ Verdi Marathon (21,097 km)",
       "data": "2027-02-21",
       "luogo": "SALSOMAGGIORE TERME",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0c05fc5b4b-42",
+      "id": "Hdc0f835af3-42",
       "nome": "XXVIII^ Verdi Marathon (42,195 km)",
       "data": "2027-02-21",
       "luogo": "SALSOMAGGIORE TERME",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P90286a6e97-21",
+      "id": "H9b7d0eb5d1-21",
       "nome": "II^ Citta' di Vercelli Half Marathon",
       "data": "2027-02-28",
       "luogo": "VERCELLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P322c67b7bf-21",
+      "id": "Hf2cafbc60d-10",
+      "nome": "IX^ Bolzarun",
+      "data": "2027-02-28",
+      "luogo": "BOLZANO VICENTINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H25487367b5-21",
       "nome": "LII^ RomaOstia Half Marathon",
       "data": "2027-02-28",
       "luogo": "ROMA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L0c212379c2-21",
@@ -1648,52 +1720,107 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Roma-Ostia-Half-Marathon",
       "ora": "09:00",
       "quota": "€ 40-55",
-      "iscrizioni": "2027-02-15",
-      "sito": "https://www.romaostia.it/"
+      "iscrizioni": "2027-02-15"
     },
     {
-      "id": "P7f131b10de-21",
+      "id": "H9be502d0cf-21",
       "nome": "XIII^ Maratonina del Golfo",
       "data": "2027-02-28",
       "luogo": "GELA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pfc9b4cf027-42",
+      "id": "He9f7f9ad42-42",
       "nome": "XLI^ Ferrara Marathon",
       "data": "2027-02-28",
       "luogo": "FERRARA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pc5e9cd515d-21",
+      "id": "Hc10e6215de-21",
+      "nome": "XVIII^ Maratonina Citta' di Lecco",
+      "data": "2027-02-28",
+      "luogo": "LECCO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha4148866ee-21",
       "nome": "XXXV^ Ferrara Half Marathon",
       "data": "2027-02-28",
       "luogo": "FERRARA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "L8e10d4935c-10",
-      "nome": "Drone Run",
-      "data": "2027-03-07",
-      "luogo": "FROSINONE",
-      "provincia": "FR",
+      "id": "He888580b2e-10",
+      "nome": "X^ Lido Run",
+      "data": "2027-02-28",
+      "luogo": "CAMAIORE",
       "distanza": "10",
       "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/2027-info-gara-Drone-Run",
-      "ora": "09:30",
-      "quota": "€ 12-15",
-      "iscrizioni": "2027-03-04"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc157e21ca5-10",
+      "nome": "III^ Pu.Ma Ten",
+      "data": "2027-03-07",
+      "luogo": "CASORATE SEMPIONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H082ee4d328-10",
+      "nome": "IV^ Corri Conversano - 3° Trofeo dei Due Laghi",
+      "data": "2027-03-07",
+      "luogo": "CONVERSANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd978fafb7c-10",
+      "nome": "IV^ Diecimila de Trei",
+      "data": "2027-03-07",
+      "luogo": "TREVIGLIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H80d132d6b7-10",
+      "nome": "IX^ StraLicata",
+      "data": "2027-03-07",
+      "luogo": "LICATA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H7adbd96a68-10",
+      "nome": "VIII^ 10mila della Bilancia",
+      "data": "2027-03-07",
+      "luogo": "CAMPOGALLIANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P36a6d63659-21",
@@ -1706,24 +1833,55 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "P561cafe042-42",
+      "id": "Hcc80e2c8ab-k30",
+      "nome": "VI^ 30 Km dei Portici",
+      "data": "2027-03-07",
+      "luogo": "BOLOGNA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 30.0
+    },
+    {
+      "id": "Hfff102fe52-42",
       "nome": "VI^ Bologna Marathon",
       "data": "2027-03-07",
       "luogo": "BOLOGNA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P66bc6fa570-21",
+      "id": "Hdfb9d08067-21",
       "nome": "VI^ Derthona Half Marathon",
       "data": "2027-03-07",
       "luogo": "TORTONA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8764451cd9-10",
+      "nome": "VI^ Derthona Ten",
+      "data": "2027-03-07",
+      "luogo": "TORTONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9bf5190992-10",
+      "nome": "VI^ Trofeo Citta' di Messina - Sara Campanella",
+      "data": "2027-03-07",
+      "luogo": "MESSINA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "Lac3a54e708-k9.9",
@@ -1738,173 +1896,336 @@
       "km": 9.9,
       "ora": "10:15",
       "quota": "€ 14-15",
-      "iscrizioni": "2027-03-04",
-      "sito": "http://www.volaciampino.it/"
+      "iscrizioni": "2027-03-04"
     },
     {
-      "id": "P18d665398c-21",
+      "id": "H460b5de44c-21",
       "nome": "XII^ Maratonina della Vittoria",
       "data": "2027-03-07",
       "luogo": "VITTORIO VENETO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P54d6f1f9ae-21",
+      "id": "H1bd8df8227-10",
+      "nome": "XII^ Run For Life 10Km",
+      "data": "2027-03-07",
+      "luogo": "MONZA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6ca092e69f-21",
       "nome": "XII^ Run For Life 21Km",
       "data": "2027-03-07",
       "luogo": "MONZA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa5ce2437e0-21",
+      "id": "H4668a6c7aa-10",
+      "nome": "XIX^ Lago Maggiore Half Marathon - 10 KM",
+      "data": "2027-03-07",
+      "luogo": "VERBANIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbbf109a963-21",
       "nome": "XIX^ Lago Maggiore Half Marathon - Mezza Maratona",
       "data": "2027-03-07",
       "luogo": "VERBANIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P87c81f6cad-21",
+      "id": "Hfcd5e20f23-21",
       "nome": "XVII^ Mare&Sale Half Marathon",
       "data": "2027-03-07",
       "luogo": "MARGHERITA DI SAVOIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P460a62cd14-21",
+      "id": "H26646dbcc8-21",
+      "nome": "XV^ Mezza Maratona Citta' di Imperia",
+      "data": "2027-03-07",
+      "luogo": "IMPERIA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6be8307f9c-21",
       "nome": "XXIII^ Run Tune Up",
       "data": "2027-03-07",
       "luogo": "BOLOGNA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P84ea71435e-21",
+      "id": "He15e784015-21",
       "nome": "XXIV^ Maratonina di Treviglio",
       "data": "2027-03-07",
       "luogo": "TREVIGLIO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P6a2bfd447e-21",
+      "id": "H00e7018586-21",
       "nome": "XX^ Strasimeno Half Marathon",
       "data": "2027-03-07",
       "luogo": "CASTIGLIONE DEL LAGO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pc63655c4ff-42",
+      "id": "Hecd81650e1-42",
       "nome": "XX^ Strasimeno Marathon",
       "data": "2027-03-07",
       "luogo": "CASTIGLIONE DEL LAGO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pe570451a7b-21",
+      "id": "H98c65c0c0e-10",
+      "nome": "10 km",
+      "data": "2027-03-14",
+      "luogo": "CORTE FRANCA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Le84732a6b2-10",
+      "nome": "Drone Run",
+      "data": "2027-03-14",
+      "luogo": "FROSINONE",
+      "provincia": "FR",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Drone-Run",
+      "ora": "09:30",
+      "quota": "€ 12-15",
+      "iscrizioni": "2027-03-04"
+    },
+    {
+      "id": "Hefe58a2eb4-21",
       "nome": "III^ Mezza Maratona d'Italia - Memorial Enzo Ferrari",
       "data": "2027-03-14",
       "luogo": "MARANELLO-MODENA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0c7b5adde1-21",
+      "id": "Hae7c1d9b34-21",
       "nome": "II^ Mezza Maratona Citta' di Termini Imerese",
       "data": "2027-03-14",
       "luogo": "TERMINI IMERESE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P04594a119b-21",
+      "id": "H7854375ca5-10",
+      "nome": "II^ San Marcellino Corre",
+      "data": "2027-03-14",
+      "luogo": "SAN MARCELLINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H17dbede14d-21",
+      "nome": "IV^ Mezza Maratona “21k tra Storia e Natura”",
+      "data": "2027-03-14",
+      "luogo": "ACAYA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5e7ba00d3a-21",
       "nome": "LI^ Stracivitanova - Banco Marchigiano Half Marathon",
       "data": "2027-03-14",
       "luogo": "CIVITANOVA MARCHE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P176f4898dd-21",
+      "id": "Hb42b5ef86f-21",
+      "nome": "VII^ Mezza di Primavera",
+      "data": "2027-03-14",
+      "luogo": "CIRIè",
+      "distanza": "21",
+      "annullata": true,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He171a8ed71-21",
       "nome": "XVI^ Brescia Half Marathon",
       "data": "2027-03-14",
       "luogo": "BRESCIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0ca18b3797-21",
+      "id": "H05762f0b17-21",
       "nome": "XXVIII^ Maratonina Comune di Brugnera - Alto Livenza",
       "data": "2027-03-14",
       "luogo": "BRUGNERA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf864fd4d55-42",
+      "id": "Hfdde394bf0-42",
       "nome": "XXV^ Brescia Art Marathon",
       "data": "2027-03-14",
       "luogo": "BRESCIA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P8cb521dda8-42",
+      "id": "H5220dfbedd-42",
       "nome": "XXXII^ Run Rome The Marathon",
       "data": "2027-03-14",
       "luogo": "ROMA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
       "ora": "08:30",
       "quota": "€ 119",
-      "sito": "https://www.runromethemarathon.com/",
       "provincia": "RM",
       "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Run-Rome-The-Marathon"
     },
     {
-      "id": "P050c4340d7-21",
+      "id": "Hbf638ec9ed-10",
+      "nome": "XXXVII^ Attraverso Cesenatico",
+      "data": "2027-03-14",
+      "luogo": "CESENATICO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc1064c84a4-21",
       "nome": "XX^ Scarpadoro Half Marathon",
       "data": "2027-03-14",
       "luogo": "VIGEVANO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H128267c86b-10",
+      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 3^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
+      "data": "2027-03-21",
+      "luogo": "SDD",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H128267c86b-k5",
+      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 3^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
+      "data": "2027-03-21",
+      "luogo": "SDD",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "Hdb4039e223-10",
+      "nome": "II^ AlgueRunway 2027",
+      "data": "2027-03-21",
+      "luogo": "ALGHERO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5abe62dbbc-10",
+      "nome": "II^ La 10km di Soliera",
+      "data": "2027-03-21",
+      "luogo": "SOLIERA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2a8f5267ce-10",
+      "nome": "IV^ Cervia Run (10 km)",
+      "data": "2027-03-21",
+      "luogo": "CERVIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1bfccb4c5a-21",
+      "nome": "IV^ Cervia Run (21.0975 km)",
+      "data": "2027-03-21",
+      "luogo": "CERVIA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8c2d27bfa9-10",
+      "nome": "IV^ La 10 di Reggio",
+      "data": "2027-03-21",
+      "luogo": "REGGIO NELL'EMILIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P6e4b746714-21",
@@ -1917,84 +2238,221 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "P44ab281a15-42",
+      "id": "He450a4de62-10",
+      "nome": "IV^ Palermo 10k Running",
+      "data": "2027-03-21",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3023a3bcb1-21",
+      "nome": "IX^ La 21 di Reggio",
+      "data": "2027-03-21",
+      "luogo": "REGGIO NELL'EMILIA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H0cca01c2c4-10",
+      "nome": "I^ 10k Marathon Vinci",
+      "data": "2027-03-21",
+      "luogo": "VINCI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1fccb835da-42",
       "nome": "I^ Cervia Marathon",
       "data": "2027-03-21",
       "luogo": "CERVIA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa963fb71b4-21",
+      "id": "H73fbecc62c-21",
+      "nome": "I^ Half Marathon Vinci",
+      "data": "2027-03-21",
+      "luogo": "VINCI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H7b02e753ce-21",
       "nome": "LIV^ Stramilano Half Marathon",
       "data": "2027-03-21",
       "luogo": "MILANO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pb00fc6aee4-21",
+      "id": "H9f50518e6e-k9",
+      "nome": "Stramarzolina 20,900/9 KM",
+      "data": "2027-03-21",
+      "luogo": "CAPANNE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.0
+    },
+    {
+      "id": "H9b751ad167-10",
+      "nome": "VII^ Talenti Run",
+      "data": "2027-03-21",
+      "luogo": "ROMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H978d66c142-21",
       "nome": "XXIII^ Mezza Maratona di Agrigento",
       "data": "2027-03-21",
       "luogo": "AGRIGENTO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P11b4625e91-21",
+      "id": "Hb93f9bd37a-10",
+      "nome": "XXV^ Stravicenza km 10",
+      "data": "2027-03-21",
+      "luogo": "VICENZA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4b546b2b91-21",
       "nome": "XXX^ Dogi's Half Marathon",
       "data": "2027-03-21",
       "luogo": "DOLO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P3322b8c1e2-21",
-      "nome": "III^ Maratonina Partanna - Selinunte \"Dal Castello Grifeo al Tempio di Hera\"",
+      "id": "Hab60b96c9c-k5",
+      "nome": "II^ Pasquetta Road Run 5K e Miglio Giovanile",
+      "data": "2027-03-29",
+      "luogo": "TRENTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H05401f6e08-10",
+      "nome": "XLVI^ Trofeo Podistico 'Citta' di Senigallia'",
+      "data": "2027-03-29",
+      "luogo": "SENIGALLIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "L478ee79244-k9.8",
+      "nome": "Corritalia",
+      "data": "2027-04-04",
+      "luogo": "FROSINONE",
+      "provincia": "FR",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Corritalia",
+      "km": 9.8,
+      "ora": "09:00",
+      "quota": "€ 8-12",
+      "iscrizioni": "2027-04-01"
+    },
+    {
+      "id": "Hf72b4b2441-21",
+      "nome": "III^ Maratonina Partanna - Selinunte 'Dal Castello Grifeo al Tempio di Hera'",
       "data": "2027-04-04",
       "luogo": "PARTANNA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P82df035df3-21",
+      "id": "Hb9276e0ea1-21",
       "nome": "III^ Mezza Maratona del Sulcis/Cammino Minerario di Santa Barbara",
       "data": "2027-04-04",
       "luogo": "SANTADI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P012fe7d946-21",
-      "nome": "II^ Mezza Maratona \"Terre a Levante\"",
+      "id": "H43bd6cebc2-21",
+      "nome": "II^ Mezza Maratona 'Terre a Levante'",
       "data": "2027-04-04",
       "luogo": "ANDRANO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P6d137a7348-21",
+      "id": "H8c7e6c2e81-10",
+      "nome": "II^ Mezza Maratona del Sulcis/Cammino Minerario di Santa Barbara (10km)",
+      "data": "2027-04-04",
+      "luogo": "SANTADI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc2ff9fcd0b-10",
+      "nome": "I^ 10 Km di ALessandria",
+      "data": "2027-04-04",
+      "luogo": "ALESSANDRIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H03702bc0bb-10",
+      "nome": "I^ La Corsa delle Cento Torri",
+      "data": "2027-04-04",
+      "luogo": "CHIERI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc5daa4fb64-21",
       "nome": "I^ Mezza Maratona di Alessandria",
       "data": "2027-04-04",
       "luogo": "ALESSANDRIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "Lf2ea060d1d-10",
@@ -2008,8 +2466,7 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Memorial-Carlo-Forlani",
       "ora": "10:00",
       "quota": "€ 16",
-      "iscrizioni": "2027-04-02",
-      "sito": "https://www.memorialcarloforlani.it/"
+      "iscrizioni": "2027-04-02"
     },
     {
       "id": "Ld6b15d4acc-k9.8",
@@ -2024,8 +2481,7 @@
       "km": 9.8,
       "ora": "09:15",
       "quota": "€ 10-15",
-      "iscrizioni": "2027-03-31",
-      "sito": "https://www.mezzamaratonadilatina.it/"
+      "iscrizioni": "2027-03-31"
     },
     {
       "id": "L3d791b1aad-10",
@@ -2037,52 +2493,60 @@
       "annullata": false,
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Run-for-Autism",
-      "ora": "09:30",
-      "sito": "http://www.runforautism.it/"
+      "ora": "09:30"
     },
     {
-      "id": "P95dddf0954-21",
-      "nome": "VI^ Half Marathon \"La Mezza del Metauro\"",
+      "id": "H459a2a9919-21",
+      "nome": "VI^ Half Marathon 'La Mezza del Metauro'",
       "data": "2027-04-04",
       "luogo": "FOSSOMBRONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pecc181dceb-21",
+      "id": "Hc3ea3ca987-21",
       "nome": "V^ ScoglittiRace V Half Marathon Trofeo Pescamare",
       "data": "2027-04-04",
       "luogo": "VITTORIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P3b1e99ee8f-42",
+      "id": "H3837aafa41-10",
+      "nome": "XLVII^ StraRiccione",
+      "data": "2027-04-04",
+      "luogo": "RICCIONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb7dad63ecf-42",
       "nome": "XXV^ Wizz Air Milano Marathon",
       "data": "2027-04-04",
       "luogo": "MILANO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P322eced9b2-21",
+      "id": "Hdb6a34a372-21",
       "nome": "XXXV^ Mezza Maratona di Latina",
       "data": "2027-04-04",
       "luogo": "LATINA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
       "ora": "09:00",
       "quota": "€ 15-30",
       "iscrizioni": "2027-03-31",
-      "sito": "https://www.mezzamaratonadilatina.it/",
       "provincia": "LT",
       "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Mezza-Maratona-di-Latina"
     },
@@ -2097,8 +2561,7 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Appia-Run",
       "km": 19.5,
-      "ora": "08:30",
-      "sito": "https://www.rome4runners.it/appia-run/"
+      "ora": "08:30"
     },
     {
       "id": "Lf2507cfefe-k7.5",
@@ -2111,128 +2574,249 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Appia-Run-(7k)",
       "km": 7.5,
-      "ora": "08:00",
-      "sito": "https://www.rome4runners.it/appia-run/"
+      "ora": "08:00"
     },
     {
-      "id": "P31317c8ccb-21",
+      "id": "Hce9fee1647-k5",
+      "nome": "II^ 5K Alessandria Sud",
+      "data": "2027-04-11",
+      "luogo": "ALESSANDRIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H1776048ca0-10",
+      "nome": "II^ Corri San Vito Lo Capo 2027",
+      "data": "2027-04-11",
+      "luogo": "SAN VITO LO CAPO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha5163a6896-10",
+      "nome": "II^ La Velocissima 10K",
+      "data": "2027-04-11",
+      "luogo": "ARESE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8985e94a54-21",
       "nome": "IX^ Terni Half Marathon",
       "data": "2027-04-11",
       "luogo": "TERNI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P717aff4534-42",
+      "id": "H86ea94983e-10",
+      "nome": "I^ 10 K Sardinia Marathon Valle dei Nuraghi",
+      "data": "2027-04-11",
+      "luogo": "TORRALBA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H45804ea996-42",
       "nome": "I^ Maratona dei Laghi",
       "data": "2027-04-11",
       "luogo": "ANGERA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P920ca7e469-21",
+      "id": "H688e5c6d87-21",
       "nome": "I^ Mezza Maratona dei Laghi",
       "data": "2027-04-11",
       "luogo": "ANGERA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P51d9ca81f1-42",
+      "id": "Hcfa70368fa-42",
       "nome": "I^ Sardinia Marathon Valle dei Nuraghi",
       "data": "2027-04-11",
       "luogo": "TORRALBA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P37967a2fb9-42",
+      "id": "Hc75c4e2868-k5",
+      "nome": "I^ Trofeo 5K Run - Coppa Provincia di Pordenone",
+      "data": "2027-04-11",
+      "luogo": "AZZANO DECIMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H13834f7e25-10",
+      "nome": "VI^ Innovation Run",
+      "data": "2027-04-11",
+      "luogo": "STEZZANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H43b6685e42-42",
       "nome": "VI^ Lake Garda 42",
       "data": "2027-04-11",
       "luogo": "LIMONE SUL GARDA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Paa165151d6-21",
+      "id": "H747ccb139c-21",
       "nome": "VI^ Lake Garda 42 (km 21,0975)",
       "data": "2027-04-11",
       "luogo": "ARCO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0f076081f7-21",
+      "id": "H695a4fbe44-10",
+      "nome": "V^ OrziTen",
+      "data": "2027-04-11",
+      "luogo": "ORZINUOVI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc69fceb398-10",
+      "nome": "XIII^ 10 Km dei Boschi Memorial Marcello ed Osvaldo Longo",
+      "data": "2027-04-11",
+      "luogo": "CALIMERA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hcab29a2ceb-10",
+      "nome": "XII^ La Dieci di Torino",
+      "data": "2027-04-11",
+      "luogo": "TORINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb74d0b5249-21",
       "nome": "XII^ La Mezza di Torino",
       "data": "2027-04-11",
       "luogo": "TORINO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P140220ede0-21",
+      "id": "H67796bd79e-21",
       "nome": "XIV^ Bossoni Half Marathon",
       "data": "2027-04-11",
       "luogo": "ORZINUOVI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5a9c644f00-42",
+      "id": "H4d82f8707b-42",
       "nome": "XLIX^ Maratona del Lamone",
       "data": "2027-04-11",
       "luogo": "RUSSI",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P2bcf1305d6-21",
+      "id": "H3b0d9d15cb-10",
+      "nome": "XV^ Trinitapoli in Corsa",
+      "data": "2027-04-11",
+      "luogo": "TRINITAPOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha5efc34b66-10",
+      "nome": "XXVIII^ Mezza Due Laghi - 10 KM",
+      "data": "2027-04-11",
+      "luogo": "GRAVELLONA TOCE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6f0e3ebf80-21",
       "nome": "XXVIII^ Mezza Due Laghi - Mezza Maratona",
       "data": "2027-04-11",
       "luogo": "GRAVELLONA TOCE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P8784d59851-21",
+      "id": "H62dd60b407-21",
       "nome": "XXVII^ Mezza Maratona dei Fiori",
       "data": "2027-04-11",
       "luogo": "SAN BENEDETTO DEL TRONTO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P910218f559-21",
+      "id": "H941bef9bf7-21",
       "nome": "XXVI^ Agropoli Paestum Half Marathon",
       "data": "2027-04-11",
       "luogo": "AGROPOLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3a6b36c093-10",
+      "nome": "VI^ Milano10K",
+      "data": "2027-04-17",
+      "luogo": "SEGRATE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L35760d4f02-10",
@@ -2246,132 +2830,243 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-10-Km-del-Litorale",
       "ora": "09:00",
       "quota": "€ 16",
-      "iscrizioni": "2027-04-16",
-      "sito": "https://racechronoservice.it/event/10k-del-litorale-2027/"
+      "iscrizioni": "2027-04-16"
     },
     {
-      "id": "Pd479d20649-42",
+      "id": "H9c11cd9b9c-42",
       "nome": "III^ Sigel Marsala Marathon - Citta' Garibaldina",
       "data": "2027-04-18",
       "luogo": "MARSALA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa275813620-21",
+      "id": "H65e13ca1c7-21",
       "nome": "II^ La Mezza di Cremona",
       "data": "2027-04-18",
       "luogo": "CREMONA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P7b8ea87eca-21",
+      "id": "Hce2b63ab97-10",
+      "nome": "II^ Trofeo San Francesco",
+      "data": "2027-04-18",
+      "luogo": "CASTRO DEI VOLSCI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "ora": "09:30",
+      "quota": "€ 10",
+      "iscrizioni": "2027-04-15",
+      "provincia": "FR",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Trofeo-San-Francesco"
+    },
+    {
+      "id": "Hcebfaace2c-10",
+      "nome": "IV^ Murgia di Corsa",
+      "data": "2027-04-18",
+      "luogo": "SANTERAMO IN COLLE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9323e24382-10",
+      "nome": "IV^ Trofeo Citta' di Aidone",
+      "data": "2027-04-18",
+      "luogo": "AIDONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1cc1ca9101-10",
+      "nome": "I^ Correre Donna",
+      "data": "2027-04-18",
+      "luogo": "FOGGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc9dc7fc78b-21",
+      "nome": "I^ ESET DKRace HM",
+      "data": "2027-04-18",
+      "luogo": "MONZA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1a5e44295a-21",
       "nome": "I^ Mezza Maratona del Crati",
       "data": "2027-04-18",
       "luogo": "COSENZA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "L7676fe7ec1-10",
-      "nome": "Trofeo San Francesco",
-      "data": "2027-04-18",
-      "luogo": "CASTRO DEI VOLSCI",
-      "provincia": "FR",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/2027-info-gara-Trofeo-San-Francesco",
-      "ora": "09:30",
-      "quota": "€ 10",
-      "iscrizioni": "2027-04-15"
-    },
-    {
-      "id": "P76d39ec1ab-21",
+      "id": "Hca0e339aa5-21",
       "nome": "VIII^ Kormed 21100 Varese Half Marathon",
       "data": "2027-04-18",
       "luogo": "VARESE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa5a2c2def7-21",
+      "id": "H32127f4abf-10",
+      "nome": "VIII^ Kormed 21100 Varese Ten",
+      "data": "2027-04-18",
+      "luogo": "VARESE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd8d2eba93a-10",
+      "nome": "VII^ ESET DKRace",
+      "data": "2027-04-18",
+      "luogo": "MONZA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbe895fa9db-10",
+      "nome": "V^ Ponte Night Run",
+      "data": "2027-04-18",
+      "luogo": "PERUGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haf8420424f-21",
       "nome": "V^ Rimini Half Marathon",
       "data": "2027-04-18",
       "luogo": "RIMINI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P76db8ced2d-42",
+      "id": "H57b6fdd45e-42",
       "nome": "XII^ Rimini Marathon",
       "data": "2027-04-18",
       "luogo": "RIMINI",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P61392a3429-21",
+      "id": "H6bb7f2cc80-10",
+      "nome": "XII^ Salerno Corre",
+      "data": "2027-04-18",
+      "luogo": "SALERNO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6d8c05dde1-21",
       "nome": "XII^ Sigel Marsala HalfMarathon - Citta' Garibaldina",
       "data": "2027-04-18",
       "luogo": "MARSALA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pbd0bda343e-21",
+      "id": "H10c3e847ca-21",
       "nome": "XVIII^ Padova Half Marathon 2027",
       "data": "2027-04-18",
       "luogo": "ABANO TERME",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pde577b8834-21",
+      "id": "H88a9543c74-10",
+      "nome": "XV^ Salo' Run for Telethon",
+      "data": "2027-04-18",
+      "luogo": "SALò",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H21bfade8f1-21",
       "nome": "XXI^ Mezza Maratona Int.le di Genova",
       "data": "2027-04-18",
       "luogo": "GENOVA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5a9d52a298-42",
+      "id": "H7dbd40b487-42",
       "nome": "XXVII^ Padova Marathon 2027",
       "data": "2027-04-18",
       "luogo": "PADOVA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0fc3875648-21",
+      "id": "Hf27d2fd636-21",
       "nome": "XXXVII^ Prato Half Marathon Maratonina Citta' di Prato",
       "data": "2027-04-18",
       "luogo": "PRATO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Heff1d2a6fd-10",
+      "nome": "VI^ Frazione K",
+      "data": "2027-04-24",
+      "luogo": "FELETTO UMBERTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc2901e4c7f-k50",
+      "nome": "CAMPIONATO ITALIANO INDIVIDUALE ASSOLUTO e MASTER KM 50",
+      "data": "2027-04-25",
+      "luogo": "SDD",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 50.0
     },
     {
       "id": "L435db5a480-21",
@@ -2383,8 +3078,7 @@
       "annullata": false,
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Pedagnalonga",
-      "ora": "09:30",
-      "sito": "http://www.pedagnalonga.it/"
+      "ora": "09:30"
     },
     {
       "id": "L3ebfd10e68-k12",
@@ -2397,71 +3091,260 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Pedagnalonga-(12K)",
       "km": 12.0,
-      "ora": "09:30",
-      "sito": "http://www.pedagnalonga.it/"
+      "ora": "09:30"
     },
     {
-      "id": "P2231a658e1-21",
+      "id": "H2b27536211-10",
+      "nome": "VI^ 10KM da Castello a Castello",
+      "data": "2027-04-25",
+      "luogo": "LERICI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf3fb991f7e-21",
       "nome": "XIII^ Mezza Maratona di Ostuni",
       "data": "2027-04-25",
       "luogo": "OSTUNI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pdbc7ec9f50-21",
+      "id": "Hd6c48d23f1-k50",
+      "nome": "XLIV^ 50 km di Romagna",
+      "data": "2027-04-25",
+      "luogo": "CASTEL BOLOGNESE",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 50.0
+    },
+    {
+      "id": "H2e876fc7fd-10",
+      "nome": "XLI^ Corrilucrezia",
+      "data": "2027-04-25",
+      "luogo": "LUCREZIA DI CARTOCETO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd67e55fa5d-10",
+      "nome": "XV^ Conero-Ten",
+      "data": "2027-04-25",
+      "luogo": "NUMANA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H936fa902fe-21",
       "nome": "XV^ Conerorunning",
       "data": "2027-04-25",
       "luogo": "NUMANA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf0e7841f0e-42",
-      "nome": "III^ Maratona del Riso",
-      "data": "2027-05-01",
-      "luogo": "SANTHÀ",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
-    },
-    {
-      "id": "P2d1e524741-21",
-      "nome": "III^ Mezza Maratona del Riso",
-      "data": "2027-05-01",
-      "luogo": "SANTHIÀ",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
-    },
-    {
-      "id": "Ld2bae92c86-10",
-      "nome": "Corri a Tor Vergata",
-      "data": "2027-05-02",
-      "luogo": "ROMA",
-      "provincia": "RM",
+      "id": "Hedb26ee2b6-10",
+      "nome": "XV^ L'Irpinia Corre",
+      "data": "2027-04-25",
+      "luogo": "ATRIPALDA",
       "distanza": "10",
       "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/2027-info-gara-Corri-a-Tor-Vergata",
-      "ora": "09:00",
-      "quota": "€ 16"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf31bbccdd4-21",
+      "id": "H9ad32c7db7-10",
+      "nome": "XXIV^ Mujalonga Sul Mar",
+      "data": "2027-04-25",
+      "luogo": "MUGGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc6bf915273-10",
+      "nome": "XXXVIII^ Trofeo Morbegnese",
+      "data": "2027-04-25",
+      "luogo": "MORBEGNO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8ea1d824ee-10",
+      "nome": "I^ Airport Run",
+      "data": "2027-04-30",
+      "luogo": "BOLZANO/BOZEN",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4dd77739a3-10",
+      "nome": "III^ 10 Km alla Maratona del Riso",
+      "data": "2027-05-01",
+      "luogo": "SANTHIà",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H06370c3dab-42",
+      "nome": "III^ Maratona del Riso",
+      "data": "2027-05-01",
+      "luogo": "SANTHà",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hcf494b3a90-21",
+      "nome": "III^ Mezza Maratona del Riso",
+      "data": "2027-05-01",
+      "luogo": "SANTHIà",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hcc6b0c959f-10",
+      "nome": "XLVIII^ Corsa Podistica tra i Peschi in Fiore",
+      "data": "2027-05-01",
+      "luogo": "CARAGLIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1d7032fb47-10",
+      "nome": "XLVII^ Giro Della Torre",
+      "data": "2027-05-01",
+      "luogo": "SAN MAURO PASCOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Had3b39081e-10",
+      "nome": "XXXIV^ StraBenevento",
+      "data": "2027-05-01",
+      "luogo": "BENEVENTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hdfe0284c69-10",
+      "nome": "X^ Trofeo Opitergium - International Road Race Under 20 - 10Km e 5 Km",
+      "data": "2027-05-01",
+      "luogo": "ODERZO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hdfe0284c69-k5",
+      "nome": "X^ Trofeo Opitergium - International Road Race Under 20 - 10Km e 5 Km",
+      "data": "2027-05-01",
+      "luogo": "ODERZO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H613293a40c-k45",
+      "nome": "Ecomaratona Di Perugia 15/22/45 KM",
+      "data": "2027-05-02",
+      "luogo": "PERUGIA",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 45.0
+    },
+    {
+      "id": "Hec926e0d4f-10",
+      "nome": "III^ Stabia Sea Run",
+      "data": "2027-05-02",
+      "luogo": "CASTELLAMMARE DI STABIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4e80d5be67-10",
+      "nome": "IV^ 10k degli Assi",
+      "data": "2027-05-02",
+      "luogo": "PRATO SESIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hcde0158482-10",
+      "nome": "IV^ ComisoRace & Elite",
+      "data": "2027-05-02",
+      "luogo": "COMISO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H18097fda74-21",
       "nome": "IV^ Olbia21",
       "data": "2027-05-02",
       "luogo": "OLBIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H722c5fd0dd-10",
+      "nome": "IV^ Olbia21 (km 10)",
+      "data": "2027-05-02",
+      "luogo": "OLBIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haeab32a369-21",
+      "nome": "I^ Formia Gaeta 21",
+      "data": "2027-05-02",
+      "luogo": "FORMIA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L3e5625ac45-21",
@@ -2489,6 +3372,40 @@
       "ora": "09:30"
     },
     {
+      "id": "Hea832f1d1c-10",
+      "nome": "VII^ La Rapidissima 10 k Memorial Giancarlo Negro",
+      "data": "2027-05-02",
+      "luogo": "PIETRA LIGURE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H825d395366-10",
+      "nome": "VI^ Corri a Tor Vergata",
+      "data": "2027-05-02",
+      "luogo": "ROMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "ora": "09:00",
+      "quota": "€ 16",
+      "provincia": "RM",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Corri-a-Tor-Vergata"
+    },
+    {
+      "id": "Hb52ccb7062-42",
+      "nome": "VI^ Med Marathon",
+      "data": "2027-05-02",
+      "luogo": "BARI",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "P6107f88cac-21",
       "nome": "VI^ Med Marathon",
       "data": "2027-05-02",
@@ -2499,134 +3416,346 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "Pa832c006b5-21",
+      "id": "H5eb5a1ad85-21",
       "nome": "XIII^ Lucca Half Marathon",
       "data": "2027-05-02",
       "luogo": "LUCCA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P6226818b1e-42",
+      "id": "H0fdd246878-42",
       "nome": "XVI^ Trieste 42K",
       "data": "2027-05-02",
       "luogo": "TRIESTE",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pdea52015cf-21",
+      "id": "Hb7bf9b2147-10",
+      "nome": "XV^ Stracittadina Magliese Memorial S. Rizzo",
+      "data": "2027-05-02",
+      "luogo": "MAGLIE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H903297dc0e-21",
       "nome": "XXVI^ Maratonina Citta' di Terrasini",
       "data": "2027-05-02",
       "luogo": "TERRASINI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P9c3875ab76-21",
+      "id": "H837f6487a0-21",
       "nome": "XXXI^ Trieste 21K",
       "data": "2027-05-02",
       "luogo": "TRIESTE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P1d3d542a8c-21",
+      "id": "H816a2da140-k5",
+      "nome": "II^ Circa Stellam 5k",
+      "data": "2027-05-08",
+      "luogo": "PALMANOVA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H9d98186765-10",
+      "nome": "IV^ La Dieciminla del Faro",
+      "data": "2027-05-08",
+      "luogo": "BIBIONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H48ac12ee8b-10",
+      "nome": "VI^ Comacchio 10K Competitiva",
+      "data": "2027-05-08",
+      "luogo": "COMACCHIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2b75904959-21",
       "nome": "VI^ Comacchio Half Marathon",
       "data": "2027-05-08",
       "luogo": "COMACCHIO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa8c9f4a13b-21",
+      "id": "Hf181bb0a6a-k5",
+      "nome": "V^ Losa Experience - 5K Run Fast in Arconate",
+      "data": "2027-05-08",
+      "luogo": "ARCONATE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H86374ccce4-10",
+      "nome": "II^ Trofeo Memorial Alessio Azzarello",
+      "data": "2027-05-09",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H75e8521c4f-10",
+      "nome": "IX^ La 10.000 del condottiero",
+      "data": "2027-05-09",
+      "luogo": "CAVERNAGO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H7627830a3e-10",
+      "nome": "I^ Gran Premio 10 km Taormina",
+      "data": "2027-05-09",
+      "luogo": "TAORMINA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9adc20c8da-21",
       "nome": "VIII^ Half ColleMar-athon",
       "data": "2027-05-09",
       "luogo": "TERRE ROVERESCHE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P90f5b4f59c-21",
+      "id": "H2014b58305-10",
+      "nome": "VI^ Corri a Squillace",
+      "data": "2027-05-09",
+      "luogo": "SQUILLACE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H0782760c90-10",
+      "nome": "V^ Run for",
+      "data": "2027-05-09",
+      "luogo": "FOGGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2655bb8e0a-10",
+      "nome": "XIII^ Corri con Gioia",
+      "data": "2027-05-09",
+      "luogo": "GIOIA DEL COLLE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4e29a08d61-21",
       "nome": "XI^ Bibione Half Marathon",
       "data": "2027-05-09",
       "luogo": "BIBIONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P002184f4a4-42",
+      "id": "H21d4297414-10",
+      "nome": "XI^ KARALIS 10 Correre Insieme Contro il Dolore e 5° Memorial Nicola Carboni",
+      "data": "2027-05-09",
+      "luogo": "CAGLIARI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2eb25b9805-10",
+      "nome": "XL^ Trofeo Citta' di Potenza Picena",
+      "data": "2027-05-09",
+      "luogo": "POTENZA PICENA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8db9fe97dd-42",
       "nome": "XXIII^ ColleMar-athon",
       "data": "2027-05-09",
       "luogo": "TERRE ROVERESCHE",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P230b9b857d-21",
+      "id": "H36e25ba508-10",
+      "nome": "XXII^ Tuttadritta",
+      "data": "2027-05-09",
+      "luogo": "TORINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He9f9ec5bae-21",
       "nome": "XXX^ Placentia Half Marathon",
       "data": "2027-05-09",
       "luogo": "PIACENZA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0fe3bdd3bf-21",
-      "nome": "IV^ Straforli' Run in the City",
-      "data": "2027-05-16",
-      "luogo": "FORLÌ",
+      "id": "Hc2e096f16b-21",
+      "nome": "XVI^ Jesolo Moonlight Half Marathon",
+      "data": "2027-05-15",
+      "luogo": "JESOLO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P34f654ed2a-21",
+      "id": "Haf5d5aa9a8-10",
+      "nome": "XXIV^ Corri Trieste",
+      "data": "2027-05-15",
+      "luogo": "TRIESTE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5b116ad3af-21",
+      "nome": "IV^ Straforli' Run in the City",
+      "data": "2027-05-16",
+      "luogo": "FORLì",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H28a5b8bda5-10",
+      "nome": "VII^ Castel Romano Joyrun",
+      "data": "2027-05-16",
+      "luogo": "ROMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf3d140db61-10",
+      "nome": "VII^ Corsa nella Terra dei Messapi",
+      "data": "2027-05-16",
+      "luogo": "MURO LECCESE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hfc7f574898-10",
+      "nome": "V^ Trofeo AVIS",
+      "data": "2027-05-16",
+      "luogo": "VILLANOVA D'ASTI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2730ff3f13-21",
       "nome": "XII^ Maratonina del Mare - Pescara Half Marathon",
       "data": "2027-05-16",
       "luogo": "PESCARA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P075510802f-21",
+      "id": "H4732366f76-21",
       "nome": "XVI^ Mezza Maratona di Capo d'Orlando",
       "data": "2027-05-16",
       "luogo": "CAPO D'ORLANDO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pe0a48dfc74-21",
+      "id": "Hbea42b4440-10",
+      "nome": "XXVI^ Trofeo Citta' di Sacile",
+      "data": "2027-05-16",
+      "luogo": "SACILE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8950ac9b6e-21",
       "nome": "XXX^ Mezza Maratona del Naviglio",
       "data": "2027-05-16",
       "luogo": "CERNUSCO SUL NAVIGLIO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd34d05086b-10",
+      "nome": "IX^ Diecimila dell'Aurora",
+      "data": "2027-05-22",
+      "luogo": "CAMISANO VICENTINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P83aa26c135-21",
@@ -2639,6 +3768,36 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
+      "id": "H9b274180aa-10",
+      "nome": "II^ Ten Fox",
+      "data": "2027-05-23",
+      "luogo": "VOLPIANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd4bf319e73-10",
+      "nome": "IX^ CorriCastrovillari - 1° Trofeo Idea Grafica",
+      "data": "2027-05-23",
+      "luogo": "CASTROVILLARI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H0f8f88b277-42",
+      "nome": "IX^ Omphalos Half-Marathon",
+      "data": "2027-05-23",
+      "luogo": "MAROTTA",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "Pfcb4d1bff7-21",
       "nome": "IX^ Omphalos Half-Marathon",
       "data": "2027-05-23",
@@ -2649,14 +3808,24 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "P78181fc04b-21",
+      "id": "H2b59ad8e30-10",
+      "nome": "I^ 10 km Prevallese",
+      "data": "2027-05-23",
+      "luogo": "PREVALLE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb0f923e4f9-21",
       "nome": "I^ Stracittadina Citta' di L'Aquila",
       "data": "2027-05-23",
       "luogo": "L'AQUILA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L12445f9744-10",
@@ -2670,48 +3839,198 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-RinCORRIAMO-LA-PACE-con-Emergency",
       "ora": "09:00",
       "quota": "€ 18",
-      "iscrizioni": "2027-05-20",
-      "sito": "https://www.runnersforemergency.it/"
+      "iscrizioni": "2027-05-20"
     },
     {
-      "id": "P516e553f6e-21",
+      "id": "H095b11f4ab-10",
+      "nome": "VIII^ Timent Run 10k",
+      "data": "2027-05-23",
+      "luogo": "LATISANA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H47e938a25b-10",
+      "nome": "VI^ Trofeo Podistico Moretti Corva",
+      "data": "2027-05-23",
+      "luogo": "PORTO SANT'ELPIDIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8831f25ed3-10",
+      "nome": "XLIX^ Strataranto",
+      "data": "2027-05-23",
+      "luogo": "TARANTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hfaf0010fc8-10",
+      "nome": "XVII^ Ciemme Vivi Barletta",
+      "data": "2027-05-23",
+      "luogo": "BARLETTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He055d3c628-10",
+      "nome": "XXV^ Corri a Corigliano D'Otranto",
+      "data": "2027-05-23",
+      "luogo": "CORIGLIANO D'OTRANTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H487b95dd2c-10",
+      "nome": "XXV^ Trofeo Kalat",
+      "data": "2027-05-23",
+      "luogo": "CALTANISSETTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6c7f211069-10",
+      "nome": "XXIV^ 5 Porte",
+      "data": "2027-05-28",
+      "luogo": "CREMONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5177257be3-21",
       "nome": "VIII^ Maratonina dei Laghi",
       "data": "2027-05-29",
       "luogo": "BELLARIA-IGEA MARINA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf92699334f-21",
-      "nome": "IV^ Aosta 21k Half Marathon",
+      "id": "H8e31c5620a-10",
+      "nome": "V^ 1To1 Sport Race",
+      "data": "2027-05-29",
+      "luogo": "PONTE SAN NICOLò",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb8d1d59642-21",
+      "nome": "XI^ Run for the Whales",
+      "data": "2027-05-29",
+      "luogo": "SANREMO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H589058fd86-21",
+      "nome": "IV^ Aosta 21k - 10k Race",
       "data": "2027-05-30",
       "luogo": "AOSTA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P513aaf0dd6-21",
+      "id": "H589058fd86-10",
+      "nome": "IV^ Aosta 21k - 10k Race",
+      "data": "2027-05-30",
+      "luogo": "AOSTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H037d31349c-21",
       "nome": "IV^ Mezza Maratona della Memoria",
       "data": "2027-05-30",
       "luogo": "PALERMO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pbe1b93e648-21",
+      "id": "Hfd11d04bc3-10",
+      "nome": "XIII^ Run&Smile - Porto San Giorgio",
+      "data": "2027-05-30",
+      "luogo": "PORTO SAN GIORGIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbfcb73b02c-10",
+      "nome": "XXVIII^ Diomediade Memorial Peppuccio Matarrese",
+      "data": "2027-05-30",
+      "luogo": "CANOSA DI PUGLIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hef66752525-21",
       "nome": "III^ Lago d'Iseo Half Marathon",
       "data": "2027-06-02",
       "luogo": "PISOGNE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3f7eab5b43-k5",
+      "nome": "II^ Cassano 5K Fast Race",
+      "data": "2027-06-04",
+      "luogo": "CASSANO MAGNAGO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H66952d16d2-10",
+      "nome": "VI^ Trofeo TechnoFisio",
+      "data": "2027-06-05",
+      "luogo": "SANT'AGATA SUL SANTERNO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1b13966cd1-10",
+      "nome": "XI^ Memorial Raffaele Denaro",
+      "data": "2027-06-05",
+      "luogo": "MODICA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "Lf1afac6bcc-k11",
@@ -2727,6 +4046,60 @@
       "ora": "09:00"
     },
     {
+      "id": "La754ebcf40-k9.9",
+      "nome": "Sulle orme di Enea",
+      "data": "2027-06-06",
+      "luogo": "POMEZIA",
+      "provincia": "RM",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Sulle-orme-di-Enea",
+      "km": 9.9,
+      "ora": "08:30",
+      "quota": "€ 13"
+    },
+    {
+      "id": "Hdcdb4ffdc2-10",
+      "nome": "XIV^ La 10km del Parco Nord",
+      "data": "2027-06-06",
+      "luogo": "CINISELLO BALSAMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hae5d4a499d-10",
+      "nome": "XIV^ Trofeo del Mare Bagheria",
+      "data": "2027-06-06",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hdffb2784fa-10",
+      "nome": "XXXIV^ Stracirie'",
+      "data": "2027-06-06",
+      "luogo": "CIRIè",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He1d0798ce1-10",
+      "nome": "XXXVIII^ Giro Podistico di Montereale",
+      "data": "2027-06-06",
+      "luogo": "MONTEREALE VALCELLINA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "La4eb91b113-10",
       "nome": "Straceccano",
       "data": "2027-06-12",
@@ -2736,8 +4109,78 @@
       "annullata": false,
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Straceccano",
-      "ora": "19:30",
-      "sito": "http://www.atlceccano.it/"
+      "ora": "19:30"
+    },
+    {
+      "id": "Ha90ecd8604-10",
+      "nome": "XXV^ Trofeo San Nicandro - Citta' di Venafro",
+      "data": "2027-06-12",
+      "luogo": "VENAFRO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H73d8185e85-10",
+      "nome": "III^ La 10 Km di Marengo",
+      "data": "2027-06-13",
+      "luogo": "ALESSANDRIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He90be1333e-k5",
+      "nome": "II^ La 5 Km di Marengo",
+      "data": "2027-06-13",
+      "luogo": "ALESSANDRIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H0aef24022e-10",
+      "nome": "IV^ Giro Podistico Citta' di Termini Imerese City Run",
+      "data": "2027-06-13",
+      "luogo": "TERMINI IMERESE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H65d02693b4-10",
+      "nome": "XXXVII^ Trofeo Sempione",
+      "data": "2027-06-13",
+      "luogo": "MILANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H65c1869606-10",
+      "nome": "II^ Trofeo dell'Ulivo",
+      "data": "2027-06-19",
+      "luogo": "CASSARO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hcfaff7cca1-10",
+      "nome": "III^ La 10 di Albettone - 3° Trofeo Veca",
+      "data": "2027-06-20",
+      "luogo": "ALBETTONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L593a13e36f-k9.9",
@@ -2751,18 +4194,47 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-La-Corsa-del-Solstizio",
       "km": 9.9,
       "ora": "18:30",
-      "quota": "€ 10",
-      "sito": "https://www.instagram.com/la_corsa_del_solstizio/"
+      "quota": "€ 10"
     },
     {
-      "id": "P1fa92ead40-21",
-      "nome": "III^ Run the Night \"Karhu x CDF\"",
+      "id": "Hf5cc1b1821-10",
+      "nome": "XII^ Memorial Cristina Calleri",
+      "data": "2027-06-20",
+      "luogo": "TORREGROTTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf50c3ebcf5-10",
+      "nome": "XII^ Per le Vie di Monreale",
+      "data": "2027-06-20",
+      "luogo": "MONREALE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6229753af3-21",
+      "nome": "III^ Run the Night 'Karhu x CDF'",
       "data": "2027-06-25",
       "luogo": "CUNEO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hddcff0cab3-10",
+      "nome": "X^ Liberty Run",
+      "data": "2027-06-26",
+      "luogo": "VITTORIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "L4c2c03acda-k9.9",
@@ -2778,6 +4250,66 @@
       "ora": "08:30"
     },
     {
+      "id": "H2869df290c-10",
+      "nome": "I^ Genoa Night Run",
+      "data": "2027-07-03",
+      "luogo": "GENOVA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H14b63fb308-42",
+      "nome": "XII^ Primiero Dolomiti Marathon",
+      "data": "2027-07-03",
+      "luogo": "PRIMIERO SAN MARTINO DI CASTROZZA",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3d581700f3-21",
+      "nome": "II^ Perugia Jazz Half Marathon",
+      "data": "2027-07-10",
+      "luogo": "PERUGIA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H349a220bd9-10",
+      "nome": "V^ La Sant'Erasmo Run K10",
+      "data": "2027-07-11",
+      "luogo": "TAGGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He279912ce1-10",
+      "nome": "XIII^ Stramimiani",
+      "data": "2027-07-11",
+      "luogo": "SAN CATALDO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He4c76937d8-10",
+      "nome": "XVIII^ Cretarola Night Run",
+      "data": "2027-07-16",
+      "luogo": "PORTO SANT'ELPIDIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "Le5821b8928-10",
       "nome": "La Corsa di Cicerone",
       "data": "2027-07-24",
@@ -2789,198 +4321,740 @@
       "url": "https://www.garepodistichelazio.it/2027-info-gara-La-Corsa-di-Cicerone",
       "ora": "18:30",
       "quota": "€ 10",
-      "iscrizioni": "2027-07-23",
-      "sito": "https://sites.google.com/view/arpinorunningasd/home-page"
+      "iscrizioni": "2027-07-23"
     },
     {
-      "id": "P2c12a0d9e7-21",
+      "id": "H36833e0219-10",
+      "nome": "XXX^ Attraverso Le Mura",
+      "data": "2027-07-24",
+      "luogo": "MASSA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6101d89df8-10",
+      "nome": "XXI^ Millepiedi - 10K Race Citta' di Cingoli (MC) - Gara Nazionale Fidal di 10 km omologata",
+      "data": "2027-07-25",
+      "luogo": "CINGOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd53f55f249-10",
+      "nome": "VI^ Trofeo San Lorenzo - Memorial Antonino Valenti",
+      "data": "2027-07-31",
+      "luogo": "NICOLOSI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbfce48fb70-10",
+      "nome": "XVI^ La Normanna",
+      "data": "2027-08-08",
+      "luogo": "MILETO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H49be454779-10",
+      "nome": "XXXVIII^ Giro delle Mura Citta' di Feltre",
+      "data": "2027-08-21",
+      "luogo": "FELTRE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4312bd431b-10",
+      "nome": "XLII^ Strapazeda",
+      "data": "2027-08-29",
+      "luogo": "SANT'ANGELO DI GATTEO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2e8188a243-10",
+      "nome": "XVII^ Trofeo San Donato",
+      "data": "2027-08-29",
+      "luogo": "PONTELANDOLFO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbf94d025bf-k5",
+      "nome": "IV^ ESET 5K Run",
+      "data": "2027-09-04",
+      "luogo": "MELEGNANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "Hc3ffd40b59-10",
+      "nome": "XIII^ Stracassano dalla Foce del Crati, in Riva allo Jonio, sulle Orme del Toro Cozzante",
+      "data": "2027-09-05",
+      "luogo": "CASSANO ALL'IONIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H45a5c2fa61-10",
+      "nome": "IV^ Riedizione 'Ghemme di Notte'",
+      "data": "2027-09-10",
+      "luogo": "GHEMME",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H91ae084790-10",
+      "nome": "XXIX^ Trofeo Podistico Naz.le Maria SS. degli Ammalati",
+      "data": "2027-09-10",
+      "luogo": "MISTERBIANCO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Heb7e9e608e-10",
+      "nome": "IV^ La 10 di Montagnana",
+      "data": "2027-09-11",
+      "luogo": "MONTAGNANA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haccc2ffa82-10",
+      "nome": "XIX^ Strapollese",
+      "data": "2027-09-11",
+      "luogo": "POLLA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H84ccd7f5f7-10",
+      "nome": "III^ Run for Beauty",
+      "data": "2027-09-12",
+      "luogo": "CREMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha602803771-10",
+      "nome": "II^ Trofeo della Cenerentola",
+      "data": "2027-09-12",
+      "luogo": "BITONTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6e6aa58e01-10",
+      "nome": "VIII^ Stracittadina Campiense",
+      "data": "2027-09-12",
+      "luogo": "CAMPI SALENTINA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haf9358f3cc-10",
+      "nome": "VIII^ Trofeo Citta' del Carrubo",
+      "data": "2027-09-12",
+      "luogo": "ROSOLINI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb03f3a48cd-21",
       "nome": "VII^ Dolomitica Run Half Marathon Val Rendena",
       "data": "2027-09-12",
       "luogo": "PINZOLO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pd4c88b2b3b-21",
+      "id": "H8c93476faf-21",
       "nome": "VI^ Guastalla Half Marathon",
       "data": "2027-09-12",
       "luogo": "GUASTALLA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P7869589674-21",
+      "id": "H78464410db-10",
+      "nome": "XVII^ Memorial Podistico Salvo D'Acquisto",
+      "data": "2027-09-12",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H382c84d9ca-21",
       "nome": "XVI^ Mezza Maratona Alzheimer - IX Memorial Azeglio Vicini",
       "data": "2027-09-12",
       "luogo": "CESENATICO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pfc3fd4cadc-21",
+      "id": "H549ba38b10-21",
       "nome": "XXIX^ Parma Mezza Maratona",
       "data": "2027-09-12",
       "luogo": "PARMA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P179a1b50db-21",
+      "id": "He03a150317-10",
+      "nome": "IV^ Riccione Sunset Run",
+      "data": "2027-09-18",
+      "luogo": "RICCIONE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd74778bdbd-10",
+      "nome": "XVII^ 10K Monza - Liberi di Correre",
+      "data": "2027-09-18",
+      "luogo": "MONZA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H02f1a0af02-10",
+      "nome": "VII^ La Due Comuni Insieme per Telethon",
+      "data": "2027-09-19",
+      "luogo": "SANT'ANASTASIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H57036802ea-21",
       "nome": "V^ Half Marathon Licata Citta' di Mare",
       "data": "2027-09-19",
       "luogo": "LICATA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa9152f4a71-21",
+      "id": "H1879867f27-10",
+      "nome": "XIII^ StraCursi",
+      "data": "2027-09-19",
+      "luogo": "CURSI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8894d7be4f-10",
+      "nome": "XIX^ La 10 M6C",
+      "data": "2027-09-19",
+      "luogo": "VILLAVERLA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hab41a8f3a6-21",
       "nome": "XIX^ M6C 21KM",
       "data": "2027-09-19",
       "luogo": "VILLAVERLA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P234faaf150-21",
+      "id": "H48d0b0628a-21",
       "nome": "XLIV^ Mezza Maratona del Piceno Fermano",
       "data": "2027-09-19",
       "luogo": "PORTO SAN GIORGIO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pdb00669f2e-21",
+      "id": "H18327ff506-21",
       "nome": "XXVII^ Maratonina Citta' di Udine",
       "data": "2027-09-19",
       "luogo": "UDINE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P44895a5a65-42",
-      "nome": "LII^ Maratona del Mugello",
+      "id": "H9549946404-10",
+      "nome": "XXXVIII^ Stramaxima",
+      "data": "2027-09-19",
+      "luogo": "CASAMASSIMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1bb783b0b2-10",
+      "nome": "XVI^ Scalata delle Veneri",
+      "data": "2027-09-25",
+      "luogo": "PARABITA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H94142403c3-10",
+      "nome": "XXX^ Palio delle Porte",
+      "data": "2027-09-25",
+      "luogo": "MARTINENGO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc7f1730527-10",
+      "nome": "III^ River Run Valtellina 10 Km",
+      "data": "2027-09-26",
+      "luogo": "SONDRIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "He869163ae8-10",
+      "nome": "III^ Trofeo Riccardo Voltarelli",
+      "data": "2027-09-26",
+      "luogo": "CROSIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H984abe61e2-21",
+      "nome": "III^ Viterbo Half Marathon - Citta' dei Papi",
+      "data": "2027-09-26",
+      "luogo": "VITERBO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9dbbe82b56-10",
+      "nome": "I^ 25010 Run",
+      "data": "2027-09-26",
+      "luogo": "SAN ZENO NAVIGLIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4810e10852-21",
+      "nome": "I^ Mezza Maratona Passi di Legalita' Misiliscemi",
+      "data": "2027-09-26",
+      "luogo": "MISILISCEMI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H824521f0f7-21",
+      "nome": "I^ Mezzapadana",
+      "data": "2027-09-26",
+      "luogo": "CAPPELLA DE' PICENARDI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H66249e3728-42",
+      "nome": "LIII^ Maratona del Mugello",
       "data": "2027-09-26",
       "luogo": "BORGO SAN LORENZO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P828e577429-21",
+      "id": "H435a4f9ee3-10",
+      "nome": "VI^ Trofeo dell'Uva Italia Citta' di Canicatti'",
+      "data": "2027-09-26",
+      "luogo": "CANICATTì",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3871d409ac-21",
       "nome": "V^ River Run Valtellina Half Marathon",
       "data": "2027-09-26",
       "luogo": "SONDRIO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P51f43bd335-21",
+      "id": "Hb6508f0513-10",
+      "nome": "V^ Run51",
+      "data": "2027-09-26",
+      "luogo": "ISTRANA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2af9f1465e-21",
       "nome": "XVIII^ Pantano Half Marathon",
       "data": "2027-09-26",
       "luogo": "PIGNOLA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P28651a11b0-21",
+      "id": "Hf8139de490-21",
       "nome": "XVI^ Trento Half Marathon",
       "data": "2027-09-26",
       "luogo": "TRENTO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pfbd07dd172-21",
+      "id": "H3b6cc8e914-10",
+      "nome": "XV^ Giro delle Mura di Loano 'Memorial Paolo Romanisio'",
+      "data": "2027-09-26",
+      "luogo": "LOANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbe0fae09d5-10",
+      "nome": "XXXVIII^ Gran Premio Parco Commerciale Le Fornaci",
+      "data": "2027-09-26",
+      "luogo": "BEINASCO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8a7ea8e00a-10",
+      "nome": "X^ Tecnorete Re Manfredi Run",
+      "data": "2027-09-26",
+      "luogo": "MANFREDONIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H0f8ba61542-10",
+      "nome": "III^ 10K Marathon Empoli",
+      "data": "2027-10-03",
+      "luogo": "EMPOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H474e242d4f-21",
       "nome": "III^ Half Marathon Empoli",
       "data": "2027-10-03",
       "luogo": "EMPOLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pbbc5c38a70-21",
+      "id": "H1141dc0b62-21",
+      "nome": "IV^ Half Marathon Lago d'Orta",
+      "data": "2027-10-03",
+      "luogo": "GOZZANO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3032c84a11-21",
       "nome": "IV^ Overborders Half Marathon Bibione - Lignano Sabbiadoro",
       "data": "2027-10-03",
       "luogo": "BIBIONE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf5f7dcf5ff-21",
+      "id": "Hd59fe0c747-21",
+      "nome": "IX^ Half Marathon Perla del Tirreno",
+      "data": "2027-10-03",
+      "luogo": "CEFALù",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hec803d7886-k50",
+      "nome": "VIII^ 50km di Calabria",
+      "data": "2027-10-03",
+      "luogo": "CURINGA",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 50.0
+    },
+    {
+      "id": "H243819afce-10",
+      "nome": "VI^ Trofeo Corriaugusta",
+      "data": "2027-10-03",
+      "luogo": "AUGUSTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H12457f1cfd-21",
+      "nome": "V^ Tin Bota Romagna Half Marathon",
+      "data": "2027-10-03",
+      "luogo": "FORLì",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9dc35ee780-10",
+      "nome": "XIII^ La Dieci di Vado e Quiliano",
+      "data": "2027-10-03",
+      "luogo": "VADO LIGURE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha1db042f94-10",
+      "nome": "XIII^ Strarzignano - Trofeo Autovega",
+      "data": "2027-10-03",
+      "luogo": "ARZIGNANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H60f0b7b3f9-21",
       "nome": "XII^ Andersenrun La Mezza tra le Baie",
       "data": "2027-10-03",
       "luogo": "SESTRI LEVANTE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P8ead910516-21",
+      "id": "Hc46821c075-21",
       "nome": "XII^ Telesia Half Marathon - Telesia 21K",
       "data": "2027-10-03",
       "luogo": "TELESE TERME",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pc57324476d-21",
+      "id": "H7734046826-21",
+      "nome": "XIV^ Agnolotto Half Marathon",
+      "data": "2027-10-03",
+      "luogo": "TRECATE",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3d5c901a4f-10",
+      "nome": "XV^ Putignano on the Road",
+      "data": "2027-10-03",
+      "luogo": "PUTIGNANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5dbc7ed468-21",
       "nome": "XXXII^ Mantova Half Marathon",
       "data": "2027-10-03",
       "luogo": "MANTOVA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P89cb84d9b3-21",
+      "id": "Hbbce4cd0a0-10",
+      "nome": "XXXIV^ Memorial 'Peppe Greco'",
+      "data": "2027-10-03",
+      "luogo": "SCICLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haa7ffda42d-10",
+      "nome": "XX^ Telesia 10K",
+      "data": "2027-10-03",
+      "luogo": "TELESE TERME",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4c10a5f742-10",
+      "nome": "X^ 'I Diecimila' di Alghero",
+      "data": "2027-10-03",
+      "luogo": "ALGHERO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hc3be49ef08-21",
       "nome": "X^ Alghero Half Marathon",
       "data": "2027-10-03",
       "luogo": "ALGHERO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5fed32554e-42",
+      "id": "Hb66e9ccc46-10",
+      "nome": "X^ Hipporun 10 Km di Vinovo",
+      "data": "2027-10-03",
+      "luogo": "VINOVO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4cea40b672-21",
+      "nome": "X^ Hipporun Mezza Maratona di Vinovo",
+      "data": "2027-10-03",
+      "luogo": "VINOVO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H720690e43f-42",
       "nome": "I^ Bergamo Marathon",
       "data": "2027-10-04",
       "luogo": "BERGAMO",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha56c0ce1c1-10",
+      "nome": "I^ La Dieci di Bergamo",
+      "data": "2027-10-04",
+      "luogo": "BERGAMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hca4d046b33-k50",
+      "nome": "XVII^ 50 km alla 100 km delle Alpi",
+      "data": "2027-10-09",
+      "luogo": "TORINO",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 50.0
     },
     {
       "id": "P3e58aa98aa-21",
@@ -2993,14 +5067,24 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "Pcb05d344ec-42",
+      "id": "H7139bb75ae-42",
       "nome": "III^ Maratona Reale",
       "data": "2027-10-10",
       "luogo": "VENARIA REALE",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H701fd21110-10",
+      "nome": "III^ Verona Run Fast",
+      "data": "2027-10-10",
+      "luogo": "VERONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "Pb76d7f644e-21",
@@ -3013,244 +5097,598 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "P73ae9cfd7c-21",
+      "id": "H14bc41ff13-k5",
+      "nome": "II^ La 5K di Vittoria",
+      "data": "2027-10-10",
+      "luogo": "VITTORIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H6871813d76-21",
+      "nome": "I^ Half Marathon dello Stretto",
+      "data": "2027-10-10",
+      "luogo": "MESSINA",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hefbc126f37-21",
       "nome": "I^ Villa Manin Half Marathon",
       "data": "2027-10-10",
       "luogo": "CODROIPO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pa53f743524-21",
+      "id": "Hc5792f37e7-10",
+      "nome": "LII^ Camminata di Castenaso - Circuito Citta' di Castenaso",
+      "data": "2027-10-10",
+      "luogo": "CASTENASO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5312382b39-21",
       "nome": "XIII^ La Mezza di Treviso",
       "data": "2027-10-10",
       "luogo": "TREVISO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P8cec43d1fb-21",
+      "id": "Hfb054f0ba2-21",
       "nome": "XIV^ Io21Zero97 - La Bella Corsa di Walter",
       "data": "2027-10-10",
       "luogo": "BRENO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P8c58e51e0d-21",
+      "id": "H16d53666e6-21",
       "nome": "XIV^ Una Corsa da Re Mezza Maratona",
       "data": "2027-10-10",
       "luogo": "VENARIA REALE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P4d4685d626-21",
+      "id": "H07d2663d01-21",
       "nome": "XI^ Pisa Half Marathon",
       "data": "2027-10-10",
       "luogo": "PISA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pc6301e40fe-21",
+      "id": "H027d5f0345-10",
+      "nome": "XL^ Happy Run in PSE",
+      "data": "2027-10-10",
+      "luogo": "PORTO SANT'ELPIDIO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H19e1fdafab-21",
       "nome": "XVII^ Tranincorsa",
       "data": "2027-10-10",
       "luogo": "TRANI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pcb1bb806cd-21",
+      "id": "H880b6108f4-21",
       "nome": "XXIII^ Corripavia Half Marathon",
       "data": "2027-10-10",
       "luogo": "PAVIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P4ce643e0e2-21",
+      "id": "H340fcb04a1-10",
+      "nome": "XXIV^ Strafossano Agonistica",
+      "data": "2027-10-10",
+      "luogo": "FOSSANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2d4cd55b95-21",
       "nome": "XXX^ Trofeo Sale & Saline",
       "data": "2027-10-10",
       "luogo": "TRAPANI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P26afae1de7-21",
+      "id": "H2b4a73470a-10",
+      "nome": "XXX^ Trofeo Sale & Saline (km 10)",
+      "data": "2027-10-10",
+      "luogo": "TRAPANI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H32b29f5e43-k5",
+      "nome": "II^ 5 km di Palermo",
+      "data": "2027-10-17",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "H31a905ae65-10",
+      "nome": "II^ Leccerun",
+      "data": "2027-10-17",
+      "luogo": "LECCE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H1305cb90cf-10",
+      "nome": "IV^ Brescia Park Run (km 10)",
+      "data": "2027-10-17",
+      "luogo": "BRESCIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hb67871f0e3-21",
       "nome": "IV^ Brescia Park Run (km 21,0975)",
       "data": "2027-10-17",
       "luogo": "BRESCIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pf8444a6e01-21",
+      "id": "H106302acc3-10",
+      "nome": "IV^ Oktoberfest Run",
+      "data": "2027-10-17",
+      "luogo": "RENDE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H80a6636bda-21",
       "nome": "IV^ Rome Half Marathon",
       "data": "2027-10-17",
       "luogo": "ROMA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P4b3df102b5-21",
+      "id": "H716b6aba0d-k5",
+      "nome": "I^ Certosa Run 5k",
+      "data": "2027-10-17",
+      "luogo": "CERTOSA DI PAVIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "Hbad17c0f02-10",
+      "nome": "I^ Corsa nel Ven-To",
+      "data": "2027-10-17",
+      "luogo": "BOZZOLE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2b7cb0e455-10",
+      "nome": "VIII^ La Dieci di Ancona",
+      "data": "2027-10-17",
+      "luogo": "ANCONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2d6900cddf-10",
+      "nome": "VII^ CR10RUN",
+      "data": "2027-10-17",
+      "luogo": "CREMONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4fc67823b1-10",
+      "nome": "VI^ PesGara per la Legalita'",
+      "data": "2027-10-17",
+      "luogo": "PESCARA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3961dfb9c0-10",
+      "nome": "VI^ SMOE Run 5K e 10K - San Marino 2027",
+      "data": "2027-10-17",
+      "luogo": "FALCIANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H3961dfb9c0-k5",
+      "nome": "VI^ SMOE Run 5K e 10K - San Marino 2027",
+      "data": "2027-10-17",
+      "luogo": "FALCIANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "Ha16f23d4a7-10",
+      "nome": "V^ 'Corsa dei Castelli' International Road Race U23",
+      "data": "2027-10-17",
+      "luogo": "TRIESTE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H62e0093b7b-10",
+      "nome": "V^ Corri a Marina di Modica",
+      "data": "2027-10-17",
+      "luogo": "MODICA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbd9c1412bb-10",
+      "nome": "XIV^ 10 km di Palermo",
+      "data": "2027-10-17",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H4746d1a1b9-10",
+      "nome": "XIV^ La 10 di Bardolino",
+      "data": "2027-10-17",
+      "luogo": "BARDOLINO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H69def589a5-21",
       "nome": "XIV^ Palermo International Half Marathon",
       "data": "2027-10-17",
       "luogo": "PALERMO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P259ffb9453-42",
+      "id": "H470142011b-10",
+      "nome": "XI^ Parma Marathon (10km)",
+      "data": "2027-10-17",
+      "luogo": "PARMA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf3e525385d-42",
       "nome": "XI^ Parma Marathon (42,195km)",
       "data": "2027-10-17",
       "luogo": "PARMA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5ed2a0ce92-21",
+      "id": "H7c5ffc0fa6-21",
       "nome": "XVIII^ Mezza Maratona della Ceramica Citta' di Assemini",
       "data": "2027-10-17",
       "luogo": "ASSEMINI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P86d1c3defc-21",
+      "id": "H0a8d9c5576-10",
+      "nome": "XVIII^ Mezza Maratona della Ceramica Citta' di Assemini (km 10)",
+      "data": "2027-10-17",
+      "luogo": "ASSEMINI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H0bba70d0a8-10",
+      "nome": "III^ 10000 dell'Aceto Balsamico",
+      "data": "2027-10-24",
+      "luogo": "SPILAMBERTO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf82870831e-10",
+      "nome": "II^ La 10 Scaligera",
+      "data": "2027-10-24",
+      "luogo": "VERONA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H9268e112bf-10",
+      "nome": "IX^ Trofeo Lucera Citta' d'Arte - Memorial Prof. A. Rinaldi",
+      "data": "2027-10-24",
+      "luogo": "LUCERA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Haf897516f4-10",
+      "nome": "I^ Gavardo Race - 1 Memorial Max Galeazzi",
+      "data": "2027-10-24",
+      "luogo": "GAVARDO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H6ab86dc0bd-21",
       "nome": "I^ Mezza del Volo",
       "data": "2027-10-24",
       "luogo": "GALATINA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pcd7950a2fd-21",
+      "id": "H22c976c241-21",
       "nome": "VII^ Neapolis Half Marathon",
       "data": "2027-10-24",
       "luogo": "NAPOLI",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P7c084588f4-42",
+      "id": "Hd8e63a768f-42",
       "nome": "VII^ Neapolis Marathon",
       "data": "2027-10-24",
       "luogo": "NAPOLI",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P5cc5ca64eb-21",
+      "id": "Hbd58e96ddb-10",
+      "nome": "VII^ Trofeo Sciacca Terme",
+      "data": "2027-10-24",
+      "luogo": "SCIACCA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hbc26b91c70-21",
       "nome": "VII^ Varese City Run",
       "data": "2027-10-24",
       "luogo": "VARESE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P75404c07d8-21",
+      "id": "Hd33e9f7ed2-10",
+      "nome": "VII^ Varese City Run Ten",
+      "data": "2027-10-24",
+      "luogo": "VARESE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hd81299cf31-21",
       "nome": "VI^ Venice Half Marathon",
       "data": "2027-10-24",
       "luogo": "VENEZIA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P0392bed1d2-21",
+      "id": "Hc55c5c9d9a-10",
+      "nome": "V^ La Dieci d'Autunno",
+      "data": "2027-10-24",
+      "luogo": "NOVI LIGURE",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H8089508018-21",
       "nome": "XI^ Mezza e Dieci che Vale",
       "data": "2027-10-24",
       "luogo": "TORINO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pebf35bde3e-42",
+      "id": "He8ffcfbc97-42",
       "nome": "XLI^ Venicemarathon",
       "data": "2027-10-24",
       "luogo": "VENEZIA",
       "distanza": "42",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P6e4217867b-21",
+      "id": "H6bc0a15318-21",
       "nome": "XV^ Maratonina Blu Jonio",
       "data": "2027-10-24",
       "luogo": "RIPOSTO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "Pef0472a49b-21",
+      "id": "H720d427f24-10",
+      "nome": "XXIV^ Flik Flok",
+      "data": "2027-10-24",
+      "luogo": "CASERTA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H5663218cb9-42",
+      "nome": "CAMPIONATI EUROPEI MASTER di MARATONA",
+      "data": "2027-10-31",
+      "luogo": "LUCERNA",
+      "distanza": "42",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Ha1d33e16d4-21",
+      "nome": "II^ La Mezza del Borgo",
+      "data": "2027-10-31",
+      "luogo": "NOTO",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hac1664f841-21",
       "nome": "IV^ Egnazia Half Marathon",
       "data": "2027-10-31",
       "luogo": "SAVELLETRI DI FASANO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P9975c22219-21",
-      "nome": "Laus Half Marathon",
-      "data": "2027-10-31",
-      "luogo": "LODI",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
-    },
-    {
-      "id": "Pc6f3893f0d-21",
+      "id": "H166f78c14a-21",
       "nome": "V^ Costa dei Trabocchi BCC Half Marathon",
       "data": "2027-10-31",
       "luogo": "ORTONA",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H37201e608a-10",
+      "nome": "V^ Giro Podistico Int.le Citta' di Palermo V Trofeo della Legalita'",
+      "data": "2027-10-31",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H88050f0d95-10",
+      "nome": "V^ La 10 km della Perla dello Jonio",
+      "data": "2027-10-31",
+      "luogo": "SOVERATO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H96ae72f9f7-10",
+      "nome": "XIII^ Mezza Maratona “Citta' di Foligno” e Fasten 10km",
+      "data": "2027-10-31",
+      "luogo": "FOLIGNO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P656373e6cf-21",
@@ -3263,34 +5701,54 @@
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
     },
     {
-      "id": "Pef3e690c4b-21",
+      "id": "Heb2b78ad4e-21",
+      "nome": "XII^ Laus Half Marathon",
+      "data": "2027-10-31",
+      "luogo": "LODI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "H2f8985b1e4-21",
       "nome": "XII^ RunRivieraRun Half Marathon",
       "data": "2027-10-31",
       "luogo": "FINALE LIGURE",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P9f653e657c-21",
+      "id": "H14abfa9be8-10",
+      "nome": "XLI^ Stracittadina Novolese",
+      "data": "2027-10-31",
+      "luogo": "NOVOLI",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Hf20cd5d3a8-21",
       "nome": "XXVIII^ Maratonina Citta' di Arezzo",
       "data": "2027-10-31",
       "luogo": "AREZZO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "P068f8d6458-21",
+      "id": "Hebb2d0301a-21",
       "nome": "XXXII^ Strasalerno Half Marathon",
       "data": "2027-10-31",
       "luogo": "SALERNO",
       "distanza": "21",
       "annullata": false,
-      "fonte": "FIDAL maratone e mezze",
-      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "P8f06f86f3a-21",
