@@ -1,0 +1,142 @@
+{
+ "items": [
+  {
+   "id": "x13339",
+   "userId": 0,
+   "firstName": "LUIGI",
+   "lastName": "VERDI",
+   "editionId": 102457,
+   "pid": 13339,
+   "raceId": 63516,
+   "position": 2210,
+   "columns": {
+    "bib": "13339",
+    "name": "VERDI LUIGI",
+    "gender": "M",
+    "officialTime": "03:29:30",
+    "realTime": "03:28:41",
+    "absolutePosition": "2210",
+    "positionInCategory": "8",
+    "positionInGender": "2210",
+    "category": "SM35",
+    "nationality": "ITA",
+    "teamName": "G.P. PARCO ALPI APUANE",
+    "yearOfBirth": "1991",
+    "gapTime": "+20:09"
+   },
+   "messageId": null
+  },
+  {
+   "id": "x4021",
+   "userId": 0,
+   "firstName": "LUIGINO",
+   "lastName": "VERDI",
+   "editionId": 102457,
+   "pid": 4021,
+   "raceId": 63516,
+   "position": 8800,
+   "columns": {
+    "bib": "4021",
+    "name": "VERDI LUIGINO",
+    "gender": "M",
+    "officialTime": "04:51:02",
+    "realTime": "04:49:13",
+    "absolutePosition": "8800",
+    "positionInCategory": "8",
+    "positionInGender": "8800",
+    "category": "SM65",
+    "nationality": "ITA",
+    "teamName": "RUNCARD",
+    "yearOfBirth": "1960",
+    "gapTime": "+20:09"
+   },
+   "messageId": null
+  },
+  {
+   "id": "x7310",
+   "userId": 0,
+   "firstName": "LUIGI",
+   "lastName": "VERDI",
+   "editionId": 102457,
+   "pid": 7310,
+   "raceId": 63516,
+   "position": 6012,
+   "columns": {
+    "bib": "7310",
+    "name": "VERDI LUIGI",
+    "gender": "M",
+    "officialTime": "04:02:10",
+    "realTime": "04:00:58",
+    "absolutePosition": "6012",
+    "positionInCategory": "8",
+    "positionInGender": "6012",
+    "category": "SM40",
+    "nationality": "ITA",
+    "teamName": "PODISTICA ROMANA",
+    "yearOfBirth": "1984",
+    "gapTime": "+20:09"
+   },
+   "messageId": null
+  },
+  {
+   "id": "x9002",
+   "userId": 0,
+   "firstName": "MARIO",
+   "lastName": "VERDI",
+   "editionId": 102457,
+   "pid": 9002,
+   "raceId": 63516,
+   "position": 5900,
+   "columns": {
+    "bib": "9002",
+    "name": "VERDI MARIO",
+    "gender": "M",
+    "officialTime": "03:59:00",
+    "realTime": "03:58:20",
+    "absolutePosition": "5900",
+    "positionInCategory": "8",
+    "positionInGender": "5900",
+    "category": "SM45",
+    "nationality": "ITA",
+    "teamName": "",
+    "yearOfBirth": "1979",
+    "gapTime": "+20:09"
+   },
+   "messageId": null
+  },
+  {
+   "id": "x9003",
+   "userId": 0,
+   "firstName": "LUIGI",
+   "lastName": "VERDI",
+   "editionId": 102457,
+   "pid": 9003,
+   "raceId": 63516,
+   "position": 0,
+   "columns": {
+    "bib": "9003",
+    "name": "VERDI LUIGI",
+    "gender": "M",
+    "officialTime": "",
+    "realTime": "",
+    "absolutePosition": "0",
+    "positionInCategory": "8",
+    "positionInGender": "0",
+    "category": "SM50",
+    "nationality": "ITA",
+    "teamName": "RITIRATI ASD",
+    "yearOfBirth": "1975",
+    "gapTime": "+20:09"
+   },
+   "messageId": null
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "pageSize": 100,
+  "totalItems": 0,
+  "totalPages": 0,
+  "hasNextPage": false,
+  "hasPreviousPage": false
+ }
+}

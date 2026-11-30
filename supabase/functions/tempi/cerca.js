@@ -1,7 +1,11 @@
 // RaceBuddy – funzione "tempi" (Supabase Edge Function). Logica pura: fetch arriva da fuori, così si prova in Node.
 //
-// POST {nome, cognome[, anno][, codice]}
-//   Cerca i risultati ufficiali su 10 km, mezza e maratona di chi si chiama così, in due fonti pubbliche:
+// POST {nome, cognome[, anno][, codice][, gare]}
+//   Cerca i risultati ufficiali su 10 km, mezza e maratona di chi si chiama così, in queste fonti pubbliche:
+//   - ENDU (endu.net, da novembre 2026, PRIMA fonte): solo sulle `gare` mandate dall'app ([{nome, data, distanza, km}],
+//     al massimo 12: la gara appena corsa o quelle già corse dell'app), una per una: gara per nome e data, percorso per
+//     distanza, classifica generale filtrata per cognome. Sempre il tempo effettivo (real time), mai quello allo sparo.
+//     Se ENDU ci blocca (401/403/429) la fonte risponde "bloccato" (vedi ENDU più sotto).
 //   - Gare Podistiche Lazio (garepodistichelazio.it): una pagina per nome, dal 2019, anche le non competitive.
 //     Gli omonimi finiscono nella stessa pagina: si separano per società.
 //   - FIDAL (fidal.it): ricerca atleti, poi la scheda di ognuno con lo stesso nome (gare FIDAL dal 2005).
@@ -12,12 +16,13 @@
 //     Niente società: gli omonimi si separano per nazionalità e sesso, e la scelta resta al runner.
 //   `anno` (facoltativo) limita Gare Podistiche Lazio a quell'anno (per il tempo di una gara appena corsa).
 //   `codice` (facoltativo) è il codice della società sulla tessera (es. RM123): mette quella persona davanti in FIDAL.
-//   Risposta: { persone: [{ id, fonte, nome, societa, codice, categoria, risultati: [...] }], fonti: { gpl, fidal, mview } }
+//   Risposta: { persone: [{ id, fonte, nome, societa, codice, categoria, risultati: [...] }], fonti: { endu, gpl, fidal, mview } }
+//   (fonti.endu c'è solo se sono arrivate gare: "ok", "errore" o "bloccato"; le persone di ENDU hanno anche `nato`, l'anno di nascita)
 //   (le persone di MarathonView hanno anche `paese`, la nazionalità in tre lettere, e `descr` da mostrare al posto della società)
 //
 // Il nome serve solo alla ricerca: non si salva da nessuna parte. Si interroga una pagina per volta, solo su richiesta.
 //
-// POST {azione:"certifica", nome, cognome[, anno][, codice], persone:[id], risultati:[id]}  (classifiche del gruppo)
+// POST {azione:"certifica", nome, cognome[, anno][, codice][, gare], persone:[id], risultati:[id]}  (classifiche del gruppo)
 //   Con il codice del telefono nell'intestazione x-racebuddy-token. Rifà la stessa ricerca, tiene solo i risultati
 //   scelti delle persone scelte (quelli che esistono davvero nelle classifiche ufficiali) e li registra nel database con
 //   la chiave segreta (funzione _registra_certificati: certificati se il nome cercato è quello del membro, altrimenti al
@@ -26,7 +31,7 @@
 //
 // POST {azione:"soci_cerca", gara}  e  {azione:"soci_carica", gara, scelte:[{membro_id, persona, risultato}]}  (direttivo)
 //   Tempi di una gara della società per tutti i soci che partecipano (_soci_gara: solo direttivo, gara corsa da non più
-//   di 30 giorni). Per ogni socio una ricerca col nome del gruppo (Gare Podistiche Lazio dell'anno, poi FIDAL): "pronto"
+//   di 30 giorni). Per ogni socio una ricerca col nome del gruppo (ENDU sulla gara, poi Gare Podistiche Lazio dell'anno, poi FIDAL): "pronto"
 //   se c'è un solo risultato con la società del gruppo (le società dei tempi che i soci si sono certificati da soli,
 //   più il nome del gruppo), "confermare" se il nome c'è ma la società no, "fermo" chi ha già un tempo certificato o un
 //   esito senza tempo, "assente" chi non c'è. soci_carica rifà la ricerca dei soli scelti e li scrive con
@@ -38,7 +43,7 @@ export const MVIEW = "https://marathonview.net";
 export const PRIMO_ANNO_GPL = 2019;
 const UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Mobile Safari/537.36 RaceBuddy";
 const MAX_SCHEDE_FIDAL = 4;
-const ORDINE_FONTI = ["gpl", "fidal", "mview"];
+const ORDINE_FONTI = ["endu", "gpl", "fidal", "mview"];
 const DISTANZE = { "10": 10, "21": 21.0975, "42": 42.195 };
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", agrave: "à", egrave: "è", eacute: "é", igrave: "ì", ograve: "ò", ugrave: "ù", raquo: "»", laquo: "«" };
@@ -183,6 +188,101 @@ export function personeMview(gare, nome) {
   }).sort((a, b) => (b.paese === "ita") - (a.paese === "ita") || b.gare - a.gare);
 }
 
+// ---------------------------------------------------------------- ENDU (novembre 2026, prima fonte)
+// ENDU (endu.net, EvoData: OTC, SDAM, WinningTime e TDS) ha il tempo effettivo (real time) di gran parte delle gare
+// italiane cronometrate col chip. Si legge la stessa API JSON che usa il sito (senza login): gara per nome e data →
+// percorsi → classifica generale filtrata per cognome. Il robots.txt chiude /api/ e i termini vietano l'estrazione:
+// scelta di Luca (30/11/2026) farlo lo stesso, poche chiamate e solo su richiesta; se ENDU ci blocca, la fonte risponde
+// "bloccato" e il controllo salute manda l'avviso. Niente ricerca per atleta su tutte le gare (serve il login): ENDU
+// lavora solo gara per gara, sulle gare che l'app conosce.
+export const ENDU = "https://www.endu.net";
+// Parole che non distinguono una gara dall'altra (non bastano da sole per dire che è la stessa)
+const PAROLE_VUOTE = new Set(["maratona", "marathon", "maratonina", "mezza", "half", "corsa", "run", "running", "race", "trofeo", "memorial",
+  "citta", "della", "delle", "dello", "degli", "del", "di", "da", "per", "the", "km", "edizione", "ed", "gara", "podistica", "strada", "city", "international", "internazionale"]);
+const paroleGara = (s) => chiave(s).split(" ").filter((w) => w.length >= 3 && !/^\d+$/.test(w) && !/^\d+(a|o|ma|mo)$/.test(w) && !PAROLE_VUOTE.has(w));
+/** Nome della gara per la ricerca su ENDU: senza numero dell'edizione, anno e simboli ("42ª Firenze Marathon 2026" → "Firenze Marathon"). */
+export function nomeRicercaEndu(nome) {
+  return String(nome || "").replace(/\b\d{1,3}\s*[°ªº^]\s*/g, " ").replace(/\b(19|20)\d{2}\b/g, " ").replace(/\b\d{1,3}(a|o|ma|mo)\b/gi, " ")
+    .replace(/\bedizione\b/gi, " ").replace(/[^\p{L}\p{N}' -]+/gu, " ").replace(/(^|\s)-+(?=\s|$)/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
+}
+const giorni = (a, b) => Math.round((Date.parse(`${a}T12:00:00Z`) - Date.parse(`${b}T12:00:00Z`)) / 864e5);
+/** Data (AAAA-MM-GG) a Roma di un istante ISO di ENDU ("2026-11-29T07:30:00.000Z" → "2026-11-29"). */
+export const dataRoma = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(d); };
+/** Dalla ricerca eventi di ENDU l'edizione della gara: corsa su strada, classifica pubblicata su ENDU, entro un giorno
+ *  dalla data e, se il nome ha parole che lo distinguono, almeno una in comune. Tra più candidate: la data giusta, poi il punteggio. */
+export function scegliEdizioneEndu(items, gara) {
+  const voglio = paroleGara(gara.nome);
+  const ok = (items || []).filter((e) => e && e.id && e.results && e.results.type === "dynamic"
+    && (!e.sport || e.sport.id === "running")
+    && Math.abs(giorni(dataRoma(e.date && e.date.from), gara.data)) <= 1
+    && (!voglio.length || paroleGara(e.name).some((w) => voglio.includes(w))));
+  ok.sort((a, b) => Math.abs(giorni(dataRoma(a.date.from), gara.data)) - Math.abs(giorni(dataRoma(b.date.from), gara.data)) || (b.score || 0) - (a.score || 0));
+  return ok[0] || null;
+}
+/** Km di un percorso di ENDU dal nome ("Marathon" 42,195; "Half Marathon", "Mezza", "21K" 21,0975; "10 Km" 10; "Family run 3 km" 3). */
+export function kmPercorsoEndu(nome) {
+  const n = chiave(nome);
+  if (/\b(half|mezza|maratonina|21k|21 km|21 1 km|21 097)\b/.test(n)) return DISTANZE["21"];
+  if (/\b(marathon|maratona|42k|42 km|42 195)\b/.test(n)) return DISTANZE["42"];
+  const m = n.match(/\b(\d+(?: \d+)?)\s*(?:km|k)\b/) || n.match(/^(\d+(?: \d+)?)$/);
+  return m ? Number(m[1].replace(" ", ".")) : null;
+}
+const NON_COMP = /\b(non competitiva|ludico|ludica|motoria|walk|walking|nordic|family|kids|bimbi|bambini|staffetta|relay|camminata|fun run)\b/;
+/** Il percorso della gara: quello con i km più vicini alla distanza (entro 1 km per le classiche, 1,5 km per le altre),
+ *  la competitiva prima della non competitiva; un solo percorso senza km nel nome vale. Poi la classifica generale. */
+export function scegliPercorsoEndu(settings, gara) {
+  const races = (settings && settings.races) || [], voglio = gara.km || DISTANZE[gara.distanza], tol = gara.km ? 1.5 : 1;
+  const cand = races.map((r) => ({ r, km: kmPercorsoEndu(r.name), nc: NON_COMP.test(chiave(r.name)) }))
+    .filter((x) => x.km != null && Math.abs(x.km - voglio) <= tol)
+    .sort((a, b) => a.nc - b.nc || Math.abs(a.km - voglio) - Math.abs(b.km - voglio));
+  let scelto = cand[0];
+  if (!scelto && races.length === 1 && kmPercorsoEndu(races[0].name) == null) scelto = { r: races[0], km: voglio };
+  if (!scelto) return null;
+  const cat = (scelto.r.categories || []).find((c) => c.name === "general") || (scelto.r.categories || [])[0];
+  const opz = cat && ((cat.options || []).find((o) => o.type === "general") || (cat.options || [])[0]);
+  if (!opz) return null;
+  return { raceId: scelto.r.id, categoryId: cat.id, optionId: opz.id, km: scelto.km, colonne: opz.columns || [] };
+}
+/** Righe della classifica ENDU dell'atleta cercato → risultati (km: quelli veri della gara nell'app, se ne ha, altrimenti
+ *  quelli del percorso). Sempre il tempo effettivo (realTime): se la classifica
+ *  ha la colonna e la riga non ce l'ha, la riga non vale (mai il tempo allo sparo). Solo se la gara non ha proprio il
+ *  real time (un tempo solo per tutti) vale il tempo ufficiale. Nome e cognome in qualsiasi ordine (tutte le parole). */
+export function leggiEndu(items, nome, edizione, percorso, gara) {
+  const voglio = chiave(nome).split(" ").filter(Boolean), out = [], conReal = (percorso.colonne || []).includes("realTime");
+  for (const it of items || []) {
+    const c = (it && it.columns) || {}, chi = chiave(`${it.firstName || ""} ${it.lastName || ""}`).split(" ");
+    if (!voglio.length || !voglio.every((w) => chi.includes(w))) continue;
+    const sec = secondi(conReal ? c.realTime : (c.realTime || c.officialTime));
+    if (!sec) continue;
+    out.push({ data: gara.data, gara: String(edizione.name || "").trim().slice(0, 120), luogo: (edizione.location && edizione.location.city) || "",
+      km: gara.km || percorso.km, tempo: hms(sec), secondi: sec, societa: String(c.teamName || "").trim(), categoria: String(c.category || "").slice(0, 12),
+      nato: /^\d{4}$/.test(c.yearOfBirth || "") ? c.yearOfBirth : "", nomeEndu: `${it.firstName || ""} ${it.lastName || ""}`.trim() });
+  }
+  return out;
+}
+/** ENDU: una "persona" per nome e anno di nascita (la società può cambiare da una gara all'altra). */
+export function personeEndu(gare, nome) {
+  const per = new Map();
+  for (const g of gare) {
+    const k = `${parole(g.nomeEndu || nome).replace(/ /g, "-")}-${g.nato || "x"}`;
+    if (!per.has(k)) per.set(k, { nato: g.nato, tutte: [] });
+    const p = per.get(k); p.tutte.push(g);
+    if (g.data >= (p.ultima || "")) { p.ultima = g.data; p.societa = g.societa; p.categoria = g.categoria; }
+  }
+  return [...per.entries()].map(([k, p]) => ({
+    id: `endu:${k}`, fonte: "endu", nome, societa: p.societa || "", codice: "", categoria: p.categoria || "", nato: p.nato || "",
+    gare: p.tutte.length, risultati: soloGara(p.tutte, "endu").map(({ nato, nomeEndu, ...r }) => r),
+  })).sort((a, b) => b.gare - a.gare);
+}
+/** Le gare che l'app manda alla ricerca (quelle su cui cercare in ENDU): nome, data, distanza, km. Al massimo 12. */
+export function gareValide(lista) {
+  return (Array.isArray(lista) ? lista : []).filter((g) => g && typeof g.nome === "string" && g.nome.trim().length >= 3 && g.nome.length <= 120
+    && /^\d{4}-\d{2}-\d{2}$/.test(g.data || "") && ["10", "21", "42"].includes(String(g.distanza)))
+    .map((g) => ({ nome: g.nome.trim(), data: g.data, distanza: String(g.distanza), ...(Number(g.km) >= KM_MIN && Number(g.km) <= KM_MAX && !distanzaDaKm(Number(g.km)) ? { km: Number(g.km) } : {}) }))
+    .filter((g, i, a) => a.findIndex((x) => x.data === g.data && x.distanza === g.distanza && x.nome === g.nome) === i)
+    .slice(0, 12);
+}
+
 /** Tiene 10 km, mezza e maratona e le altre distanze 5-50 km (con km_reali) con un passo credibile, dalla più recente. */
 function soloGara(lista, fonte) {
   return lista
@@ -247,6 +347,46 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     finally { clearTimeout(t); }
   };
 
+  // ENDU risponde JSON. 401/403/429 = ci ha bloccati: l'errore lo dice, la fonte diventa "bloccato".
+  const jsonEndu = async (percorso) => {
+    const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      const r = await fetchImpl(`${ENDU}${percorso}`, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: ctrl.signal });
+      if ([401, 403, 429].includes(r.status)) { const e = new Error(`ENDU HTTP ${r.status}`); e.bloccato = true; throw e; }
+      if (!r.ok) throw new Error(`ENDU HTTP ${r.status}`);
+      return await r.json();
+    } finally { clearTimeout(t); }
+  };
+  // Edizione e percorso di una gara su ENDU (una volta per richiesta: il direttivo cerca tanti soci sulla stessa gara)
+  function trovaEndu(gara, memo) {
+    const k = `${gara.data}|${gara.distanza}|${gara.km || ""}|${gara.nome}`;
+    if (!memo.has(k)) memo.set(k, (async () => {
+      const da = new Date(Date.parse(`${gara.data}T12:00:00Z`) - 864e5).toISOString().slice(0, 10), a = new Date(Date.parse(`${gara.data}T12:00:00Z`) + 864e5).toISOString().slice(0, 10);
+      const q = new URLSearchParams({ searchText: nomeRicercaEndu(gara.nome), dateFrom: da, dateTo: a, pageSize: "10" });
+      const ev = await jsonEndu(`/api/events?${q}`);
+      const edizione = scegliEdizioneEndu(ev && ev.items, gara);
+      if (!edizione) return null;
+      const percorso = scegliPercorsoEndu(await jsonEndu(`/api/results/events/${edizione.id}/settings`), gara);
+      return percorso ? { edizione, percorso } : null;
+    })());
+    return memo.get(k);
+  }
+  async function cercaEnduGara(nome, cognome, gara, memo) {
+    const t = await trovaEndu(gara, memo);
+    if (!t) return [];
+    const { edizione, percorso } = t;
+    const q = new URLSearchParams({ editionId: edizione.id, raceId: percorso.raceId, categoryId: percorso.categoryId, optionId: percorso.optionId, searchText: cognome, page: "1", pageSize: "100" });
+    const j = await jsonEndu(`/api/results?${q}`);
+    return leggiEndu(j && j.items, `${nome} ${cognome}`, edizione, percorso, gara);
+  }
+  // Tutte le gare richieste, tre alla volta. Una gara che non risponde non ferma le altre; se ENDU ci blocca, sì.
+  async function cercaEndu(nome, cognome, gare, memo = new Map()) {
+    let errori = 0, ultimo = null;
+    const esiti = await aGruppi(gare, 3, (g) => cercaEnduGara(nome, cognome, g, memo).catch((e) => { if (e.bloccato) throw e; errori++; ultimo = e; return []; }));
+    if (errori && errori === gare.length) throw ultimo;
+    return personeEndu(esiti.flat(), `${nome} ${cognome}`);
+  }
+
   async function cercaGpl(nome, cognome, anno) {
     const na = encodeURIComponent(`${cognome} ${nome}`.toUpperCase());
     const ora = adesso().getFullYear(), anni = anno ? [anno] : Array.from({ length: ora - PRIMO_ANNO_GPL + 1 }, (_, i) => PRIMO_ANNO_GPL + i);
@@ -273,10 +413,14 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     return personeMview(gare, chi);
   }
 
-  async function cerca(nome, cognome, anno, codice) {
-    const fonti = { gpl: cercaGpl(nome, cognome, anno), fidal: cercaFidal(nome, cognome, codice), mview: cercaMview(nome, cognome, anno) };
+  // ENDU solo se l'app manda le gare (lavora gara per gara): è la prima fonte, con il tempo effettivo.
+  async function cerca(nome, cognome, anno, codice, gare = []) {
+    const fonti = { ...(gare.length ? { endu: cercaEndu(nome, cognome, gare) } : {}), gpl: cercaGpl(nome, cognome, anno), fidal: cercaFidal(nome, cognome, codice), mview: cercaMview(nome, cognome, anno) };
     const esiti = await Promise.allSettled(Object.values(fonti)), stato = {}, persone = [];
-    Object.keys(fonti).forEach((k, i) => { stato[k] = esiti[i].status === "fulfilled" ? "ok" : "errore"; if (esiti[i].status === "fulfilled") persone.push(...esiti[i].value); });
+    Object.keys(fonti).forEach((k, i) => {
+      stato[k] = esiti[i].status === "fulfilled" ? "ok" : esiti[i].reason && esiti[i].reason.bloccato ? "bloccato" : "errore";
+      if (esiti[i].status === "fulfilled") persone.push(...esiti[i].value);
+    });
     return { persone: persone.filter((p) => p.gare > 0), fonti: stato };
   }
 
@@ -288,7 +432,7 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     return [...new Uint8Array(h)].map((x) => x.toString(16).padStart(2, "0")).join("");
   }
 
-  async function certifica(req, b, nome, cognome, anno, codice) {
+  async function certifica(req, b, nome, cognome, anno, codice, gare) {
     if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return json({ errore: "certificazione non configurata" }, 503);
     const hash = await impronta(req);
     if (!hash) return json({ errore: "manca il codice del telefono" }, 401);
@@ -296,8 +440,8 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     const chiPersone = Array.isArray(b.persone) ? b.persone.filter(idOk).slice(0, 8) : [];
     const chiRisultati = Array.isArray(b.risultati) ? b.risultati.filter(idOk).slice(0, 200) : [];
     if (!chiPersone.length || !chiRisultati.length) return json({ errore: "scegli persone e risultati" }, 400);
-    const { persone } = await cerca(nome, cognome, anno, codice);
-    // Gare Podistiche Lazio prima di FIDAL (ha il nome della gara), poi MarathonView: a parità di gara vince la prima
+    const { persone } = await cerca(nome, cognome, anno, codice, gare);
+    // ENDU prima (tempo effettivo), poi Gare Podistiche Lazio (ha il nome della gara), FIDAL e MarathonView: a parità di gara vince la prima
     const righe = [], viste = new Set();
     for (const p of persone.filter((x) => chiPersone.includes(x.id)).sort((x, y) => ORDINE_FONTI.indexOf(x.fonte) - ORDINE_FONTI.indexOf(y.fonte))) {
       for (const r of p.risultati.filter((x) => chiRisultati.includes(x.id))) {
@@ -327,15 +471,16 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     if (!r.ok) { const e = new Error(String(j.message || "non riuscito").slice(0, 160)); e.status = r.status >= 500 ? 502 : 400; throw e; }
     return j;
   }
-  // I risultati di un socio su quella gara (stesso giorno e distanza): prima Gare Podistiche Lazio, poi FIDAL se lì
-  // non c'è. Un candidato per persona trovata.
-  async function cercaSocio(completo, gara) {
+  // I risultati di un socio su quella gara (stesso giorno e distanza): prima ENDU (tempo effettivo), poi Gare
+  // Podistiche Lazio, poi FIDAL se lì non c'è. Un candidato per persona trovata. `memo`: la gara su ENDU si cerca una volta.
+  async function cercaSocio(completo, gara, memo = new Map()) {
     const anno = Number(String(gara.data).slice(0, 4)), out = [], viste = new Set();
     const prendi = (persone) => { for (const p of persone) for (const r of p.risultati) if (r.data === gara.data && r.distanza === gara.distanza && !viste.has(p.id)) {
       viste.add(p.id);
       out.push({ persona: p.id, risultato: r.id, fonte: p.fonte, nome: p.nome, societa: p.societa || "", categoria: r.categoria || p.categoria || "", secondi: r.secondi, tempo: r.tempo, gara_nome: r.gara || r.luogo || "", ...(r.km_reali ? { km_reali: r.km_reali } : {}) });
     } };
-    const div = divisioniNome(completo);
+    const div = divisioniNome(completo), ge = gareValide([gara]);
+    if (ge.length) for (const [n, c] of div) { prendi(await cercaEndu(n, c, ge, memo).catch(() => [])); if (out.length) return out; }
     for (const [n, c] of div) { prendi(await cercaGpl(n, c, anno).catch(() => [])); if (out.length) return out; }
     if (div.length) prendi(await cercaFidal(div[0][0], div[0][1], "").catch(() => []));
     return out;
@@ -348,12 +493,12 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     let st;
     try { st = await db("_soci_gara", { p_hash: hash, p_gara: b.gara }); } catch (e) { return json({ errore: e.message }, e.status); }
     const gara = st.gara, societa = [...(st.societa || []), st.gruppo || ""].filter(Boolean);
-    const tutti = (st.soci || []).slice(0, 120);
+    const tutti = (st.soci || []).slice(0, 120), memo = new Map();
     if (b.azione === "soci_cerca") {
       const esiti = await aGruppi(tutti, 6, async (x) => {
         const pre = classificaSocio(x, [], societa);
         if (pre.tipo === "fermo") return { membro_id: x.id, nome: x.nome, ...pre };
-        return { membro_id: x.id, nome: x.nome, ...classificaSocio(x, await cercaSocio(x.nome, gara), societa) };
+        return { membro_id: x.id, nome: x.nome, ...classificaSocio(x, await cercaSocio(x.nome, gara, memo), societa) };
       });
       return json({ gara, societa, soci: esiti });
     }
@@ -364,7 +509,7 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     const righe = (await aGruppi(scelte, 6, async (sc) => {
       const x = perId.get(sc.membro_id);
       if (!x || classificaSocio(x, [], societa).tipo === "fermo") return null;
-      const c = (await cercaSocio(x.nome, gara)).find((y) => y.persona === sc.persona && y.risultato === sc.risultato);
+      const c = (await cercaSocio(x.nome, gara, memo)).find((y) => y.persona === sc.persona && y.risultato === sc.risultato);
       return c ? { membro_id: x.id, secondi: c.secondi, fonte: c.fonte, categoria: c.categoria, societa: c.societa, gara_nome: c.gara_nome, ...(c.km_reali ? { km_reali: c.km_reali } : {}) } : null;
     })).filter(Boolean);
     if (!righe.length) return json({ caricati: 0, saltati: scelte.length });
@@ -383,7 +528,8 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     const nome = b.nome.trim().replace(/\s+/g, " "), cognome = b.cognome.trim().replace(/\s+/g, " ");
     const anno = Number.isInteger(b.anno) && b.anno >= PRIMO_ANNO_GPL && b.anno <= adesso().getFullYear() ? b.anno : null;
     const codice = typeof b.codice === "string" && /^[A-Z]{2}\d{1,4}$/i.test(b.codice) ? b.codice.toUpperCase() : "";
-    if (b.azione === "certifica") return certifica(req, b, nome, cognome, anno, codice);
-    return json(await cerca(nome, cognome, anno, codice));
+    const gare = gareValide(b.gare);
+    if (b.azione === "certifica") return certifica(req, b, nome, cognome, anno, codice, gare);
+    return json(await cerca(nome, cognome, anno, codice, gare));
   };
 }

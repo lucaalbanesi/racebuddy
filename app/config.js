@@ -10,7 +10,7 @@ window.RB_CONFIG = {
   // (vedi docs/login-strava.md).
   login: false,
   strava: true,
-  // Tempi dalle classifiche (Gare Podistiche Lazio e FIDAL) con la Edge Function "tempi".
+  // Tempi dalle classifiche (ENDU, Gare Podistiche Lazio, FIDAL e MarathonView) con la Edge Function "tempi".
   tempi: true,
   // Buddy, la chat AI su scarpe, integratori e allenamento (Edge Function "buddy", Groq).
   // Spento a novembre 2026: rimettere true per riaccenderlo (la funzione online e il segreto restano).

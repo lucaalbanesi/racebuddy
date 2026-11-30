@@ -1,0 +1,28 @@
+{
+ "editionId": 5,
+ "races": [
+  {
+   "id": 1,
+   "name": "Corsa",
+   "categories": [
+    {
+     "id": 0,
+     "name": "general",
+     "options": [
+      {
+       "id": 2,
+       "name": "Generale",
+       "type": "general",
+       "columns": [
+        "absolutePosition",
+        "bib",
+        "name",
+        "officialTime"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

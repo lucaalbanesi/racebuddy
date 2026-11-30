@@ -41,7 +41,8 @@ create index if not exists risultati_gruppo_membro on public.risultati_gruppo (m
 alter table public.risultati_gruppo add column if not exists km_reali numeric(6,3) check (km_reali between 5 and 50);
 alter table public.risultati_gruppo enable row level security;
 
--- Fonti dei tempi aggiunte dopo Gare Podistiche Lazio e FIDAL (ottobre 2026: MarathonView, le maratone all'estero).
+-- Fonti dei tempi aggiunte dopo Gare Podistiche Lazio e FIDAL (ottobre 2026: MarathonView, le maratone all'estero;
+-- novembre 2026: ENDU, il tempo effettivo).
 -- Una riga = una fonte accettata da _registra_certificati. Per 30 giorni da quando è accesa (attiva_dal) chi partecipa
 -- recupera da quella fonte anche le gare degli anni scorsi, anche se il suo recupero è chiuso; nell'app la scheda
 -- "Nuove fonti per le gare: …" (stato_classifiche → io.fonti_nuove). Per una fonte nuova basta una riga qui (e la
@@ -55,6 +56,8 @@ create table if not exists public.fonti_tempi (
 alter table public.fonti_tempi enable row level security;
 revoke all on public.fonti_tempi from anon, authenticated;
 insert into public.fonti_tempi (fonte, nome, cosa) values ('mview', 'MarathonView', 'le maratone all''estero') on conflict (fonte) do nothing;
+-- novembre 2026: ENDU, prima fonte, il tempo effettivo (real time) delle gare cronometrate col chip
+insert into public.fonti_tempi (fonte, nome, cosa) values ('endu', 'ENDU', 'il tempo effettivo delle gare col chip') on conflict (fonte) do nothing;
 -- il vincolo sulla fonte non è più un elenco fisso (le tabelle già create avevano gpl, fidal, manuale)
 alter table public.risultati_gruppo drop constraint if exists risultati_gruppo_fonte_check;
 alter table public.risultati_gruppo add constraint risultati_gruppo_fonte_check check (fonte ~ '^[a-z]{2,12}$');

@@ -94,3 +94,13 @@ jobs:
           print('fonti', j.get('fonti'), '| persone', len(p), '| risultati', sum(len(x['risultati']) for x in p), '| maratone', sum(1 for x in p for r in x['risultati'] if r['distanza']=='42'), '| estere MarathonView', sum(len(x['risultati']) for x in p if x['fonte']=='mview'))" 2>&1 || echo "risposta non valida: ${R:0:200}")
           echo "$SINTESI"
           case "$SINTESI" in *"'gpl': 'ok'"*"'fidal': 'ok'"*"'mview': 'ok'"*) echo "::notice title=Funzione tempi::$SINTESI";; *) echo "::warning title=Funzione tempi::$SINTESI";; esac
+      - name: Prova ENDU dal vivo (tempo effettivo, Firenze Marathon 2026)
+        if: env.SALTA != '1'
+        run: |
+          KEY=$(grep -o 'sb_publishable_[A-Za-z0-9_-]*' app/config.js)
+          R=$(curl -s --max-time 60 -X POST "https://$REF.supabase.co/functions/v1/tempi" -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"nome":"Hicham","cognome":"Boufars","gare":[{"nome":"Firenze Marathon","data":"2026-11-29","distanza":"42"}]}')
+          SINTESI=$(echo "$R" | python3 -c "import json,sys
+          j=json.load(sys.stdin); e=[r for p in j.get('persone',[]) if p['fonte']=='endu' for r in p['risultati']]
+          print('endu', j.get('fonti',{}).get('endu'), '| tempi effettivi', [r['tempo'] for r in e])" 2>&1 || echo "risposta non valida: ${R:0:200}")
+          echo "$SINTESI"
+          case "$SINTESI" in "endu ok | tempi effettivi ['"*) echo "::notice title=ENDU::$SINTESI";; *) echo "::warning title=ENDU::$SINTESI";; esac

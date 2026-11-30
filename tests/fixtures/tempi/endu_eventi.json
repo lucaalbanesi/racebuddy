@@ -1,0 +1,127 @@
+{
+ "items": [
+  {
+   "date": {
+    "from": "2026-11-29T07:30:00.000Z",
+    "to": "2026-11-29T22:59:00.000Z"
+   },
+   "discipline": {
+    "id": "road_running"
+   },
+   "id": 102457,
+   "location": {
+    "city": "Firenze",
+    "country": "ITA",
+    "district": "FI"
+   },
+   "name": "Estra Firenze Marathon 2026",
+   "sport": {
+    "id": "running"
+   },
+   "score": 11.45,
+   "slug": "firenze-marathon-3",
+   "published": true,
+   "results": {
+    "type": "dynamic",
+    "lastUpdateTime": "2026-11-29T14:35:50.000Z"
+   },
+   "timingCompanyId": 123
+  },
+  {
+   "date": {
+    "from": "2026-11-29T07:00:00.000Z",
+    "to": "2026-11-29T17:00:00.000Z"
+   },
+   "discipline": {
+    "id": "road_running"
+   },
+   "id": 107950,
+   "location": {
+    "city": "Firenze",
+    "country": "ITA"
+   },
+   "name": "Estra Firenze Marathon 2026 - Waiting List",
+   "sport": {
+    "id": "running"
+   },
+   "score": 7.65,
+   "slug": "estra-firenze-marathon-2026-waiting-list",
+   "published": true,
+   "timingCompanyId": 123
+  },
+  {
+   "date": {
+    "from": "2026-11-28T09:30:00.000Z",
+    "to": "2026-11-28T22:59:00.000Z"
+   },
+   "discipline": {
+    "id": "road_running"
+   },
+   "id": 102560,
+   "location": {
+    "city": "Firenze",
+    "country": "ITA"
+   },
+   "name": "3x7 Fiorentina Charity Run - powered by Firenze Marathon",
+   "sport": {
+    "id": "running"
+   },
+   "score": 6.89,
+   "slug": "staffetta-3x7k-charity-run",
+   "published": true,
+   "results": {
+    "type": "dynamic"
+   },
+   "timingCompanyId": 123
+  },
+  {
+   "date": {
+    "from": "2026-11-29T06:00:00.000Z",
+    "to": "2026-11-29T19:59:00.000Z"
+   },
+   "discipline": {
+    "id": "road_running"
+   },
+   "id": 102955,
+   "location": {
+    "city": "Torino",
+    "country": "ITA"
+   },
+   "name": "Torino City Marathon",
+   "sport": {
+    "id": "running"
+   },
+   "score": 3.97,
+   "slug": "torinocitymarathon",
+   "published": false,
+   "results": {
+    "type": "dynamic"
+   },
+   "timingCompanyId": 123
+  },
+  {
+   "date": {
+    "from": "2026-11-29T04:00:00.000Z",
+    "to": "2026-11-29T19:59:00.000Z"
+   },
+   "discipline": {
+    "id": "road_running"
+   },
+   "id": 102588,
+   "location": {
+    "city": "Fiumicino",
+    "country": "ITA",
+    "district": "RM"
+   },
+   "name": "Fiumicino Half Marathon",
+   "sport": {
+    "id": "running"
+   },
+   "score": 3.97,
+   "slug": "fiumicino-half-marathon",
+   "published": true,
+   "timingCompanyId": 218
+  }
+ ],
+ "totalItems": 5
+}

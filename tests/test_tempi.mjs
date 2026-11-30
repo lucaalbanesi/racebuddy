@@ -262,4 +262,108 @@ r = await noDir(new Request("https://x", { method: "POST", headers: { "x-racebud
 assert.strictEqual(r.status, 400);
 assert.strictEqual((await r.json()).errore, "solo per il direttivo");
 
+// ---------------------------------------------------------------- ENDU (novembre 2026, prima fonte, tempo effettivo)
+// Risposte vere della Firenze Marathon 2026 (API JSON del sito), ridotte e con nomi inventati.
+const ej = (n) => JSON.parse(f(n));
+const FIRENZE = { nome: "42ª Firenze Marathon 2026", data: "2026-11-29", distanza: "42" };
+assert.strictEqual(T.nomeRicercaEndu("42ª Firenze Marathon 2026"), "Firenze Marathon");
+assert.strictEqual(T.nomeRicercaEndu("23° Fiumicino Half Marathon"), "Fiumicino Half Marathon");
+assert.strictEqual(T.nomeRicercaEndu("Corsa dei Santi - 10 km"), "Corsa dei Santi 10 km");
+assert.strictEqual(T.dataRoma("2026-11-28T23:30:00.000Z"), "2026-11-29", "data a Roma, non UTC");
+// edizione: con la classifica su ENDU, entro un giorno, una parola del nome in comune (fuori Torino, la lista d'attesa e la staffetta del giorno prima)
+assert.strictEqual(T.scegliEdizioneEndu(ej("endu_eventi.json").items, FIRENZE).id, 102457);
+assert.strictEqual(T.scegliEdizioneEndu(ej("endu_eventi.json").items, { ...FIRENZE, nome: "Maratona di Torino" }).id, 102955, "stesso giorno: decide il nome");
+assert.strictEqual(T.scegliEdizioneEndu(ej("endu_eventi.json").items, { ...FIRENZE, nome: "Maratona di Venezia" }), null, "nessuna parola in comune");
+assert.strictEqual(T.scegliEdizioneEndu(ej("endu_eventi.json").items, { nome: "Fiumicino Half Marathon", data: "2026-11-29", distanza: "21" }), null, "Fiumicino è su ENDU ma la classifica è di un altro cronometrista");
+assert.strictEqual(T.scegliEdizioneEndu(ej("endu_eventi.json").items, { ...FIRENZE, data: "2026-12-06" }), null, "data lontana");
+// percorso per distanza
+assert.strictEqual(T.kmPercorsoEndu("Marathon"), 42.195);
+assert.strictEqual(T.kmPercorsoEndu("Half Marathon"), 21.0975);
+assert.strictEqual(T.kmPercorsoEndu("Mezza Maratona"), 21.0975);
+assert.strictEqual(T.kmPercorsoEndu("10 Km"), 10);
+assert.strictEqual(T.kmPercorsoEndu("10K"), 10);
+assert.strictEqual(T.kmPercorsoEndu("9,9 km"), 9.9);
+const set = ej("endu_settings.json");
+assert.deepStrictEqual(T.scegliPercorsoEndu(set, FIRENZE), { raceId: 63516, categoryId: 0, optionId: 657316, km: 42.195, colonne: set.races[0].categories[0].options[0].columns });
+assert.strictEqual(T.scegliPercorsoEndu(set, { ...FIRENZE, distanza: "10" }).raceId, 63517);
+assert.strictEqual(T.scegliPercorsoEndu(set, { ...FIRENZE, distanza: "21" }), null, "a Firenze non c'è la mezza");
+assert.strictEqual(T.scegliPercorsoEndu(set, { ...FIRENZE, distanza: "10", km: 9.9 }).raceId, 63517, "altra distanza: entro 1,5 km");
+assert.strictEqual(T.scegliPercorsoEndu(ej("endu_settings_unico.json"), { ...FIRENZE, distanza: "10" }).optionId, 2, "un solo percorso senza km: vale");
+assert.strictEqual(T.scegliPercorsoEndu({ races: [{ id: 1, name: "10 km non competitiva", categories: [{ id: 0, name: "general", options: [{ id: 5, type: "general" }] }] }, { id: 2, name: "10 km", categories: [{ id: 0, name: "general", options: [{ id: 6, type: "general" }] }] }] }, { ...FIRENZE, distanza: "10" }).raceId, 2, "la competitiva prima");
+// righe: tutte le parole del nome; SEMPRE il tempo effettivo, mai quello allo sparo; chi non ha il real time (ritirato) fuori
+const per = T.scegliPercorsoEndu(set, FIRENZE), ed = ej("endu_eventi.json").items[0];
+const righe = T.leggiEndu(ej("endu_risultati.json").items, "Luigi Verdi", ed, per, FIRENZE);
+assert.deepStrictEqual(righe.map((x) => `${x.nato} ${x.tempo}`), ["1991 3:28:41", "1984 4:00:58"], "Luigino e Mario fuori, il ritirato fuori");
+assert.strictEqual(righe[0].secondi, 3 * 3600 + 28 * 60 + 41, "real time 03:28:41, non lo sparo 03:29:30");
+assert.deepStrictEqual([righe[0].gara, righe[0].luogo, righe[0].data, righe[0].societa, righe[0].categoria], ["Estra Firenze Marathon 2026", "Firenze", "2026-11-29", "G.P. PARCO ALPI APUANE", "SM35"]);
+assert.strictEqual(T.leggiEndu(ej("endu_risultati.json").items, "Verdi Luigi", ed, per, FIRENZE).length, 2, "nome e cognome in qualsiasi ordine");
+const soloSparo = { items: [{ firstName: "LUIGI", lastName: "VERDI", columns: { officialTime: "00:45:10", realTime: "" } }] };
+assert.strictEqual(T.leggiEndu(soloSparo.items, "Luigi Verdi", ed, per, FIRENZE).length, 0, "classifica col real time: senza real time la riga non vale");
+assert.strictEqual(T.leggiEndu(soloSparo.items, "Luigi Verdi", ed, { ...per, colonne: ["officialTime"] }, FIRENZE)[0].tempo, "0:45:10", "gara con un tempo solo: quello");
+// persone: una per nome e anno di nascita
+const pe = T.personeEndu(righe, "Luigi Verdi");
+assert.deepStrictEqual(pe.map((p) => `${p.id} ${p.nato} ${p.societa}`), ["endu:luigi-verdi-1991 1991 G.P. PARCO ALPI APUANE", "endu:luigi-verdi-1984 1984 PODISTICA ROMANA"]);
+assert.deepStrictEqual(pe[0].risultati.map((x) => `${x.id} ${x.distanza} ${x.fonte}`), ["endu:2026-11-29:42:12521 42 endu"]);
+assert.ok(pe.every((p) => p.risultati.every((x) => !("km" in x) && !("societa" in x) && !("nato" in x) && !("nomeEndu" in x) && !("km_reali" in x))), "maratona esatta: niente km_reali");
+// gare dall'app: validate, al massimo 12
+assert.deepStrictEqual(T.gareValide([FIRENZE, { nome: "x", data: "2026-11-29", distanza: "42" }, { nome: "Senza data", distanza: "10" }, { ...FIRENZE, distanza: "5" }, { nome: "Corsa di Miguel", data: "2026-01-25", distanza: "10", km: 9.9 }, { nome: "Una 10", data: "2026-01-25", distanza: "10", km: 10 }]),
+  [FIRENZE, { nome: "Corsa di Miguel", data: "2026-01-25", distanza: "10", km: 9.9 }, { nome: "Una 10", data: "2026-01-25", distanza: "10" }]);
+assert.strictEqual(T.gareValide(Array.from({ length: 20 }, (_, i) => ({ ...FIRENZE, nome: `Gara ${i}` }))).length, 12);
+assert.deepStrictEqual(T.gareValide("niente"), []);
+
+// la funzione intera con ENDU: prima fonte, tre chiamate per gara, real time
+const chE = [];
+const conEndu = (bloccato = 0) => async (url, opt = {}) => {
+  const u = String(url);
+  if (u.startsWith(T.ENDU)) {
+    chE.push(u);
+    if (bloccato) return new Response("Forbidden", { status: bloccato });
+    const pag = u.includes("/api/events?") ? "endu_eventi.json" : u.includes("/settings") ? "endu_settings.json" : u.includes("/api/results?") ? "endu_risultati.json" : null;
+    return pag ? new Response(f(pag), { status: 200, headers: { "Content-Type": "application/json" } }) : new Response("", { status: 404 });
+  }
+  return finta(u);
+};
+const he = (fetchImpl) => (corpo) => T.crea(env, fetchImpl, () => new Date("2026-11-30T11:00:00"))(new Request("https://x", { method: "POST", headers: { "x-racebuddy-token": tok }, body: JSON.stringify(corpo) }));
+j = await (await he(conEndu())({ nome: "Luigi", cognome: "Verdi", anno: 2026, gare: [FIRENZE] })).json();
+assert.deepStrictEqual(j.fonti, { endu: "ok", gpl: "ok", fidal: "ok", mview: "ok" });
+assert.deepStrictEqual(j.persone.filter((p) => p.fonte === "endu").map((p) => p.id), ["endu:luigi-verdi-1991", "endu:luigi-verdi-1984"]);
+assert.strictEqual(chE.length, 3, "una ricerca della gara, i percorsi, la classifica");
+assert.ok(chE[0].includes("searchText=Firenze+Marathon") && chE[0].includes("dateFrom=2026-11-28") && chE[0].includes("dateTo=2026-11-30"));
+assert.ok(chE[2].includes("editionId=102457") && chE[2].includes("raceId=63516") && chE[2].includes("optionId=657316") && chE[2].includes("searchText=Verdi"));
+// senza gare ENDU non si interroga e la risposta resta com'era
+chE.length = 0;
+j = await (await he(conEndu())({ nome: "Luigi", cognome: "Verdi" })).json();
+assert.ok(!("endu" in j.fonti) && chE.length === 0);
+// ENDU ci blocca: "bloccato", le altre fonti vanno avanti
+j = await (await he(conEndu(403))({ nome: "Luigi", cognome: "Verdi", gare: [FIRENZE] })).json();
+assert.strictEqual(j.fonti.endu, "bloccato");
+assert.strictEqual(j.fonti.gpl, "ok");
+assert.ok(!j.persone.some((p) => p.fonte === "endu"));
+j = await (await he(conEndu(429))({ nome: "Luigi", cognome: "Verdi", gare: [FIRENZE] })).json();
+assert.strictEqual(j.fonti.endu, "bloccato", "troppe richieste = bloccato");
+j = await (await he(async (u) => (String(u).startsWith(T.ENDU) ? new Response("<html>", { status: 200 }) : finta(u)))({ nome: "Luigi", cognome: "Verdi", gare: [FIRENZE] })).json();
+assert.strictEqual(j.fonti.endu, "errore", "risposta cambiata = errore");
+// certifica: rifà la ricerca CON le gare e scrive il tempo effettivo di ENDU con fonte "endu"
+const scrittiE = [];
+const certE = async (url, opt = {}) => { if (String(url).includes("/rest/v1/rpc/")) { scrittiE.push(JSON.parse(opt.body)); return new Response(JSON.stringify({ certificati: 1, in_approvazione: 0, saltati: 0 }), { status: 200 }); } return conEndu()(url, opt); };
+const pe1 = "endu:luigi-verdi-1991", re1 = "endu:2026-11-29:42:12521";
+r = await he(certE)({ azione: "certifica", nome: "Luigi", cognome: "Verdi", gare: [FIRENZE], persone: [pe1], risultati: [re1] });
+assert.strictEqual(r.status, 200);
+assert.deepStrictEqual(scrittiE[0].p_righe, [{ data: "2026-11-29", distanza: "42", secondi: 12521, gara_nome: "Estra Firenze Marathon 2026", fonte: "endu", categoria: "SM35", societa: "G.P. PARCO ALPI APUANE" }]);
+// direttivo: ENDU prima, la gara si cerca una volta sola per tutti i soci
+chE.length = 0;
+const conSociE = async (url, opt = {}) => {
+  if (String(url).includes("/rest/v1/rpc/_soci_gara")) return new Response(JSON.stringify({ gara: { id: GARA, data: "2026-11-29", distanza: "42", nome: "Firenze Marathon", km: null }, gruppo: "Il nostro gruppo", societa: ["Parco Alpi Apuane"],
+    soci: [{ id: "m1", nome: "Luigi Verdi", stato: null }, { id: "m4", nome: "Mario Verdi", stato: null }] }), { status: 200 });
+  return conEndu()(url, opt);
+};
+j = await (await he(conSociE)({ azione: "soci_cerca", gara: GARA })).json();
+const ps = Object.fromEntries(j.soci.map((x) => [x.membro_id, x]));
+assert.strictEqual(ps.m1.tipo, "pronto", JSON.stringify(ps.m1));
+assert.deepStrictEqual([ps.m1.scelta.fonte, ps.m1.scelta.secondi], ["endu", 12521]);
+assert.strictEqual(ps.m4.tipo, "confermare", "Mario Verdi senza società: da confermare");
+assert.strictEqual(ps.m4.candidati[0].secondi, 3 * 3600 + 58 * 60 + 20, "real time di Mario");
+assert.strictEqual(chE.filter((u) => u.includes("/api/events?")).length, 1, "la gara su ENDU una volta sola");
+assert.strictEqual(chE.filter((u) => u.includes("/api/results?")).length, 2, "una classifica per socio");
+
 console.log("ok");

@@ -2,7 +2,7 @@
    altri job; se non gira è Supabase a essere giù). Verifica:
    - job programmati: partiti quando dovevano e finiti bene (API di GitHub Actions);
    - dati: data di aggiornamento dei file del calendario, dei contenuti, delle gare seguite e delle gare estere;
-   - servizi: sito, database, invii push di oggi, consegna delle push (conferme dei telefoni), funzione buddy e (una volta al giorno) la ricerca tempi su FIDAL, GPL e MarathonView.
+   - servizi: sito, database, invii push di oggi, consegna delle push (conferme dei telefoni), funzione buddy e (una volta al giorno) la ricerca tempi su FIDAL, GPL e MarathonView e i tempi da ENDU (avviso se ci blocca).
    Scrive l'esito in Supabase (salute_controlli, letto dalla pagina #/salute del superamministratore) e manda una push ai
    telefoni in salute_avvisi solo se qualcosa è KO: alla prima volta, quando si aggiunge un problema nuovo, e poi al
    massimo una volta al giorno finché resta. Stati: ok, attenzione (solo nella pagina), ko (pagina e push).
@@ -197,6 +197,23 @@ async function main() {
       return { stato: "ok", dettaglio: `FIDAL, GPL e MarathonView rispondono · ${n} risultati di prova`, provato: adesso.toISOString() };
     });
   } else servizi.push({ ...tempiPrima, dettaglio: tempiPrima.dettaglio.replace(/ · provato .*$/, "") + ` · provato ${quando(tempiPrima.provato || adesso.toISOString(), adesso)}` });
+  // ENDU (novembre 2026, prima fonte dei tempi, col tempo effettivo): il robots.txt chiude la sua API e i termini vietano
+  // l'estrazione, quindi può bloccarci da un giorno all'altro. Una prova al giorno alle 8 (e ogni ora finché è KO) sulla
+  // Firenze Marathon 2026 con un atleta pubblico: bloccato o risposte cambiate = KO, che manda l'avviso push.
+  // Se un giorno la gara di prova sparisce da ENDU, cambiarla qui (e in funzioni.yml).
+  const enduPrima = precedente && (precedente.controlli || []).find((c) => c.id === "endu");
+  if (oraRoma(adesso) === 8 || !enduPrima || enduPrima.stato !== "ok" || process.env.TUTTO === "1") {
+    await servizio("endu", "Tempi da ENDU", async () => {
+      const r = await fetch(`${URL_SB}/functions/v1/tempi`, { method: "POST", headers: { apikey: PUB, "Content-Type": "application/json" },
+        body: JSON.stringify({ nome: "Hicham", cognome: "Boufars", gare: [{ nome: "Firenze Marathon", data: "2026-11-29", distanza: "42" }] }) });
+      const j = await r.json().catch(() => ({})), f = (j.fonti || {}).endu;
+      if (f === "bloccato") return { stato: "ko", dettaglio: "ENDU ci ha bloccati: niente tempo effettivo, restano GPL e FIDAL (tempo allo sparo)" };
+      if (f !== "ok") return { stato: "ko", dettaglio: f ? "ENDU non risponde o ha cambiato le risposte" : `La funzione tempi risponde ${r.status} senza ENDU` };
+      const n = (j.persone || []).filter((p) => p.fonte === "endu").reduce((t, p) => t + (p.risultati || []).length, 0);
+      if (!n) return { stato: "attenzione", dettaglio: "ENDU risponde ma non trova la gara di prova (Firenze 2026): controllare", provato: adesso.toISOString() };
+      return { stato: "ok", dettaglio: `Risponde · tempo effettivo trovato sulla gara di prova`, provato: adesso.toISOString() };
+    });
+  } else servizi.push({ ...enduPrima, dettaglio: enduPrima.dettaglio.replace(/ · provato .*$/, "") + ` · provato ${quando(enduPrima.provato || adesso.toISOString(), adesso)}` });
 
   const esito = valuta({ adesso, runs, aggiornati, servizi, precedente });
   const dati = { controlli: esito.controlli, ko: esito.ko, avvisato: esito.avvisato };

@@ -121,13 +121,13 @@
   }
 
   /** Tempi dalle classifiche (funzione "tempi"): quali persone proporre come "sei tu" tra gli omonimi.
-      FIDAL: quella con il codice società della tessera; Gare Podistiche Lazio: quella con la società della tessera
+      FIDAL: quella con il codice società della tessera; ENDU e Gare Podistiche Lazio: quella con la società della tessera
       (nome simile); se una fonte ha una sola persona, quella. MarathonView: l'unica italiana, o l'unica. `tessera` = { codiceSocieta, societa }. */
   const chiaveNome = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(a\.?s\.?d\.?|s\.?s\.?d\.?|asd|ssd|ass|associazione|sportiva|dilettantistica|atletica|atl|polisportiva|pol|g\.?s\.?|podistica|team|club)\b/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
   function personeProposte(persone, tessera = {}) {
     const cod = String(tessera.codiceSocieta || "").toUpperCase(), soc = chiaveNome(tessera.societa);
     const out = new Set();
-    for (const fonte of ["gpl", "fidal"]) {
+    for (const fonte of ["endu", "gpl", "fidal"]) {
       const qui = persone.filter((p) => p.fonte === fonte);
       const mia = qui.filter((p) => (fonte === "fidal" && cod && p.codice === cod) || (soc && chiaveNome(p.societa) && (chiaveNome(p.societa).includes(soc) || soc.includes(chiaveNome(p.societa)))));
       (mia.length ? mia : qui.length === 1 ? qui : []).forEach((p) => out.add(p.id));
@@ -137,9 +137,9 @@
     (ita.length === 1 ? ita : mv.length === 1 ? mv : []).forEach((p) => out.add(p.id));
     return [...out];
   }
-  /** I risultati delle persone scelte, senza doppioni (la stessa gara su più fonti: vince Gare Podistiche Lazio, che ha
-      il nome della gara, poi FIDAL, poi MarathonView), dalla più recente. */
-  const ORDINE_FONTI = ["gpl", "fidal", "mview"];
+  /** I risultati delle persone scelte, senza doppioni (la stessa gara su più fonti: vince ENDU, che ha il tempo effettivo,
+      poi Gare Podistiche Lazio, che ha il nome della gara, poi FIDAL, poi MarathonView), dalla più recente. */
+  const ORDINE_FONTI = ["endu", "gpl", "fidal", "mview"];
   function tempiUniti(persone, scelti) {
     const ord = (f) => { const i = ORDINE_FONTI.indexOf(f); return i < 0 ? 9 : i; };
     const tutti = persone.filter((p) => scelti.includes(p.id)).flatMap((p) => p.risultati).sort((a, b) => ord(a.fonte) - ord(b.fonte));

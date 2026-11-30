@@ -1,0 +1,129 @@
+{
+ "editionId": 102457,
+ "races": [
+  {
+   "id": 63516,
+   "name": "Marathon",
+   "categories": [
+    {
+     "id": 0,
+     "name": "general",
+     "options": [
+      {
+       "id": 657316,
+       "name": "Generale",
+       "columns": [
+        "absolutePosition",
+        "bib",
+        "name",
+        "gender",
+        "yearOfBirth",
+        "teamName",
+        "nationality",
+        "category",
+        "positionInCategory",
+        "positionInGender",
+        "officialTime",
+        "realTime",
+        "gapTime"
+       ],
+       "type": "general"
+      },
+      {
+       "id": 657317,
+       "name": "Generale Maschile",
+       "columns": [
+        "absolutePosition",
+        "bib",
+        "name",
+        "gender",
+        "yearOfBirth",
+        "teamName",
+        "nationality",
+        "category",
+        "positionInCategory",
+        "positionInGender",
+        "officialTime",
+        "realTime",
+        "gapTime"
+       ],
+       "type": "general_male"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "name": "category",
+     "options": [
+      {
+       "id": 657334,
+       "name": "Categoria SM35",
+       "columns": [
+        "absolutePosition",
+        "bib",
+        "name",
+        "gender",
+        "yearOfBirth",
+        "teamName",
+        "nationality",
+        "category",
+        "positionInCategory",
+        "positionInGender",
+        "officialTime",
+        "realTime",
+        "gapTime"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "name": "splits",
+     "options": [
+      {
+       "id": 657349,
+       "name": "Half Marathon",
+       "columns": [
+        "bib",
+        "name",
+        "officialTime"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 63517,
+   "name": "10 Km",
+   "categories": [
+    {
+     "id": 0,
+     "name": "general",
+     "options": [
+      {
+       "id": 657355,
+       "name": "Generale",
+       "columns": [
+        "absolutePosition",
+        "bib",
+        "name",
+        "gender",
+        "yearOfBirth",
+        "teamName",
+        "nationality",
+        "category",
+        "positionInCategory",
+        "positionInGender",
+        "officialTime",
+        "realTime",
+        "gapTime"
+       ],
+       "type": "general"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

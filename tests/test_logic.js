@@ -357,6 +357,17 @@ assert.deepStrictEqual(L.personeProposte([MV[1]], {}), ["mview:usa-M"], "l'unica
 assert.deepStrictEqual(L.personeProposte([MV[1], { ...MV[1], id: "mview:fra-M", paese: "fra" }], {}), [], "due straniere: decide il runner");
 const unMv = L.tempiUniti([...MV, ...PER], ["mview:ita-M", "fidal:x"]);
 assert.deepStrictEqual(unMv.map((r) => r.id), ["f1", "m1", "f2"], "stessa data e distanza su FIDAL e MarathonView: vince FIDAL");
+// ENDU (novembre 2026): prima fonte, col tempo effettivo; vince su tutte a parità di gara; proposta per società come GPL
+const EN = [
+  { id: "endu:luigi-verdi-1991", fonte: "endu", societa: "PODISTICA SOLIDARIETA", nato: "1991", risultati: [{ id: "e1", data: "2026-10-18", distanza: "21", secondi: 6180, tempo: "1:43:00", fonte: "endu", gara: "Rome Half Marathon 2026", luogo: "Roma" }] },
+  { id: "endu:luigi-verdi-1960", fonte: "endu", societa: "RUNCARD", nato: "1960", risultati: [] },
+];
+const unEn = L.tempiUniti([...PER, ...EN], ["gpl:a", "fidal:x", "endu:luigi-verdi-1991"]);
+assert.deepStrictEqual(unEn.map((r) => r.id), ["e1", "f2"], "la mezza su ENDU, GPL e FIDAL: vince ENDU (tempo effettivo, non lo sparo)");
+assert.strictEqual(L.tempiDellaGara(unEn, roma)[0].secondi, 6180);
+assert.deepStrictEqual(L.personeProposte([...PER, ...EN], { codiceSocieta: "rm123", societa: "A.S.D. Podistica Solidarietà" }), ["endu:luigi-verdi-1991", "gpl:a", "fidal:x"]);
+assert.deepStrictEqual(L.personeProposte([EN[0]], {}), ["endu:luigi-verdi-1991"], "l'unica persona di ENDU");
+assert.deepStrictEqual(L.personeProposte(EN, {}), [], "due omonimi su ENDU senza tessera: decide il runner");
 
 // gare estere: elenco curato, circuiti, benvenuto
 const ESTERO = JSON.parse(fs.readFileSync(path.join(root, "content/estero.json"), "utf8"));

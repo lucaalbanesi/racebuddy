@@ -143,15 +143,19 @@ begin
   assert (j->>'certificati')::int = 1 and (j->>'saltati')::int = 2, 'fonte nuova aperta, le altre restano chiuse: ' || j::text;
   assert (select fonte = 'mview' and gara_nome = 'Berlin Marathon 2024' and stato = 'certificato' from public.risultati_gruppo where data = '2024-09-29'), 'certificato da MarathonView';
   assert exists (select 1 from json_array_elements(public.stato_classifiche(a)->'risultati') x where x->>'fonte' = 'mview'), 'in classifica con la sua fonte';
+  -- ENDU (novembre 2026): anche lei tra le fonti nuove, con il tempo effettivo
+  assert exists (select 1 from json_array_elements(public.stato_classifiche(b)->'io'->'fonti_nuove') x where x->>'fonte' = 'endu' and x->>'nome' = 'ENDU'), 'ENDU tra le fonti nuove';
+  j := public._registra_certificati(hb, 'Giulia Neri', '[{"data":"2024-03-17","distanza":"42","secondi":13550,"gara_nome":"Acea Run Rome The Marathon","fonte":"endu","categoria":"SF35"}]');
+  assert (j->>'certificati')::int = 1, 'certificato da ENDU: ' || j::text;
   -- dopo i 30 giorni della fonte: chiusa anche quella, e non è più tra le nuove
-  update public.fonti_tempi set attiva_dal = now() - interval '31 days' where fonte = 'mview';
+  update public.fonti_tempi set attiva_dal = now() - interval '31 days' where fonte in ('mview', 'endu');
   assert json_array_length(public.stato_classifiche(b)->'io'->'fonti_nuove') = 0, 'nessuna fonte nuova aperta';
   j := public._registra_certificati(hb, 'Giulia Neri', '[{"data":"2023-09-24","distanza":"42","secondi":13400,"fonte":"mview"}]');
   assert (j->>'saltati')::int = 1, 'fonte nuova chiusa: ' || j::text;
   -- le gare nuove da quella fonte entrano sempre
   j := public._registra_certificati(hb, 'Giulia Neri', format('[{"data":"%s","distanza":"42","secondi":13300,"fonte":"mview"}]', current_date - 2)::jsonb);
   assert (j->>'certificati')::int = 1, 'gara nuova dalla fonte nuova: ' || j::text;
-  update public.fonti_tempi set attiva_dal = now() where fonte = 'mview';
+  update public.fonti_tempi set attiva_dal = now() where fonte in ('mview', 'endu');
   begin insert into public.fonti_tempi (fonte, nome, cosa) values ('gpl', 'x', 'x'); assert false, 'fonte di partenza tra le nuove';
   exception when check_violation then null; end;
   -- correzione dopo i 30 giorni: una gara che ha già un risultato si rimanda (dalla ricerca o al referente), una nuova no
