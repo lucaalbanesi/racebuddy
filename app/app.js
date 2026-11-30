@@ -2130,7 +2130,7 @@
     const { nome, cognome } = nomeTempi(), cl = CL();
     if (nome && cognome && (!TEMPI || TEMPI.chiave !== chiaveTempi(nome, cognome))) setTimeout(() => cercaTempi(nome, cognome, null), 0);
     let corpo = "";
-    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">ENDU sulle gare che hai nell'app (tempo effettivo), Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView: qualche secondo.</span></section>`;
+    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView; poi ENDU, col tempo effettivo, sulle gare trovate e su quelle dell'app: qualche secondo in più.</span></section>`;
     else if (TEMPI && TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span></section>`;
     else if (TEMPI && TEMPI.persone) {
       const P = TEMPI.persone, scelti = TEMPI.scelti || [];
@@ -3095,7 +3095,7 @@
     const salta = `<button class="btn ghost block" type="button" data-act="entra-salta" data-k="tempi">Non mi trovo, salta</button>`;
     let corpo = "", pronto = false;
     if (!nome || !cognome) corpo = altroNome.replace("<details ", "<details open ");
-    else if (!TEMPI || TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">ENDU sulle gare che hai nell'app (tempo effettivo), Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    else if (!TEMPI || TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView; poi ENDU, col tempo effettivo, sulle gare trovate e su quelle dell'app: qualche secondo in più.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
     else if (TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span><button class="btn ghost" data-act="tempi-riprova">Riprova</button></section>`;
     else if (!TEMPI.persone.length) corpo = `<section class="card"><span class="title">Non ti trovo</span><span class="small">Nessuna gara a nome di <b>${esc(nome)} ${esc(cognome)}</b> su ENDU, Gare Podistiche Lazio, FIDAL e MarathonView. Se ci sei con un altro nome, cercalo qui sotto.</span></section>${altroNome}`;
     else {
@@ -3117,7 +3117,7 @@
         pronto = true;
       }
     }
-    return `<h1>Sei tu?</h1><p class="sub">${nome && cognome ? `Ho cercato <b>${esc(nome)} ${esc(cognome)}</b> su ENDU (le gare che hai nell'app, col tempo effettivo), Gare Podistiche Lazio e FIDAL e, per le maratone all'estero, su MarathonView.` : "Scrivi nome e cognome come nelle classifiche."}</p>${corpo}
+    return `<h1>Sei tu?</h1><p class="sub">${nome && cognome ? `Ho cercato <b>${esc(nome)} ${esc(cognome)}</b> su ENDU (col tempo effettivo, sulle gare trovate su FIDAL e su quelle che hai nell'app), Gare Podistiche Lazio e FIDAL e, per le maratone all'estero, su MarathonView.` : "Scrivi nome e cognome come nelle classifiche."}</p>${corpo}
       <div class="piede">${pronto ? `<button class="btn block" type="button" data-act="entra-tempi">Sono io: usa questi dati</button>` : ""}${salta}
         <p class="small muted centro">I personali restano sul tuo telefono anche se esci dal gruppo.</p></div>`;
   }
@@ -3731,7 +3731,7 @@
       <p class="sub">I tempi da Strava restano sul telefono. Entrano nella classifica del gruppo solo quelli che salvi, e solo se hai scelto di comparire.</p>`;
   }
   // ---------------------------------------------------------------- tempi dalle classifiche
-  // Una sola ricerca su quattro fonti (ENDU sulle gare dell'app, Gare Podistiche Lazio, FIDAL e, solo per le maratone all'estero, MarathonView) con la
+  // Una sola ricerca su quattro fonti (ENDU sulle gare dell'app e su quelle trovate su FIDAL, Gare Podistiche Lazio, FIDAL e, solo per le maratone all'estero, MarathonView) con la
   // funzione "tempi", che non salva niente.
   // Si apre da I tuoi personali (#/tempi) e da "Com'è andata?" (#/tempi?gara=id). Chi sei tra gli omonimi lo sceglie
   // l'utente; nome, cognome e scelta restano sul telefono (S.tempi) per la volta dopo.
@@ -3771,7 +3771,7 @@
     // con il nome già noto, la ricerca parte da sola
     if (nome && cognome && (S.tempi || {}).nome && (!TEMPI || TEMPI.chiave !== chiaveTempi(nome, cognome, anno, g && g.id))) setTimeout(() => cercaTempi(nome, cognome, anno, g && g.id), 0);
     let corpo = "";
-    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-live="polite" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">${g ? "ENDU su questa gara (tempo effettivo)" : "ENDU sulle gare che hai nell'app (tempo effettivo)"}, Gare Podistiche Lazio${g ? ` (${anno})` : " dal 2019"}, FIDAL e MarathonView: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-live="polite" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">${g ? "ENDU su questa gara (tempo effettivo)" : "Gare Podistiche Lazio dal 2019, FIDAL e MarathonView, poi ENDU (tempo effettivo) sulle gare trovate e su quelle dell'app"}${g ? `, Gare Podistiche Lazio (${anno}), FIDAL e MarathonView` : ""}: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
     else if (TEMPI && TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span></section>`;
     else if (TEMPI && TEMPI.persone) corpo = risultatiTempi(g);
     return `${bannerProva()}<header class="head-back">${back(g ? `#/risultato/${encodeURIComponent(g.id)}` : "#/pb")}<div><span class="eyebrow">${g ? esc(titoloGara(g.nome)) + " · " + esc(L.fmtGiorno(g.data)) : "I tuoi personali"}</span><h1 style="font-size:28px">Trova i tuoi tempi</h1></div></header>
@@ -3779,7 +3779,7 @@
         <div class="grid2"><div class="field"><label for="tc-nome">Nome</label><input class="input" id="tc-nome" required maxlength="40" autocomplete="given-name" value="${esc(nome)}"></div>
         <div class="field"><label for="tc-cognome">Cognome</label><input class="input" id="tc-cognome" required maxlength="40" autocomplete="family-name" value="${esc(cognome)}"></div></div>
         <button class="btn" type="submit">${TEMPI && TEMPI.persone ? "Cerca di nuovo" : "Cerca"}</button>
-        <span class="small muted">Scrivili come nelle classifiche. Cerco prima su ENDU, che ha il tempo effettivo (${g ? "su questa gara" : "sulle gare che hai nell'app"}), poi su Gare Podistiche Lazio (anche le non competitive), su FIDAL e, per le maratone all'estero, su MarathonView; il nome serve solo alla ricerca e online non resta.</span></form>
+        <span class="small muted">Scrivili come nelle classifiche. Cerco prima su ENDU, che ha il tempo effettivo (${g ? "su questa gara" : "sulle gare che trovo su FIDAL e su quelle che hai nell'app"}), poi su Gare Podistiche Lazio (anche le non competitive), su FIDAL e, per le maratone all'estero, su MarathonView; il nome serve solo alla ricerca e online non resta.</span></form>
       ${corpo}`;
   }
   function risultatiTempi(g) {
