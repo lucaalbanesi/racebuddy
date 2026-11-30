@@ -1,17 +1,6 @@
 {
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-30",
  "gare": [
-  {
-   "id": "H88b48310e5-42",
-   "nome": "XLII^ ESTRA Firenze Marathon",
-   "data": "2026-11-29",
-   "luogo": "FIRENZE",
-   "distanza": "42",
-   "fonte": "FIDAL",
-   "prima_aggiunta": "2026-10-14",
-   "aggiunte": 8,
-   "ultima_aggiunta": "2026-10-23"
-  },
   {
    "id": "E-valencia-42-2026",
    "nome": "Maratón Valencia Trinidad Alfonso Zurich",
