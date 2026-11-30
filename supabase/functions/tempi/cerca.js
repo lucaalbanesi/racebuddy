@@ -83,8 +83,37 @@ export function distanzaCirca(km) {
 // Passi impossibili (errori di inserimento, es. una 6 ore registrata come 10 km in 21 minuti): fuori.
 export const passoPlausibile = (sec, d, km) => { const p = sec / (km || DISTANZE[d]); return p >= 150 && p <= 900; };
 
-/** Gare Podistiche Lazio: le gare di una pagina atleta (scheda o elenco di un anno). */
+/** Gare Podistiche Lazio: le gare di una pagina atleta (scheda o elenco di un anno).
+ *  Da fine novembre 2026 il sito ha la pagina nuova: tabella `gpl-tabella-desktop` (Data, Gara, Località, Km, Società,
+ *  Cat., Ass., M/F, Cat., Tempo…) e il tempo è il REAL TIME (tempo effettivo). Se la tabella non c'è, il formato vecchio
+ *  (blocchi <details> con <summary> data e gara). */
 export function leggiGpl(html) {
+  const nuova = leggiGplTabella(html);
+  return nuova !== null ? nuova : leggiGplVecchia(html);
+}
+const cella = (s) => testo(String(s || "").replace(/<br\s*\/?>/gi, " "));
+export function leggiGplTabella(html) {
+  const h = String(html || ""), i = h.indexOf("gpl-tabella-desktop");
+  if (i < 0) return null;
+  const j = h.indexOf("</table>", i), tab = h.slice(i, j < 0 ? undefined : j + 8);
+  const testa = (tab.match(/<thead>[\s\S]*?<\/thead>/i) || [""])[0];
+  const th = [...testa.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map((m) => chiave(cella(m[1])));
+  const col = (nome, da = 0) => th.indexOf(nome, da);
+  const iData = col("data"), iGara = col("gara"), iLuogo = col("localita"), iKm = col("km"), iSoc = col("societa"), iCat = col("cat"), iTempo = col("tempo");
+  if ([iData, iGara, iKm, iTempo].some((x) => x < 0)) return null;
+  const out = [];
+  for (const r of (tab.match(/<tbody>[\s\S]*?<\/tbody>/i) || [""])[0].match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) || []) {
+    const c = [...r.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) => cella(m[1]));
+    const d = (c[iData] || "").match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if (!d) continue;
+    const km = Number((c[iKm] || "").replace(/km/i, "").replace(/\./g, "").replace(",", "."));
+    const sec = secondi(c[iTempo]);
+    out.push({ data: `${d[3]}-${d[2]}-${d[1]}`, gara: (c[iGara] || "").trim(), luogo: iLuogo >= 0 ? c[iLuogo] || "" : "",
+      km, tempo: sec ? hms(sec) : "", secondi: sec, societa: iSoc >= 0 ? c[iSoc] || "" : "", categoria: iCat >= 0 ? (c[iCat] || "").split(" ")[0] : "" });
+  }
+  return out;
+}
+function leggiGplVecchia(html) {
   const out = [];
   for (const blocco of String(html || "").match(/<details>[\s\S]*?<\/details>/gi) || []) {
     const sum = (blocco.match(/<summary>([\s\S]*?)<\/summary>/i) || [])[1] || "";

@@ -192,9 +192,14 @@ async function main() {
       const j = await r.json().catch(() => ({})), f = j.fonti || {}, n = (j.persone || []).reduce((t, p) => t + (p.risultati || []).length, 0);
       const giu = ["gpl", "fidal"].filter((k) => f[k] !== "ok").map((k) => (k === "gpl" ? "Gare Podistiche Lazio" : "FIDAL"));
       if (giu.length) return { stato: "ko", dettaglio: `Non risponde: ${giu.join(" e ")}` };
+      // Gare Podistiche Lazio può rispondere "ok" e non trovare niente se cambia la pagina (successo a fine novembre 2026):
+      // prova con un atleta che ha gare nel Lazio nel 2026 (Luca, i suoi risultati sono pubblici; cambiarlo qui e in funzioni.yml)
+      const rl = await fetch(`${URL_SB}/functions/v1/tempi`, { method: "POST", headers: { apikey: PUB, "Content-Type": "application/json" }, body: JSON.stringify({ nome: "Luca", cognome: "Albanesi", anno: 2026 }) });
+      const jl = await rl.json().catch(() => ({})), nGpl = (jl.persone || []).filter((p) => p.fonte === "gpl").reduce((t, p) => t + (p.risultati || []).length, 0);
+      if (!nGpl) return { stato: "ko", dettaglio: "Gare Podistiche Lazio risponde ma non trova gare: la pagina dell'atleta è cambiata?" };
       // MarathonView serve solo per le maratone all'estero: se manca è un'attenzione, non un KO
       if (f.mview !== "ok") return { stato: "attenzione", dettaglio: `FIDAL e GPL rispondono, MarathonView no · ${n} risultati di prova`, provato: adesso.toISOString() };
-      return { stato: "ok", dettaglio: `FIDAL, GPL e MarathonView rispondono · ${n} risultati di prova`, provato: adesso.toISOString() };
+      return { stato: "ok", dettaglio: `FIDAL, GPL e MarathonView rispondono · ${n} risultati di prova, ${nGpl} da GPL`, provato: adesso.toISOString() };
     });
   } else servizi.push({ ...tempiPrima, dettaglio: tempiPrima.dettaglio.replace(/ · provato .*$/, "") + ` · provato ${quando(tempiPrima.provato || adesso.toISOString(), adesso)}` });
   // ENDU (novembre 2026, prima fonte dei tempi, col tempo effettivo): il robots.txt chiude la sua API e i termini vietano

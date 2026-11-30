@@ -94,6 +94,15 @@ jobs:
           print('fonti', j.get('fonti'), '| persone', len(p), '| risultati', sum(len(x['risultati']) for x in p), '| maratone', sum(1 for x in p for r in x['risultati'] if r['distanza']=='42'), '| estere MarathonView', sum(len(x['risultati']) for x in p if x['fonte']=='mview'))" 2>&1 || echo "risposta non valida: ${R:0:200}")
           echo "$SINTESI"
           case "$SINTESI" in *"'gpl': 'ok'"*"'fidal': 'ok'"*"'mview': 'ok'"*) echo "::notice title=Funzione tempi::$SINTESI";; *) echo "::warning title=Funzione tempi::$SINTESI";; esac
+      - name: Prova Gare Podistiche Lazio dal vivo (deve trovare gare)
+        if: env.SALTA != '1'
+        run: |
+          KEY=$(grep -o 'sb_publishable_[A-Za-z0-9_-]*' app/config.js)
+          R=$(curl -s --max-time 60 -X POST "https://$REF.supabase.co/functions/v1/tempi" -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"nome":"Luca","cognome":"Albanesi","anno":2026}')
+          N=$(echo "$R" | python3 -c "import json,sys
+          j=json.load(sys.stdin); print(sum(len(p['risultati']) for p in j.get('persone',[]) if p['fonte']=='gpl'))" 2>/dev/null || echo 0)
+          echo "GPL: $N risultati"
+          if [ "$N" -gt 0 ]; then echo "::notice title=Gare Podistiche Lazio::$N risultati 2026 di prova"; else echo "::warning title=Gare Podistiche Lazio::nessun risultato: la pagina è cambiata?"; fi
       - name: Prova ENDU dal vivo (tempo effettivo, Firenze Marathon 2026)
         if: env.SALTA != '1'
         run: |

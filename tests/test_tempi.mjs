@@ -262,6 +262,18 @@ r = await noDir(new Request("https://x", { method: "POST", headers: { "x-racebud
 assert.strictEqual(r.status, 400);
 assert.strictEqual((await r.json()).errore, "solo per il direttivo");
 
+// ---------------------------------------------------------------- Gare Podistiche Lazio, pagina nuova (fine novembre 2026)
+// Il sito ha rifatto lo storico atleta: tabella gpl-tabella-desktop, tempo = REAL TIME. Pagina vera ridotta e anonima.
+const gn = T.leggiGpl(f("gpl_nuova.html"));
+assert.strictEqual(gn.length, 6, "le 6 gare della tabella (la scheda gpl-race non si conta due volte)");
+assert.deepStrictEqual(gn[0], { data: "2026-11-01", gara: "Corsa dei Santi", luogo: "Roma", km: 9.95, tempo: "0:40:49", secondi: 2449, societa: "A.S.D. PODISTICA ESEMPIO", categoria: "SM35" });
+assert.deepStrictEqual(gn.map((g) => `${g.data} ${g.km} ${g.tempo}`), ["2026-11-01 9.95 0:40:49", "2026-10-18 21.097 1:34:46", "2026-05-24 10 0:45:26", "2026-05-03 10 0:46:47", "2026-03-22 42.195 3:45:29", "2026-03-01 21.097 1:44:02"]);
+const pn = T.personeGpl(gn, "Luigi Verdi");
+assert.deepStrictEqual(pn.map((p) => `${p.id} ${p.gare}`), ["gpl:a s d podistica esempio 6"]);
+assert.deepStrictEqual(pn[0].risultati.map((r) => `${r.distanza}${r.km_reali ? "@" + r.km_reali : ""}`), ["10", "21", "10", "10", "42", "21"], "9,95 km è dentro i ±50 m: 10 km esatta");
+assert.strictEqual(T.leggiGplTabella("<html>niente</html>"), null, "senza tabella: si prova il formato vecchio");
+assert.deepStrictEqual(T.leggiGpl(f("gpl_vuoto.html")), [], "pagina vuota del formato vecchio");
+
 // ---------------------------------------------------------------- ENDU (novembre 2026, prima fonte, tempo effettivo)
 // Risposte vere della Firenze Marathon 2026 (API JSON del sito), ridotte e con nomi inventati.
 const ej = (n) => JSON.parse(f(n));
