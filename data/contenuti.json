@@ -2,6 +2,228 @@
  "aggiornato": "2026-11-30",
  "contenuti": [
   {
+   "id": "884317ea1e0e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tre laghi e tre distanze: nasce la Maratona dei Laghi",
+   "estratto": "Maratona, mezza e 10K nel cuore verde delle Valli Varesine: il debutto per una nuova gara lombarda altamente spettacolare",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74527649/maratona-dei-laghi-nuova-gara/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8636f135-4ee9-46e9-84a5-376db94c418b.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "e1c96b6cbf57",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Quanto aspettare per tornare a correre dopo l’influenza",
+   "estratto": "Il criterio per fare la prima uscita e lo schema di due settimane per tornare all’allenamento di sempre senza finire di nuovo a letto. Il segnale da aspettare prima di rimettere…",
+   "link": "https://runlovers.it/2026/rientro-corsa-dopo-influenza-programma/",
+   "data": "2026-11-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/riprendere-dopo-influenza-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "mente",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "d6b68415563e",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Per rilassare un muscolo bisogna prima contrarlo: il metodo Jacobson",
+   "estratto": "Per insegnare al corpo a lasciare andare la tensione accumulata, il metodo Jacobson usa un meccanismo fisico preciso: contrarre per cinque secondi, rilasciare per venti. La…",
+   "link": "https://runlovers.it/2026/rilassamento-muscolare-progressivo-jacobson/",
+   "data": "2026-11-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/01-202611301235-Rilassare-un-muscolo-W-Unsplash-Nigel-Msipa.jpeg?fit=1920%2C1283&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "d0d0fc577e5e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Non solo \"pesci piccoli\": dal Kenya al resto del mondo, mappa e numeri dei big travolti dal doping",
+   "estratto": "Dopo le parole di Jimmy Gressier, i numeri delle squalifiche per doping in Kenya e il confronto con India, Etiopia e Italia",
+   "link": "https://www.runnersworld.com/it/news/a74539962/mondo-mappa-numeri-big-doping/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/510f446d-fbad-4b61-b64b-7006fdcd345e.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "1ff646f2c95d",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Maratona: grandi numeri a Firenze e alla Torino City Marathon",
+   "estratto": "Il mondo della maratona italiana sembra godere di una ritrovata buona salute, a giudicare dai tanti partecipanti alle due 42,195 km di questo weekend: 10.000 circa alla Estra…",
+   "link": "https://correre.it/maratona-grandi-numeri-a-firenze-e-alla-torino-city-marathon/",
+   "data": "2026-11-30",
+   "immagine": "https://correre.it/wp-content/uploads/2026/11/Maratona-Torino-Arrivo-uomini.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "e4aac9a013f7",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La guida invernale alla corsa sul tapis roulant: come adattare ogni allenamento",
+   "estratto": "Correre indoor cambia passo, tecnica e percezione dello sforzo. Ecco quando scegliere il tapis roulant in inverno e come adattare ogni tipo di allenamento",
+   "link": "https://www.runnersworld.com/it/allenamento/indoor/a74527362/corsa-tapis-roulant-inverno-guida-allenamento/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6e32f8d2-b2a9-46b5-a2fd-3091a9bcd2de.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9cac1f66a07d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Gel prima della partenza: il trucco di Almgren funziona per tutti?",
+   "estratto": "Il vincitore della Maratona di New York ha preso un gel energetico due minuti prima dello start. Cosa dice la scienza sui carboidrati assunti a ridosso della partenza, distanza…",
+   "link": "https://www.runnersworld.com/it/alimentazione/integratori/a74554431/gel-pre-partenza-corsa/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9ee6ea02-005f-4a5e-8588-f89862e8c77c.jpeg",
+   "argomenti": [
+    "rifornimento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "7d1c126cd964",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Esercizi a corpo libero per runner: 30 movimenti per forza, core e stabilità",
+   "estratto": "Senza pesi né attrezzi, questi esercizi aiutano a costruire la forza utile alla corsa, migliorare la postura e lavorare sui muscoli coinvolti nella falcata",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/g74557188/esercizi-corpo-libero-runner-forza-corsa/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3af1375b-8ee6-4677-b00e-ba3c47628388.jpeg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "7680c4a15bc9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dopo la maratona: cosa fare per recuperare e trovare un nuovo obiettivo",
+   "estratto": "Riposo, allenamenti più leggeri e un nuovo traguardo: i consigli per affrontare le settimane dopo la prima maratona e gestire il vuoto post-gara",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74564154/dopo-maratona-cosa-fare-recupero-nuovo-obiettivo/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/vidthumb/da4d45e9-9553-4455-9b0b-1f79823a9f03/9ed7198a-b7a1-4591-809f-894c410514c4.png",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "755c14117da4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Campionati italiani master 2026 10km: ecco chi ha vinto (e con che tempi)",
+   "estratto": "I risultati della Run & Smile sul lungomare di Porto San Giorgio che assegnava i titoli italiani master sui 10km. Uomini e donne, tutti i nomi",
+   "link": "https://www.runnersworld.com/it/news/a74564049/campionati-italiani-master-2026-risultati/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/66051f53-638a-4fa1-af5e-ace9a40cd748.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "f2755a2e495a",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "2^ Running Cup Maceratee, Pascarella e Stellato: la domenica è loro",
+   "estratto": "431 atleti al traguardo, 366 uomini e 65 donne, con 56 società presenti. L’Atletica Marcianise domina la classifica per società davanti a Tifata Runners Caserta e Podistica…",
+   "link": "https://podisti.net/2-running-cup-maceratee-pascarella-e-stellato-la-domenica-e-loro/",
+   "data": "2026-11-30",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Screenshot_2026-11-30-05-32-19-362_com.android.chrome-edit.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "3010b2f8ac88",
    "tipo": "articolo",
    "fonte": "Podisti.net",
