@@ -139,6 +139,11 @@ assert.ok(intest.every((o) => !Object.keys(o.headers || {}).some((k) => k.toLowe
 const mezza = T.crea({}, async (u) => (u.includes("fidal") ? new Response("", { status: 503 }) : finta(u)), () => new Date("2026-10-18T19:00:00"));
 j = await (await mezza(new Request("https://x", { method: "POST", body: JSON.stringify({ nome: "Luigi", cognome: "Verdi" }) }))).json();
 assert.deepStrictEqual(j.fonti, { gpl: "ok", fidal: "errore", mview: "ok" });
+assert.deepStrictEqual(j.errori, { fidal: "HTTP 503" }, "il motivo dell'errore, per l'avviso");
+assert.strictEqual(T.motivo(new Error("nessuna risposta in 12 secondi")), "nessuna risposta in 12 secondi");
+assert.strictEqual(T.motivo(new SyntaxError("Unexpected token < in JSON")), "risposta non leggibile");
+assert.strictEqual(T.motivo(new TypeError("fetch failed")), "connessione non riuscita");
+assert.strictEqual(T.motivo(new Error("ENDU HTTP 429")), "HTTP 429");
 assert.ok(j.persone.length > 0);
 
 // input non valido
@@ -272,6 +277,7 @@ const pn = T.personeGpl(gn, "Luigi Verdi");
 assert.deepStrictEqual(pn.map((p) => `${p.id} ${p.gare}`), ["gpl:a s d podistica esempio 6"]);
 assert.deepStrictEqual(pn[0].risultati.map((r) => `${r.distanza}${r.km_reali ? "@" + r.km_reali : ""}`), ["10", "21", "10", "10", "42", "21"], "9,95 km è dentro i ±50 m: 10 km esatta");
 assert.strictEqual(T.leggiGplTabella("<html>niente</html>"), null, "senza tabella: si prova il formato vecchio");
+assert.deepStrictEqual(T.leggiGpl(f("gpl_nuova_grezza.html")), gn, "pagina grezza senza <thead>/<tbody> (come la riceve il server): stesse 6 gare");
 assert.deepStrictEqual(T.leggiGpl(f("gpl_vuoto.html")), [], "pagina vuota del formato vecchio");
 
 // ---------------------------------------------------------------- ENDU (novembre 2026, prima fonte, tempo effettivo)

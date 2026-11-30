@@ -197,7 +197,7 @@ async function main() {
       const conta = (j, fonte) => (j.persone || []).filter((p) => p.fonte === fonte).reduce((t, p) => t + (p.risultati || []).length, 0);
       const fonti = [["gpl", "Gare Podistiche Lazio", jl], ["fidal", "FIDAL", jc], ["mview", "MarathonView", jc]];
       const n = Object.fromEntries(fonti.map(([k, , j]) => [k, conta(j, k)]));
-      const giu = fonti.filter(([k, , j]) => (j.fonti || {})[k] !== "ok").map(([, nome]) => nome);
+      const giu = fonti.filter(([k, , j]) => (j.fonti || {})[k] !== "ok").map(([k, nome, j]) => `${nome}${(j.errori || {})[k] ? ` (${j.errori[k]})` : ""}`);
       const vuote = fonti.filter(([k, , j]) => (j.fonti || {})[k] === "ok" && !n[k]).map(([, nome]) => nome);
       if (giu.length || vuote.length) return { stato: "ko", dettaglio: [giu.length ? `Non risponde: ${giu.join(", ")}` : "", vuote.length ? `Risponde ma non trova gare: ${vuote.join(", ")} (pagina cambiata?)` : ""].filter(Boolean).join(" · ") };
       return { stato: "ok", dettaglio: `Rispondono e trovano gare · GPL ${n.gpl}, FIDAL ${n.fidal}, MarathonView ${n.mview}`, provato: adesso.toISOString() };
@@ -214,7 +214,7 @@ async function main() {
         body: JSON.stringify({ nome: "Hicham", cognome: "Boufars", gare: [{ nome: "Firenze Marathon", data: "2026-11-29", distanza: "42" }] }) });
       const j = await r.json().catch(() => ({})), f = (j.fonti || {}).endu;
       if (f === "bloccato") return { stato: "ko", dettaglio: "ENDU ci ha bloccati: niente tempo effettivo, restano GPL e FIDAL (tempo allo sparo)" };
-      if (f !== "ok") return { stato: "ko", dettaglio: f ? "ENDU non risponde o ha cambiato le risposte" : `La funzione tempi risponde ${r.status} senza ENDU` };
+      if (f !== "ok") return { stato: "ko", dettaglio: f ? `ENDU non risponde o ha cambiato le risposte${(j.errori || {}).endu ? ` (${j.errori.endu})` : ""}` : `La funzione tempi risponde ${r.status} senza ENDU` };
       const n = (j.persone || []).filter((p) => p.fonte === "endu").reduce((t, p) => t + (p.risultati || []).length, 0);
       if (!n) return { stato: "ko", dettaglio: "ENDU risponde ma non trova la gara di prova (Firenze 2026): risposte cambiate?" };
       return { stato: "ok", dettaglio: `Risponde · tempo effettivo trovato sulla gara di prova`, provato: adesso.toISOString() };

@@ -96,13 +96,15 @@ export function leggiGplTabella(html) {
   const h = String(html || ""), i = h.indexOf("gpl-tabella-desktop");
   if (i < 0) return null;
   const j = h.indexOf("</table>", i), tab = h.slice(i, j < 0 ? undefined : j + 8);
-  const testa = (tab.match(/<thead>[\s\S]*?<\/thead>/i) || [""])[0];
+  // Righe con o senza <thead>/<tbody>: il browser li aggiunge, la pagina che arriva al server può non averli
+  const righe = tab.match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) || [];
+  const testa = righe.find((r) => /<th[\s>]/i.test(r)) || "";
   const th = [...testa.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map((m) => chiave(cella(m[1])));
   const col = (nome, da = 0) => th.indexOf(nome, da);
   const iData = col("data"), iGara = col("gara"), iLuogo = col("localita"), iKm = col("km"), iSoc = col("societa"), iCat = col("cat"), iTempo = col("tempo");
   if ([iData, iGara, iKm, iTempo].some((x) => x < 0)) return null;
   const out = [];
-  for (const r of (tab.match(/<tbody>[\s\S]*?<\/tbody>/i) || [""])[0].match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) || []) {
+  for (const r of righe.filter((x) => /<td[\s>]/i.test(x))) {
     const c = [...r.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) => cella(m[1]));
     const d = (c[iData] || "").match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
     if (!d) continue;
@@ -360,6 +362,13 @@ export function classificaSocio(socio, cand, societa) {
   if (ok.length && ok.every((c) => c.secondi === ok[0].secondi)) return { tipo: "pronto", scelta: ok[0] };
   return { tipo: "confermare", candidati: cand.slice(0, 5) };
 }
+/** Il motivo di un errore di rete, corto e senza dati: "HTTP 403", "nessuna risposta in 12 secondi", "risposta non leggibile". */
+export const motivo = (e) => {
+  const m = String((e && e.message) || e || "").slice(0, 80);
+  if (/^(ENDU )?HTTP \d{3}$|nessuna risposta/.test(m)) return m.replace(/^ENDU /, "");
+  if (/JSON|Unexpected token|is not valid/i.test(m)) return "risposta non leggibile";
+  return /fetch|network|connect|dns|refused|reset/i.test(m) ? "connessione non riuscita" : "errore";
+};
 async function aGruppi(lista, n, fn) {
   const out = new Array(lista.length); let i = 0;
   await Promise.all(Array.from({ length: Math.min(n, lista.length) }, async () => { while (i < lista.length) { const k = i++; out[k] = await fn(lista[k]); } }));
@@ -373,6 +382,7 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
   const pagina = async (url) => {
     const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), 12000);
     try { const r = await fetchImpl(url, { headers: { "User-Agent": UA, Accept: "text/html" }, signal: ctrl.signal }); if (!r.ok) throw new Error(`HTTP ${r.status}`); return await r.text(); }
+    catch (e) { throw ctrl.signal.aborted ? new Error("nessuna risposta in 12 secondi") : e; }
     finally { clearTimeout(t); }
   };
 
@@ -384,7 +394,8 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
       if ([401, 403, 429].includes(r.status)) { const e = new Error(`ENDU HTTP ${r.status}`); e.bloccato = true; throw e; }
       if (!r.ok) throw new Error(`ENDU HTTP ${r.status}`);
       return await r.json();
-    } finally { clearTimeout(t); }
+    } catch (e) { throw ctrl.signal.aborted ? new Error("nessuna risposta in 12 secondi") : e; }
+    finally { clearTimeout(t); }
   };
   // Edizione e percorso di una gara su ENDU (una volta per richiesta: il direttivo cerca tanti soci sulla stessa gara)
   function trovaEndu(gara, memo) {
@@ -445,12 +456,13 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
   // ENDU solo se l'app manda le gare (lavora gara per gara): è la prima fonte, con il tempo effettivo.
   async function cerca(nome, cognome, anno, codice, gare = []) {
     const fonti = { ...(gare.length ? { endu: cercaEndu(nome, cognome, gare) } : {}), gpl: cercaGpl(nome, cognome, anno), fidal: cercaFidal(nome, cognome, codice), mview: cercaMview(nome, cognome, anno) };
-    const esiti = await Promise.allSettled(Object.values(fonti)), stato = {}, persone = [];
+    const esiti = await Promise.allSettled(Object.values(fonti)), stato = {}, errori = {}, persone = [];
     Object.keys(fonti).forEach((k, i) => {
       stato[k] = esiti[i].status === "fulfilled" ? "ok" : esiti[i].reason && esiti[i].reason.bloccato ? "bloccato" : "errore";
       if (esiti[i].status === "fulfilled") persone.push(...esiti[i].value);
+      else errori[k] = motivo(esiti[i].reason);
     });
-    return { persone: persone.filter((p) => p.gare > 0), fonti: stato };
+    return { persone: persone.filter((p) => p.gare > 0), fonti: stato, ...(Object.keys(errori).length ? { errori } : {}) };
   }
 
   // impronta del codice segreto del telefono, come public._hash nel database (sha256 esadecimale)
