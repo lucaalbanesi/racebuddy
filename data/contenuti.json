@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29",
+ "aggiornato": "2026-11-30",
  "contenuti": [
   {
    "id": "3010b2f8ac88",
@@ -17,6 +17,70 @@
    "distanze": [
     "42",
     "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "24260f5a934a",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Una “4 Piazze Running” che accontenta tutti: giovani, élite e veterani",
+   "estratto": "Domenica 29 Novembre, vale la pena di prendere un po’ di nebbia fino a Piacenza perché la “4 Piazze Running” la conosciamo già e sappiamo che ne vale la pena. Nemmeno il blocco…",
+   "link": "https://podisti.net/una-4-piazze-running-che-accontenta-tutti-giovani-elite-e-veterani/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/4-Piazze-2026-Piacenza-Top5-maschili-Foto-R-Lollini.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "46a98fb1c5c6",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Una combattuta Milano SottoZero premia Stefano Massimi e Nicole Coppa",
+   "estratto": "Milano 29 novembre – La Milano SottoZero, che si è disputata questa mattina riempiendo CityLife e le vie adiacenti, con i partecipanti alla 10 km competitiva prima e alle non…",
+   "link": "https://podisti.net/una-combattuta-milano-sottozero-premia-stefano-massimi-e-nicole-coppa/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/SM_SZ_PARTENZACOMPETITIVA_2.jpg",
+   "argomenti": [],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "61a5de74a7e4",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Trieste – 51^ edizione Carsolina Cross",
+   "estratto": "Trieste, 29 novembre 2026 – La 51ª Carsolina Cross, organizzata da Trieste Atletica asd aps e asd Sport con la co-organizzazione e il patrocinio della Regione Friuli Venezia…",
+   "link": "https://podisti.net/trieste-51-edizione-carsolina-cross/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Carsolina-2026.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "9a294a690eef",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Torino City Marathon 2026: Etiopia, Kenia e tanta Italia",
+   "estratto": "Torino City Run: donati 20.000 euro alla Fondazione Allegra Agnelli per la Ricerca sul Cancro Torino 29 novembre – La Torino City Marathon taglia da vincitrice il suo traguardo. E…",
+   "link": "https://podisti.net/torino-city-marathon-2026-etiopia-kenia-e-tanta-italia/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Torino-partenza.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
    ],
    "fasi": []
   },
@@ -47,6 +111,61 @@
    "data": "2026-11-29",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/5e86e917-8979-4f7e-9e60-6d9c5478ff40.jpeg",
    "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "2278e82a61b2",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Palmanova (UD) – 24^ Mezza Maratona, successi di Shumay e Musabyeyezu",
+   "estratto": "29 novembre – Parla eritreo l’edizione numero 24 della Mezza Maratona “Città di Palmanova”. In Piazza Grande, cuore della splendida città stellata, trionfa Solomon Mogos Shumay…",
+   "link": "https://podisti.net/palmanova-ud-24-mezza-maratona-successi-di-shumay-e-musabyeyezu/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/9_Palmanova-2026_Larrivo-del-vi.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "09e336bb2a9a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Torino, grande Italia: Farronato e Susca sfiorano la vittoria al debutto",
+   "estratto": "Al debutto sulla maratona, Daniele Farronato e Giovanni Susca chiudono in 2h12’32” e 2h12’35”, a pochi secondi dal vincitore Webshet Jote. Tra le donne vince Viola Yator; record…",
+   "link": "https://www.runnersworld.com/it/news/a74556905/maratona-torino-farronato-susca-risultati/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1dd993c3-8d8d-4bda-b49d-462bc5b98d07.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "fe97e103ae51",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Malo (VI) – la 10 k di Malo – Trofeo Sacme",
+   "estratto": "Prometteva di essere una gara di livello e così stato; record di partecipanti alla 5^ edizione e miglior tempo di sempre nella gara maschile. 29 novembre 2026. Vittoria maschile…",
+   "link": "https://podisti.net/malo-vi-la-10-k-di-malo-trofeo-sacme/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Malo-2026-partenza.png",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
    "distanze": [],
    "fasi": []
   },
@@ -115,6 +234,25 @@
    ]
   },
   {
+   "id": "e64f33e9f60a",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Firenze – 40^ Firenze Marathon, successi di Siyum Diriba Tola e Lucy Chepoghon Chelele",
+   "estratto": "29 novembre – La Firenze Marathon raggiunge la sua quarantesima edizione in una giornata di sole, ma comunque fredda e con vento. 10260 gli atleti giunti al traguardo, tra cui…",
+   "link": "https://podisti.net/firenze-40-firenze-marathon-successi-di-siyum-diriba-tola-e-lucy-chepoghon-chelele/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/siyum_diriba_tola_-_42k.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
    "id": "ff68e13dbcfa",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -139,7 +277,7 @@
    "fonte": "Correre",
    "fonteId": "correre",
    "titolo": "Firenze Marathon 2026: trionfano Diriba Tola e Lucy Chelele",
-   "estratto": "Nella città di Michelangelo e Brunelleschi, sono l’etiope Siyum Diriba Tola e la keniana Lucy Chepoghon Chelele a tagliare per primi il traguardo della Firenze Marathon 2026. Per…",
+   "estratto": "Nella città di Michelangelo e Brunelleschi, sono l’etiope Siyum Diriba Tola e la keniana Lucy Chepoghon Chelele a tagliare per primi il traguardo della Firenze Marathon 2026 . Per…",
    "link": "https://correre.it/firenze-marathon-2026-trionfano-diriba-tola-e-lucy-chelele/",
    "data": "2026-11-29",
    "immagine": "https://correre.it/wp-content/uploads/2026/11/Lucy-Chepoghon.jpeg",
@@ -179,6 +317,58 @@
     "si_parte",
     "costruzione"
    ]
+  },
+  {
+   "id": "b2777dadfb78",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Campionato Italiano Master 10 km su strada, tutti i risultati di Porto San Giorgio",
+   "estratto": "29 novembre Porto San Giorgio (FM) – Il lungomare di Porto San Giorgio ha fatto da cornice al Campionato Italiano Individuale e di Società Master dei 10 km su strada, appuntamento…",
+   "link": "https://podisti.net/campionato-italiano-master-10-km-su-strada-tutti-i-risultati-di-porto-san-giorgio/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/CampionatoMaster2026AdmilIapiccoFotoCaivanoRunners.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "66636dd12e7e",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "A Salviano le vittorie di Antonio Del Vecchio e Giulia Morelli",
+   "estratto": "29 novembre – Ha preso il via da Livorno la volata finale del Criterium Podistico Toscano. Il grande circuito regionale ha vissuto la sua nuova tappa con la Corri a Salviano, gara…",
+   "link": "https://podisti.net/a-salviano-le-vittorie-di-antonio-del-vecchio-e-giulia-morelli/",
+   "data": "2026-11-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Partenza-Corri-a-Salviano.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "f2ef7c9badf1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "10 gare invernali in notturna: scegli la tua sfida",
+   "estratto": "Corse di Natale, trail e gare sulla neve: scegli quella che ti ispira di più e corri al chiaro di luna",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74511169/10-gare-corsa-invernali-notturna/",
+   "data": "2026-11-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2dc8029e-38ca-40a4-b5c9-b8b8e244a405.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "a26980dbfa0d",
@@ -17073,46 +17263,6 @@
     "42"
    ],
    "fasi": []
-  },
-  {
-   "id": "0d48d897ff49",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "È solo questione di tempo!",
-   "estratto": "È solo questione di tempo! L'amatore spesso si allena più del professionista e va anche più piano, ed è proprio questo il motivo per cui…",
-   "link": "https://www.youtube.com/shorts/C3U_1uemLFU",
-   "data": "2026-09-30",
-   "immagine": "https://i4.ytimg.com/vi/C3U_1uemLFU/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "tecnologia"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "2452d400fa44",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Come arrivare a 50 piegamenti di fila in un mese",
-   "estratto": "Quattro settimane di serie che restano sotto il massimo, una scala a settimana e pochi piegamenti sparsi nella giornata: il limite si tocca solo nei tre test. Il criterio di un…",
-   "link": "https://runlovers.it/2026/programma-mensile-50-piegamenti-braccia/",
-   "data": "2026-09-30",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/50-pushups-plan-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
   }
  ]
 }
