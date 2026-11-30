@@ -187,19 +187,20 @@ async function main() {
   // la ricerca tempi interroga FIDAL e Gare Podistiche Lazio: una volta al giorno, alle 8, o se l'ultima volta era KO
   const tempiPrima = precedente && (precedente.controlli || []).find((c) => c.id === "tempi");
   if (oraRoma(adesso) === 8 || !tempiPrima || tempiPrima.stato !== "ok" || process.env.TUTTO === "1") {
-    await servizio("tempi", "Ricerca tempi (FIDAL, GPL e MarathonView)", async () => {
-      const r = await fetch(`${URL_SB}/functions/v1/tempi`, { method: "POST", headers: { apikey: PUB, "Content-Type": "application/json" }, body: JSON.stringify({ nome: "Yemaneberhan", cognome: "Crippa" }) });
-      const j = await r.json().catch(() => ({})), f = j.fonti || {}, n = (j.persone || []).reduce((t, p) => t + (p.risultati || []).length, 0);
-      const giu = ["gpl", "fidal"].filter((k) => f[k] !== "ok").map((k) => (k === "gpl" ? "Gare Podistiche Lazio" : "FIDAL"));
-      if (giu.length) return { stato: "ko", dettaglio: `Non risponde: ${giu.join(" e ")}` };
-      // Gare Podistiche Lazio può rispondere "ok" e non trovare niente se cambia la pagina (successo a fine novembre 2026):
-      // prova con un atleta che ha gare nel Lazio nel 2026 (Luca, i suoi risultati sono pubblici; cambiarlo qui e in funzioni.yml)
-      const rl = await fetch(`${URL_SB}/functions/v1/tempi`, { method: "POST", headers: { apikey: PUB, "Content-Type": "application/json" }, body: JSON.stringify({ nome: "Luca", cognome: "Albanesi", anno: 2026 }) });
-      const jl = await rl.json().catch(() => ({})), nGpl = (jl.persone || []).filter((p) => p.fonte === "gpl").reduce((t, p) => t + (p.risultati || []).length, 0);
-      if (!nGpl) return { stato: "ko", dettaglio: "Gare Podistiche Lazio risponde ma non trova gare: la pagina dell'atleta è cambiata?" };
-      // MarathonView serve solo per le maratone all'estero: se manca è un'attenzione, non un KO
-      if (f.mview !== "ok") return { stato: "attenzione", dettaglio: `FIDAL e GPL rispondono, MarathonView no · ${n} risultati di prova`, provato: adesso.toISOString() };
-      return { stato: "ok", dettaglio: `FIDAL, GPL e MarathonView rispondono · ${n} risultati di prova, ${nGpl} da GPL`, provato: adesso.toISOString() };
+    await servizio("tempi", "Ricerca tempi (GPL, FIDAL e MarathonView)", async () => {
+      // Ogni fonte deve rispondere E trovare risultati: una pagina cambiata risponde "ok" ma non trova niente (successo a
+      // Gare Podistiche Lazio a fine novembre 2026). Qualunque fonte giù = KO, quindi avviso push (anche MarathonView).
+      // Atleti di prova: Crippa (FIDAL e maratone all'estero su MarathonView), Luca (Gare Podistiche Lazio 2026, risultati
+      // pubblici). Cambiarli qui e in funzioni.yml. ENDU ha il suo controllo qui sotto.
+      const prova = async (corpo) => { const r = await fetch(`${URL_SB}/functions/v1/tempi`, { method: "POST", headers: { apikey: PUB, "Content-Type": "application/json" }, body: JSON.stringify(corpo) }); return r.json().catch(() => ({})); };
+      const [jc, jl] = await Promise.all([prova({ nome: "Yemaneberhan", cognome: "Crippa" }), prova({ nome: "Luca", cognome: "Albanesi", anno: 2026 })]);
+      const conta = (j, fonte) => (j.persone || []).filter((p) => p.fonte === fonte).reduce((t, p) => t + (p.risultati || []).length, 0);
+      const fonti = [["gpl", "Gare Podistiche Lazio", jl], ["fidal", "FIDAL", jc], ["mview", "MarathonView", jc]];
+      const n = Object.fromEntries(fonti.map(([k, , j]) => [k, conta(j, k)]));
+      const giu = fonti.filter(([k, , j]) => (j.fonti || {})[k] !== "ok").map(([, nome]) => nome);
+      const vuote = fonti.filter(([k, , j]) => (j.fonti || {})[k] === "ok" && !n[k]).map(([, nome]) => nome);
+      if (giu.length || vuote.length) return { stato: "ko", dettaglio: [giu.length ? `Non risponde: ${giu.join(", ")}` : "", vuote.length ? `Risponde ma non trova gare: ${vuote.join(", ")} (pagina cambiata?)` : ""].filter(Boolean).join(" · ") };
+      return { stato: "ok", dettaglio: `Rispondono e trovano gare · GPL ${n.gpl}, FIDAL ${n.fidal}, MarathonView ${n.mview}`, provato: adesso.toISOString() };
     });
   } else servizi.push({ ...tempiPrima, dettaglio: tempiPrima.dettaglio.replace(/ · provato .*$/, "") + ` · provato ${quando(tempiPrima.provato || adesso.toISOString(), adesso)}` });
   // ENDU (novembre 2026, prima fonte dei tempi, col tempo effettivo): il robots.txt chiude la sua API e i termini vietano
@@ -215,7 +216,7 @@ async function main() {
       if (f === "bloccato") return { stato: "ko", dettaglio: "ENDU ci ha bloccati: niente tempo effettivo, restano GPL e FIDAL (tempo allo sparo)" };
       if (f !== "ok") return { stato: "ko", dettaglio: f ? "ENDU non risponde o ha cambiato le risposte" : `La funzione tempi risponde ${r.status} senza ENDU` };
       const n = (j.persone || []).filter((p) => p.fonte === "endu").reduce((t, p) => t + (p.risultati || []).length, 0);
-      if (!n) return { stato: "attenzione", dettaglio: "ENDU risponde ma non trova la gara di prova (Firenze 2026): controllare", provato: adesso.toISOString() };
+      if (!n) return { stato: "ko", dettaglio: "ENDU risponde ma non trova la gara di prova (Firenze 2026): risposte cambiate?" };
       return { stato: "ok", dettaglio: `Risponde · tempo effettivo trovato sulla gara di prova`, provato: adesso.toISOString() };
     });
   } else servizi.push({ ...enduPrima, dettaglio: enduPrima.dettaglio.replace(/ · provato .*$/, "") + ` · provato ${quando(enduPrima.provato || adesso.toISOString(), adesso)}` });
