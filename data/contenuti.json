@@ -2,6 +2,212 @@
  "aggiornato": "2026-12-01",
  "contenuti": [
   {
+   "id": "598ccdc4a08d",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Talenti Lombardia, 200 borse di studio per i campioni di domani",
+   "estratto": "Coltivare il talento. Non solo attraverso il sostegno economico, ma anche con un percorso di crescita che metta al centro la persona e affianchi all’attività agonistica lo…",
+   "link": "https://correre.it/talenti-lombardia-200-borse-di-studio-per-i-campioni-di-domani/",
+   "data": "2026-12-01",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/talenti_lombardia_cover.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "e2e0960d1aca",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "L’oroscopo del runner di dicembre: per chiudere al meglio un anno di corsa",
+   "estratto": "Come sopravvivere ai mille pasti delle feste natalizie, chiudere al meglio un 2026 di corsa e porre le basi per il prossimo anno",
+   "link": "https://www.runnersworld.com/it/news/a74516964/oroscopo-runner-dicembre-2026/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a93ca8d2-102d-4e00-8dc7-17872d0d0290.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "ad7e44e94eb3",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Lattato: come si usa davvero in allenamento",
+   "estratto": "Il lattato: si parla sempre del test, ma quasi mai di come usarlo in allenamento. Noi lo misuriamo durante le ripetute per capire se…",
+   "link": "https://www.youtube.com/shorts/ObPxpMSw9hs",
+   "data": "2026-12-01",
+   "immagine": "https://i4.ytimg.com/vi/ObPxpMSw9hs/hqdefault.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "bfc3881bff71",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La tua prossima sfida comincia adesso: il nuovo Runner's World è in edicola e online",
+   "estratto": "Il numero di Runner's World di dicembre-gennaio è dedicato a comfort e performance, recupero e forza, con tante storie per ispirare le tue prossime sfide e i consigli dei nostri…",
+   "link": "https://www.runnersworld.com/it/edicola-e-abbonamento/novita/a73868147/runnersworld-edicola-dicembre-gennaio-2027/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/vidthumb/d670ff3a-7fba-4e8b-8bf3-6de68ae6e136/dbaaf006-2911-4f3c-ae95-66dd85819fc7.jpg",
+   "argomenti": [
+    "forza",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "53e118295532",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La memoria muscolare esiste e accorcia la strada per tornare in forma",
+   "estratto": "Dopo uno stop lungo il corpo conserva una parte di quello che aveva costruito, e le prime settimane di ritorno vanno impostate tenendone conto. Cosa resta dentro le fibre…",
+   "link": "https://runlovers.it/2026/memoria-muscolare-tornare-forma-dopo-stop/",
+   "data": "2026-12-01",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/memoria-muscolare-ripresa-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "42cefbc4dec1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il report di Strava racconta il 2026 dei runner: abitudini, curiosità e dati della corsa",
+   "estratto": "Scarpe, allenamenti, attività e curiosità: cosa racconta il report di Strava",
+   "link": "https://www.runnersworld.com/it/news/a74574191/report-strava-racconta-2026/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4f29c74d-188a-40fd-8ccf-04cae296c7c0.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "bb4c471834ec",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I turni alle 5 e un esordio in maratona da 2h12': la favola di Daniele Farronato",
+   "estratto": "Dopo il secondo posto alla Torino City Marathon in 2h12’32”, Daniele Farronato racconta il debutto, i turni in fabbrica e la scelta di lasciare il lavoro per inseguire il suo sogno",
+   "link": "https://www.runnersworld.com/it/vip/a74575961/maratona-torino-daniele-farronato/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4cb48fb3-d2c2-4fd5-b18a-bfa64ba5913b.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "14eee5f10a78",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "HRV e corsa: come capire quando allenarsi forte e recuperare",
+   "estratto": "HRV e corsa: quando allenarsi forte e quando recuperare? LA SCIENZA DELLA CORSA • Indice di solidità: 3/5 (★★★☆☆) Sommario La sveglia suona, il programma prevede ripetute e lo…",
+   "link": "https://podisti.net/hrv-e-corsa-come-capire-quando-allenarsi-forte-e-recuperare/",
+   "data": "2026-12-01",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Scienza-HRV-e-corsa_-allenati-meglio.png",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "cdc120dc214e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Europei di cross: l'Italia riparte da Nadia Battocletti (per il tris) e da tanti giovani",
+   "estratto": "Nadia Battocletti guida i 42 azzurri agli Europei di cross di Belgrado: Majori, Chiappinelli e Parolini al via con tanti giovani pronti al debutto",
+   "link": "https://www.runnersworld.com/it/news/a74565702/europei-cross-convocati-italia-2026-battocletti/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3d42d08b-5066-4260-b42a-0aa0d4874d3a.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "342e77a6034b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Da promessa a certezza: Virgile Moriset vince la SaintéLyon e lancia la gen Z nelle ultra",
+   "estratto": "Dopo il quarto posto da record all’UTMB, il lionese trionfo nella storica 81 km notturna. Da Hugo Deck a Benjamin Roubiol fino al ventenne Vacelet: in Francia l’élite delle ultra…",
+   "link": "https://www.runnersworld.com/it/trail/ultra-trail/a74565903/virgile-moriset-saintelyon-trail/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/15211fcd-3c00-43fa-9766-5336360697cf.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "34c11f4fe0e2",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Brooks Glycerin Max 3, più morbida e reattiva",
+   "estratto": "Brooks rinnova la sua scarpa da massima ammortizzazione introducendo la tecnologia DNA Rise Tuned, nuova mescola infusa con azoto.",
+   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a74574304/brooks-glycerin-max-3-scarpe-corsa-ammortizzazione-reattiva/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/16b81826-96b5-4a0e-acbc-15b77c94117b.png",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
    "id": "884317ea1e0e",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
