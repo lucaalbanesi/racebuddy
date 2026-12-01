@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-01",
  "contenuti": [
   {
    "id": "884317ea1e0e",
@@ -19,6 +19,22 @@
     "21",
     "10"
    ],
+   "fasi": []
+  },
+  {
+   "id": "4f7bce1dd7bd",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Terracina (LT) – 5^ Corri a Terracina, vittorie per Carraroli e Mannini",
+   "estratto": "29 novembre – Uno strepitoso successo per la Nuova Podistica Terracina: la quinta edizione della “Corri a Terracina”, organizzata con il patrocinio del Comune, ha raggiunto la…",
+   "link": "https://podisti.net/terracina-lt-5-corri-a-terracina-vittorie-per-carraroli-e-mannini/",
+   "data": "2026-11-30",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/terracina-26-mannini-1.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
    "fasi": []
   },
   {
@@ -122,6 +138,25 @@
    ]
   },
   {
+   "id": "d53d2e3f3f65",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "La colazione di un ultra runner a 30 giorni dalla UTMB #adv",
+   "estratto": "Uova, ghee e un Omega 3: la mia colazione a un mese dalla UTMB Chiang Mai. Niente cereali, niente succhi. La giornata completa è sul…",
+   "link": "https://www.youtube.com/shorts/qCCqTt8Pmz0",
+   "data": "2026-11-30",
+   "immagine": "https://i2.ytimg.com/vi/qCCqTt8Pmz0/hqdefault.jpg",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
    "id": "9cac1f66a07d",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -205,6 +240,46 @@
     "10"
    ],
    "fasi": []
+  },
+  {
+   "id": "f95b409740b0",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Allenare tutto il corpo a casa con il circuito AMRAP da 15 minuti",
+   "estratto": "Quindici minuti fissi, quattro esercizi a corpo libero e alla fine un solo numero da annotare: i giri completati, da battere la volta dopo. Come funziona il formato AMRAP e perché…",
+   "link": "https://runlovers.it/2026/amrap-circuito-15-minuti-corpo-intero-casa-wow/",
+   "data": "2026-11-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/amrap-casa-programma-foto.jpg?fit=1920%2C1282&quality=75&ssl=1",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "7385657e027b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Adidas Adizero Evo SL 2, la leggerezza diventa più stabile",
+   "estratto": "Con Adizero Evo SL 2, adidas aggiorna la scarpa da allenamento leggera aggiungendo più stabilità, una nuova tomaia e una suola più durevole",
+   "link": "https://www.runnersworld.com/it/scarpe/a74564695/adidas-adizero-evo-sl-2-scarpe-corsa-leggera-stabile/",
+   "data": "2026-11-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7bcdb5ac-9df1-46b3-9c6b-caba8ddd810d.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
   },
   {
    "id": "f2755a2e495a",
@@ -857,6 +932,29 @@
    "fasi": []
   },
   {
+   "id": "c5f23966fd7b",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Testo i gel di NutriPure prima della gara: ecco com'è andata #trailrunning #shorts",
+   "estratto": "Long Distance Gel di NutriPure: 30 g di carboidrati, gusto neutro. Testato nel lungo Aviano - Piancavallo, lo porto a Chiang Mai. Prodotti…",
+   "link": "https://www.youtube.com/shorts/LUqdSvEo93w",
+   "data": "2026-11-27",
+   "immagine": "https://i1.ytimg.com/vi/LUqdSvEo93w/hqdefault.jpg",
+   "argomenti": [
+    "rifornimento",
+    "alimentazione",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
    "id": "ff8cb9b26173",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -907,30 +1005,6 @@
    ],
    "distanze": [],
    "fasi": []
-  },
-  {
-   "id": "c5f23966fd7b",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "In gara non si prova niente di nuovo: il gel che porto alla UTMB #adv",
-   "estratto": "Long Distance Gel di NutriPure: 30 g di carboidrati, gusto neutro. Testato nel lungo Aviano - Piancavallo, lo porto a Chiang Mai. Prodotti…",
-   "link": "https://www.youtube.com/shorts/LUqdSvEo93w",
-   "data": "2026-11-27",
-   "immagine": "https://i1.ytimg.com/vi/LUqdSvEo93w/hqdefault.jpg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
   },
   {
    "id": "7c6a13f9ff5a",
@@ -1103,13 +1177,22 @@
    "fonte": "ricsvlog",
    "fonteId": "yt_ricsvlog",
    "titolo": "40 KM Down, Not Even Halfway! The Brutal Ultra Run",
-   "estratto": "",
+   "estratto": "40 KM down and the real challenge has only just begun. In this video, I take on one of the most brutal ultra-marathons yet, pushing past…",
    "link": "https://www.youtube.com/shorts/nHPU3MyDqn4",
    "data": "2026-11-27",
    "immagine": "https://i3.ytimg.com/vi/nHPU3MyDqn4/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
+   "argomenti": [
+    "alimentazione",
+    "mente"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
   },
   {
    "id": "84fd3b94a850",
@@ -17378,112 +17461,6 @@
    "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/bastoncini-trail-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
    "argomenti": [],
    "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "9d8e8504f659",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La regola del collo per decidere se correre con il raffreddore",
-   "estratto": "Il naso chiuso prima di un lungo richiede lucidità: la regola del collo stabilisce un confine anatomico preciso tra l’allenamento e il riposo. La medicina dello sport traccia il…",
-   "link": "https://runlovers.it/2026/regola-collo-correre-raffreddore/",
-   "data": "2026-10-01",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/05-20261001-0715-Collo-T-Unasplash-Felicia-Varzari.jpeg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "recupero",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "8ed46f65f4b3",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "La linea ASICS BLAST - Guida all'acquisto e come abbinarle",
-   "estratto": "Novablast, Sonicblast, Superblast, Megablast: quale scarpa Asics comprare? In questo video ti accompagno dentro la linea Blast con le mie…",
-   "link": "https://www.youtube.com/watch?v=RgroRXnYJg0",
-   "data": "2026-10-01",
-   "immagine": "https://i3.ytimg.com/vi/RgroRXnYJg0/hqdefault.jpg",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "85f4821a9eb2",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il prossimo grande marchio di scarpe da corsa potrebbe essere cinese",
-   "estratto": "L’asse dell’innovazione si è spostato a est: i marchi cinesi hanno smesso di cucire per terzi e ora progettano il futuro della biomeccanica. L’etichetta “made in China” indica…",
-   "link": "https://runlovers.it/2026/scarpe-corsa-cinesi-anta-li-ning-puma/",
-   "data": "2026-10-01",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/07-20261001-1730-Cinese-C-Kailas-Fuga-Pro.webp?resize=800%2C800&#038;quality=75&#038;ssl=1",
-   "argomenti": [
-    "scarpe",
-    "gara",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "ead40bcc368d",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Controllare l’udito per proteggere il cervello",
-   "estratto": "Sforzarsi di sentire affatica il cervello e isola dalle persone, ma proteggere l’udito frena un rischio primario per il declino cognitivo. Chiedere di ripetere le frasi nei luoghi…",
-   "link": "https://runlovers.it/2026/udito-declino-cognitivo-cervello/",
-   "data": "2026-10-01",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/06-20261001-1235-Udito-W-Unsplash-Jovan-Vasiljevic-1.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "c545cf1cc9f3",
-   "tipo": "video",
-   "fonte": "Andrea Vignone",
-   "fonteId": "yt_crazyvigno",
-   "titolo": "4 CHIACCHIERE CON ELENA LODI AL TRANSITALIA MARATHON 🏍️🇮🇹",
-   "estratto": "4 CHIACCHIERE CON ELENA LODI AL TRANSITALIA MARATHON 🏍️🇮🇹 Questa settimana vi porto con me al Transitalia Marathon, uno degli appuntamenti…",
-   "link": "https://www.youtube.com/watch?v=c_nDrx6H2VM",
-   "data": "2026-10-01",
-   "immagine": "https://i4.ytimg.com/vi/c_nDrx6H2VM/hqdefault.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
    "fasi": []
   }
  ]
