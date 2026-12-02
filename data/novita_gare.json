@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-11-30T03:50Z",
+ "aggiornato": "2026-12-02T08:50Z",
  "novita": [
+  {
+   "id": "n5dded6164b7",
+   "gara": "E-copenaghen-mezza-21-2027",
+   "tema": "promo",
+   "urgenza": "app",
+   "titolo": "Garmin partners with CPH Half",
+   "link": "https://cphhalf.dk/en/garmin-official-timing-partner-cph-half/",
+   "data": "2026-12-02",
+   "fonte": "Sito ufficiale",
+   "ufficiale": true,
+   "tipo": "articolo",
+   "immagine": "https://cphhalf.dk/wp-content/uploads/2026/11/54796513647_65f22a9766_c-1.jpg",
+   "trovato": "2026-12-02T08:50Z"
+  },
   {
    "id": "nd86493e12e9",
    "gara": "E-valencia-42-2026",
