@@ -1,6 +1,29 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-02",
  "contenuti": [
+  {
+   "id": "9664edd89699",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "adidas Adizero Evo SL 2: l’evoluzione del grande successo",
+   "estratto": "La seconda Evo SL tiene la schiuma e il prezzo della prima e cambia intersuola, tomaia e linguetta: cosa c’è di nuovo e per chi ha senso il passaggio. Cosa ha reso la prima Evo SL…",
+   "link": "https://runlovers.it/2026/adidas-adizero-evo-sl-2-cosa-cambia/",
+   "data": "2026-12-01",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ADIZERO_EVO_SL_2_05.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
   {
    "id": "598ccdc4a08d",
    "tipo": "articolo",
@@ -20,6 +43,51 @@
    ]
   },
   {
+   "id": "dda8080cefdc",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Riserva cognitiva, perché alcuni cervelli invecchiano meglio di altri",
+   "estratto": "Due cervelli con gli stessi segni dell’età possono funzionare in modo opposto: cos’è la riserva cognitiva e come alimentarla dopo i cinquant’anni. Due cervelli con un grado…",
+   "link": "https://runlovers.it/2026/riserva-cognitiva-cervello-invecchiamento/",
+   "data": "2026-12-01",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/02-202612011730-Riserva-cognitiva-W-Unsplash-Anthony-Tori.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "forza",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "1bf35c454d2b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "RW Road to 42K: da runner a maratoneti, il traguardo della Firenze Marathon",
+   "estratto": "Il ricordo dei mesi di preparazione, le lettere al futuro, i consigli dei campioni e la magia del traguardo in Piazza del Duomo: il racconto del weekend vissuto dai protagonisti…",
+   "link": "https://www.runnersworld.com/it/news/a74565676/road-to-42k-firenze-marathon-runner-maratoneti/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9907eef4-90de-4e5a-9e75-0b8d402ceef4.jpeg",
+   "argomenti": [
+    "gara",
+    "racconti",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
    "id": "e2e0960d1aca",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -30,6 +98,60 @@
    "data": "2026-12-01",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/a93ca8d2-102d-4e00-8dc7-17872d0d0290.jpeg",
    "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "7444d437c07e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le scarpe da running più utilizzate nel 2026",
+   "estratto": "Quali scarpe hanno scelto i runner nel 2026? Strava svela i modelli e i brand più utilizzati",
+   "link": "https://www.runnersworld.com/it/scarpe/a74574683/scarpe-running-piu-utilizzate-2026/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cover-656702365c68a.png",
+   "argomenti": [
+    "scarpe",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "229eea16a2a1",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Le lepri luminose invaderanno il Palaindoor di Padova",
+   "estratto": "Wavelight, il sistema luminoso in grado di scandire il ritmo desiderato per gli atleti nelle gare di media e lunga distanza, è ormai conosciuto dagli amanti dell’atletica leggera…",
+   "link": "https://podisti.net/le-lepri-luminose-invaderanno-il-palaindoor-di-padova/",
+   "data": "2026-12-01",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Foto-da-wavelight-technologies-com.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "5137bddaf3a5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare imperdibili da correre in Italia a dicembre 2026",
+   "estratto": "Clima natalizio ma non solo: a dicembre sono tantissime le possibilità per correre e gareggiare. Qui ti presentiamo 10 appuntamenti da non perdere",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74561084/gare-corsa-italia-dicembre-2026/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7643fcd0-19c0-4c37-b575-f3e114fba2a4.jpg",
+   "argomenti": [
+    "gara"
+   ],
    "distanze": [],
    "fasi": []
   },
@@ -156,6 +278,25 @@
    ]
   },
   {
+   "id": "5f2b51b49144",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Gli sconti di New Balance per i runners",
+   "estratto": "Abbigliamento tecnico, tessuti performanti e capi funzionali per affrontare ogni allenamento: le occasioni da non perdere per rinnovare il guardaroba running",
+   "link": "https://www.runnersworld.com/it/equipment/abbigliamento/g74573773/sconti-new-balance/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/vidthumb/7b122c3c-1e8e-48a4-8e3e-cd72d136fb24/3476827c-1241-4612-a3e8-9b632af5a9d7.jpg",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "cdc120dc214e",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -170,6 +311,29 @@
    ],
    "distanze": [],
    "fasi": []
+  },
+  {
+   "id": "88e1104819b0",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dal ritiro dal tennis alla maratona sotto le 3h30’: l'avventura di David Goffin a Firenze",
+   "estratto": "L’ex numero 7 del mondo ha posato la racchetta e allacciato le scarpe da running per la sua prima 42k",
+   "link": "https://www.runnersworld.com/it/news/a74574145/david-goffin-maratona-firenze/",
+   "data": "2026-12-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/dbd3cdf6-9c73-4de0-99db-d49279cf6d6f.jpeg",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
   },
   {
    "id": "342e77a6034b",
@@ -17573,101 +17737,6 @@
     "scarico",
     "gara"
    ]
-  },
-  {
-   "id": "a5e2f8425ada",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Visitare una città a piedi, e godersi l’esperienza",
-   "estratto": "Una giornata in città si prepara nei giorni prima: uno o due quartieri, un anello da percorrere a piedi, poche visite al chiuso e un’ora lasciata libera. Come scegliere uno o due…",
-   "link": "https://runlovers.it/2026/organizzare-visita-citta-piedi-giornata/",
-   "data": "2026-10-02",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/visitare-citta-giorno-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "racconti"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "893dc80ef0d5",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Siamo la specie che ha imparato a non alzarsi",
-   "estratto": "Alle sette e quaranta l’esemplare lascia il suo giaciglio e percorre undici metri fino alla cucina. Si ferma davanti alla macchina del caffè, aspetta, torna indietro, si siede…",
-   "link": "https://runlovers.it/2026/asics-human-nature-movimento-specie-in-pericolo/",
-   "data": "2026-10-02",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/ASICS-human-nature-02.jpg?resize=1160%2C653&#038;quality=75&#038;ssl=1",
-   "argomenti": [
-    "alimentazione",
-    "allenamento",
-    "mente",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "accf9041f985",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La maglietta della gara si indossa solo dopo il traguardo",
-   "estratto": "La indossi il giorno dopo il traguardo, non prima. È la differenza tra rivendicare uno sforzo e fingere di averlo compiuto. La ritiri in busta di plastica: spille, chip, odore di…",
-   "link": "https://runlovers.it/2026/maglietta-gara-indossare-dopo-traguardo/",
-   "data": "2026-10-02",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/08-20261002-1235-Maglietta-L-Unsplash-Felix-Yu-1.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "gara",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico"
-   ]
-  },
-  {
-   "id": "096b01894566",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Cerchi una scarpa da lento che ti accompagni per centinaia di chilometri senza pensieri?",
-   "estratto": "Cerchi una scarpa da lento che ti accompagni per centinaia di chilometri senza pensieri? La Novablast 6 dopo 214 km è ancora come nuova…",
-   "link": "https://www.youtube.com/shorts/yvmR_6Y-UO8",
-   "data": "2026-10-02",
-   "immagine": "https://i2.ytimg.com/vi/yvmR_6Y-UO8/hqdefault.jpg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "edfdacd5d711",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Bastoncini da trail: quando portarli e come usarli in salita",
-   "estratto": "Sulle salite in cui si cammina i bastoncini diventano due gambe in più, e usarli bene è questione di pochi gesti da imparare prima di partire. Su quali percorsi i bastoncini…",
-   "link": "https://runlovers.it/2026/bastoncini-trail-quando-usarli-salita/",
-   "data": "2026-10-02",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/bastoncini-trail-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
