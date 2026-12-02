@@ -2,6 +2,158 @@
  "aggiornato": "2026-12-02",
  "contenuti": [
   {
+   "id": "7bda0e1ae02e",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Svegliarsi alle tre di notte ha una spiegazione nei cicli del sonno",
+   "estratto": "Svegliarsi sempre alle tre di notte dipende dai cicli di novanta minuti e dal sonno più leggero nella seconda metà della notte. Una notte di riposo si articola in cicli di circa…",
+   "link": "https://runlovers.it/2026/risveglio-tre-notte-cicli-sonno/",
+   "data": "2026-12-02",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/03-202612020715-Risveglio-W-Unsplash-Chuttersnap.jpeg?fit=1920%2C1282&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "4ad84dcd3aba",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Strava svela i Paesi più veloci del mondo: l’Italia sale sul podio",
+   "estratto": "L'Italia è tra i paesi più veloci del mondo, almeno secondo Strava: ecco la classifica",
+   "link": "https://www.runnersworld.com/it/news/a74585571/paesi-piu-veloci-strava/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c797109e-dc18-4d4c-b2c0-79c6fa8ad45b.jpeg",
+   "argomenti": [
+    "tecnologia",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "d9d02d845833",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare da correre nel weekend del 6 dicembre",
+   "estratto": "Dalle corse di Natale ai trail invernali, per iniziare dicembre con il passo giusto",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74574139/gare-weekend-6-dicembre-2026/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e0fb011a-1d37-4197-8861-a1ce0e4ef84e.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "5ec03249e253",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il lato oscuro del record: perché l'élite della maratona è decimata dagli infortuni",
+   "estratto": "Sawe, Kejelcha, Kiplimo, Korir, Assefa: i protagonisti della rivoluzione cronometrica sono tutti fuori gioco. Renato Canova spiega perché il fisico degli atleti non regge più…",
+   "link": "https://www.runnersworld.com/it/salute/infortuni/a74586800/infortuni-maratone-elite/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4113f46f-ece2-4b65-8b31-6b24a67669d2.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "91f31bf3ffa8",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Gyakusou torna dopo cinque anni e trova la moda che corre nella sua direzione",
+   "estratto": "Gyakusou torna dopo cinque anni in un paesaggio rovesciato, dove la moda progetta la corsa e andare contromano significa abbassare la voce. Gyakusou nasce nel 2010 dall’abitudine…",
+   "link": "https://runlovers.it/2026/gyakusou-nike-takahashi-moda-progetta-corsa/",
+   "data": "2026-12-02",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/04-202612021235-Gyakusou-C012_nike-gyakusou-2.jpg?fit=960%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "f1e54fc8d724",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "DIVENTERAI LENTISSIMO!",
+   "estratto": "DIVENTERAI LENTISSIMO! Falso, anzi è l'opposto: senza un po' di forza nei tuoi allenamenti sarà sempre più difficile migliorare. Con la mia…",
+   "link": "https://www.youtube.com/shorts/XSwwT6tbcAA",
+   "data": "2026-12-02",
+   "immagine": "https://i1.ytimg.com/vi/XSwwT6tbcAA/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "690939069565",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Corrono in un sito protetto e si filmano: arrestati 14 runner",
+   "estratto": "Si sono filmano in sito archeologico protetto, il video finisce sui social e per 14 runner francesi sono scattati gli arresti",
+   "link": "https://www.runnersworld.com/it/news/a74584954/francesi-arrestati-gigante-atacama/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/505f1565-ed9d-4604-9bcf-b564008fb573.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "df1bd2204f9f",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Ancora rabdomiolisi in maratona: dopo New York, muore un altro giovane runner",
+   "estratto": "Rabdomiolisi in maratona, due giovani morti in meno di un mese: dopo New York un altro caso",
+   "link": "https://www.runnersworld.com/it/news/a74584556/morte-runner-rabdomiolisi-maratona-filadelfia-anthony-ellis/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/798af2df-9927-40cf-adbb-f187e29c8ab6.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
    "id": "9664edd89699",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -183,7 +335,7 @@
    "estratto": "Il numero di Runner's World di dicembre-gennaio è dedicato a comfort e performance, recupero e forza, con tante storie per ispirare le tue prossime sfide e i consigli dei nostri…",
    "link": "https://www.runnersworld.com/it/edicola-e-abbonamento/novita/a73868147/runnersworld-edicola-dicembre-gennaio-2027/",
    "data": "2026-12-01",
-   "immagine": "https://hips.hearstapps.com/vidthumb/d670ff3a-7fba-4e8b-8bf3-6de68ae6e136/dbaaf006-2911-4f3c-ae95-66dd85819fc7.jpg",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/dd1e36b9-66e7-4cca-aa9a-a2671dbe32ef.jpg",
    "argomenti": [
     "forza",
     "recupero"
