@@ -1,6 +1,24 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-03",
  "contenuti": [
+  {
+   "id": "48a1473d58a4",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "XXVII Maratona di Pisa e La Pisanina Mezza Maratona: nuovo percorso per l’ultima 42 k dell’anno",
+   "estratto": "Domenica 20 dicembre si rinnova l’atteso appuntamento podistico nel capoluogo toscano, reso unico dall’iconica finish line al cospetto della sua Torre pendente in Piazza del…",
+   "link": "https://podisti.net/xxvii-maratona-di-pisa-e-la-pisanina-mezza-maratona-nuovo-percorso-per-lultima-42k-dellanno/",
+   "data": "2026-12-02",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Pisa-2025-partenza-mezza-1.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
   {
    "id": "7bda0e1ae02e",
    "tipo": "articolo",
@@ -43,6 +61,28 @@
    "fasi": []
   },
   {
+   "id": "e6237a38a6ed",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "L’intelligenza artificiale può diventare il coach del runner?",
+   "estratto": "Dai dati degli smartwatch ai piani personalizzati: opportunità, limiti e ruolo insostituibile dell’esperienza umana Per molti runner la tecnologia è già una compagna di…",
+   "link": "https://podisti.net/lintelligenza-artificiale-puo-diventare-il-coach-del-runner/",
+   "data": "2026-12-02",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Can-Artificial-Intelligence-Become-a-Runners-Coach-Foto-da-AI-di-TokenScout-Editorial-Team.png",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "tecnologia",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
    "id": "d9d02d845833",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -78,6 +118,25 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "8aeb419c92f1",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "I muscoli che tremano durante il plank stanno facendo il loro lavoro",
+   "estratto": "Il tremore che arriva a metà tenuta è il modo in cui un muscolo lavora vicino al suo limite, e si può imparare a leggerlo. Cosa succede dentro un muscolo che tiene una posizione…",
+   "link": "https://runlovers.it/2026/muscoli-tremano-plank-tremore-sforzo/",
+   "data": "2026-12-02",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/muscoli-tremore-plank-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco"
+   ]
   },
   {
    "id": "91f31bf3ffa8",
@@ -134,6 +193,25 @@
    "argomenti": [],
    "distanze": [],
    "fasi": []
+  },
+  {
+   "id": "182f88479c19",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Correre con la paura: dal nuovo caso veneto alle denunce delle atlete azzurre",
+   "estratto": "A pochi giorni dal 25 novembre, testimonianze, denunce e dati riportano al centro il tema della sicurezza delle donne che corrono da sole",
+   "link": "https://www.runnersworld.com/it/news/a74587649/correre-paura-denunce-runner-atlete-azzurre/",
+   "data": "2026-12-02",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1e0581f8-7a5c-41dd-b271-ac05dc589443.jpeg",
+   "argomenti": [
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
   },
   {
    "id": "df1bd2204f9f",
@@ -17823,71 +17901,6 @@
     "costruzione",
     "picco",
     "dopo"
-   ]
-  },
-  {
-   "id": "0f0677dc0568",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Un solo manubrio per allenare tutto il corpo a casa",
-   "estratto": "Sei esercizi con lo stesso manubrio coprono gambe, schiena, spalle e tronco, a patto di adattare ripetizioni e velocità a ciascun movimento. Un circuito di sei esercizi con un…",
-   "link": "https://runlovers.it/2026/manubrio-singolo-corpo-intero-casa-wow/",
-   "data": "2026-10-03",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/allenamento-manubrio-casa-foto.jpg?fit=1920%2C1373&quality=75&ssl=1",
-   "argomenti": [
-    "forza",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "d1aeb411a5cb",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "L’indoor cycling allena il cuore senza caricare le articolazioni",
-   "estratto": "Una lezione di indoor cycling allena cuore e gambe con un impatto minimo sulle articolazioni, a patto di regolare la bici prima di salire e di tenere per sé il controllo della…",
-   "link": "https://runlovers.it/2026/indoor-cycling-cross-training-cuore-articolazioni/",
-   "data": "2026-10-03",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/indoor-sycling-foto.jpg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "alimentazione",
-    "allenamento",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "784ebddd6f6a",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il pettorale della gara che non abbiamo corso",
-   "estratto": "Il numero stampato su un pezzo di carta patinata e quattro spille sigillate testimoniano l’assenza sulla linea di partenza certificando il blocco. Il pettorale consegnato a casa…",
-   "link": "https://runlovers.it/2026/pettorale-gara-non-corsa-infortunio/",
-   "data": "2026-10-03",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/09-20261003-1730-Pettorale-L-Depositphotos_Peopleimages.com_-1.jpeg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "gara",
-    "mente",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico",
-    "gara"
    ]
   }
  ]
