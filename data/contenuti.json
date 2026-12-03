@@ -2,6 +2,273 @@
  "aggiornato": "2026-12-03",
  "contenuti": [
   {
+   "id": "36991f608ac7",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Valencia: domenica la carica dei 36.000 con 3.000 italiani",
+   "estratto": "Anno dopo anno la Maratόn Valencia Trinidad Alfonso Zurich ha conquistato sempre più il cuore degli italiani , al punto che il totale dei nostri connazionali al via equivale ormai…",
+   "link": "https://correre.it/maratona-valencia-domenica-la-carica-dei-36-000-con-3-000-italiani/",
+   "data": "2026-12-03",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/maratona_di_valencia_oceanografico.jpg",
+   "argomenti": [
+    "gara",
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "9ce473e11961",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Tagliare il traguardo e guardare il GPS: così ci perdiamo il momento più bello",
+   "estratto": "3 dicembre – Hai appena tagliato il traguardo. Magari hai vinto, magari hai stabilito il tuo personale, magari hai semplicemente portato a termine una gara che aspettavi da mesi…",
+   "link": "https://podisti.net/tagliare-il-traguardo-e-guardare-il-gps-cosi-ci-perdiamo-il-momento-piu-bello/",
+   "data": "2026-12-03",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Arrivo.jpg",
+   "argomenti": [
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "47ebe3dba7a4",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Strategia maratona: ritmo costante o partenza veloce?",
+   "estratto": "Strategia di gara in maratona: partire forte o mantenere un ritmo costante? Come gestire il ritmo e ridurre il rischio del muro dei 30 km Sommario La maratona non premia…",
+   "link": "https://podisti.net/strategia-maratona-ritmo-costante-o-partenza-veloce/",
+   "data": "2026-12-03",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/11/Strategia-di-gara-in-maratona.png",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "109a16c5f7bc",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Scarpe veloci con piastra e senza: il test su 20 modelli",
+   "estratto": "Un laboratorio indipendente ha misurato l’ossigeno consumato da sei runner con venti scarpe diverse, e il confronto sposta l’attenzione dalla piastra in carbonio a schiuma e peso…",
+   "link": "https://runlovers.it/2026/piastra-carbonio-scarpe-corsa-test-20-modelli/",
+   "data": "2026-12-03",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/confronto-scarpe-running-piastra-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "02e54a2220bd",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Saltare la corda è un allenamento efficace (e durissimo)",
+   "estratto": "Saltare la corda trasforma piedi e polpacci in molle senza concedere pause: perché due minuti sembrano dieci e come ricominciare da adulti. Centinaia di rimbalzi ravvicinati…",
+   "link": "https://runlovers.it/2026/saltare-corda-allenamento-efficace-cross-training/",
+   "data": "2026-12-03",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/05-202612031235-Saltare-allenamento-T-Unsplash-Vitaly-Gariev.jpeg?fit=1920%2C1080&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "70c7e7acc37f",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Salomon S/LAB SLR MAX, la super scarpa per il lungo della domenica",
+   "estratto": "Salomon ha lanciato una scarpa da corsa inedita con una intersuola spessa 59 mm al tallone, doppio strato di schiuma optiFOAM e una geometria dell'intersuola progettata per…",
+   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a74597348/salomon-slab-slr-max-super-scarpe-corsa-lungo/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7762ad5e-8682-4901-ad9e-7506c1d203b1.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "63243b854e43",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Fukuoka: storia, record e i grandi campioni della 42K giapponese",
+   "estratto": "Dalla storica impresa di Derek Clayton, primo uomo a correre una maratona in meno di 2 ore e 10 minuti, ai successi italiani: la storia della Maratona di Fukuoka, una delle 42K…",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74598060/maratona-fukuoka-storia-record-campioni/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7b28a9f4-4453-4181-aa01-b37e174557e8.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "8c8cc453a2e7",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Forza a corpo libero: Mattia Red è \"Coach del mese\" di dicembre di Runner's World",
+   "estratto": "Gli allenamenti a corpo libero tipici del calisthenics aiutano a migliorare forza, core stability, coordinazione e controllo per un gesto della corsa più efficiente",
+   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74586648/mattia-red-coach-del-mese-runnersworld-calisthenics/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/336f3182-0fe7-4315-a7c2-8a347886ffce.png",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "98f87b99aeea",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Come ripartire dopo una maratona: cosa succede al corpo",
+   "estratto": "Dopo una maratona, ultra maratona, ultra trail... di solito si fa una di due cose: o ci si ferma una settimana intera, o si riparte subito…",
+   "link": "https://www.youtube.com/watch?v=zOo8n51p498",
+   "data": "2026-12-03",
+   "immagine": "https://i3.ytimg.com/vi/zOo8n51p498/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "8e6c18b140d9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Berlin Summer Half: Berlino raddoppia con una nuova mezza maratona estiva",
+   "estratto": "Berlino annuncia una seconda mezza, si correrà in estate, affiancandosi alla celebre gara delle SuperHalfs",
+   "link": "https://www.runnersworld.com/it/news/a74599659/berlin-summer-half-nuova-mezza-maratona/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9ea31a75-5a8e-47ec-8f4b-3c852619fa71.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "52ac6341ab6d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Allenamento gambe per runner: ecco gli esercizi per forza e stabilità",
+   "estratto": "Squat, affondi, stacchi e lavoro per i polpacci: una routine completa per costruire forza nella parte inferiore del corpo",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a74584626/allenamento-gambe-runner-esercizi-forza/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5a3bc9db-b93e-401a-aa38-82f695d19367.jpeg",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "abc17407c05c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "6 segnali che, secondo gli esperti, indicano che le tue scarpe da corsa non sono adatte a te",
+   "estratto": "Questi segnali d'allarme possono aiutarti a individuare un problema di vestibilità prima che comprometta le tue corse",
+   "link": "https://www.runnersworld.com/it/scarpe/a74596653/scarpe-corsa-segnali-non-adatti-te/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/17677adf-edff-4b99-baf5-6d6229af237b.jpg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "a7f0f7877765",
+   "tipo": "video",
+   "fonte": "Andrea Vignone",
+   "fonteId": "yt_crazyvigno",
+   "titolo": "2 ORE DI ROADBOOK ON BOARD - COME SI NAVIGA NEL DESERTO? 🏜️ Bottu Training Marocco 2026",
+   "estratto": "2 ORE DI ROADBOOK ON BOARD - COME SI NAVIGA NEL DESERTO? 🏜️ Bottu Training Marocco 2026 🏜️ **2 ORE DI NAVIGAZIONE NEL DESERTO DEL…",
+   "link": "https://www.youtube.com/watch?v=PDQs3pvLzeQ",
+   "data": "2026-12-03",
+   "immagine": "https://i1.ytimg.com/vi/PDQs3pvLzeQ/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "48a1473d58a4",
    "tipo": "articolo",
    "fonte": "Podisti.net",
