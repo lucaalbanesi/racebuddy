@@ -2,6 +2,262 @@
  "aggiornato": "2026-12-04",
  "contenuti": [
   {
+   "id": "fe73436cda65",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Sportivo dell'anno: Sawe sfida Antonelli e alti 4 campionissimi",
+   "estratto": "Dopo aver abbattuto il muro delle due ore a Londra, il maratoneta keniano punta allo scettro di sportivo dell'anno, ma la lista è di altissimo livello",
+   "link": "https://www.runnersworld.com/it/news/a74609340/sportivo-anno-2026-sawe-antonelli/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/98944ab8-2658-48b6-ad76-43ded87a05c3.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "643e5f8a0cb4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Regali di Natale per runner: le migliori idee per chi ama correre",
+   "estratto": "Abbigliamento tecnico, tecnologia e accessori: le idee regalo di Natale per sorprendere chi ama correre e accompagnarlo nei prossimi allenamenti",
+   "link": "https://www.runnersworld.com/it/equipment/a74600811/regali-natale-runner-corsa-migliori-idee/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5a540858-8e6f-4c31-ace6-0aa10c01e711.png",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9e2bb75eac55",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Periodizzazione dell’Allenamento: Perché Allenarsi di Più Non Basta",
+   "estratto": "Più chilometri, più carichi, più sedute: eppure il cronometro resta fermo. Capita a molti sportivi amatori e spesso il problema non è la quantità di allenamento, ma l’assenza di…",
+   "link": "https://www.garmin.com/it-IT/blog/running/periodizzazione-allenamento/",
+   "data": "2026-12-04",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/periodizzazione-allenamento-per-la-mezza-maratona.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "89b571abfd3b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Non solo in Italia: a Seoul scoppia la rivolta dei residenti contro i runner",
+   "estratto": "In Italia si intima di portare le maratone nei borghi e a Seoul la città rivede il suo calendario podistico",
+   "link": "https://www.runnersworld.com/it/news/a74608726/maratona-seoul-calendario-modificato/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/813bee45-a794-4220-bd27-bcd737c0fc39.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "d7ea936a0080",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Nike ACG Kigerfly ha già un record e non è ancora nei negozi",
+   "estratto": "La scarpa da gara più leggera di ACG per i sentieri tecnici arriva al pubblico dopo mesi di gare, insieme a Kiger Hike per chi cammina. I risultati in gara che Nike dichiara prima…",
+   "link": "https://runlovers.it/2026/nike-acg-kigerfly-kiger-hike-scarpe-trail/",
+   "data": "2026-12-04",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/nike-acg-02-kigerfly-foto.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "fa35912dad00",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "New Balance SuperComp Rebel v1, la scarpa dei lavori di qualità",
+   "estratto": "La nuova New Balance dà il meglio quando la seduta chiede ritmo: nelle ripetute, nel medio e nel progressivo la spinta è reattiva e resta performante anche lontano dal ritmo…",
+   "link": "https://runlovers.it/2026/new-balance-sc-rebel-v1-lavori-qualita/",
+   "data": "2026-12-04",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/NB-SC-ELITE-REBEL-09.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "dopo"
+   ]
+  },
+  {
+   "id": "92ef7d6b2cff",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia, domenica al via: italiani, top runner e caccia al record del mondo",
+   "estratto": "Fotyen Tesfay e Agnes Ngetich guidano la gara femminile, con un milione di euro in palio per chi batterà il record mondiale. Tra gli uomini, occhi puntati su Alexander Mutiso e…",
+   "link": "https://www.runnersworld.com/it/news/a74598612/maratona-valencia-2026-top-runner-italiani-record-mondo/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b7021f33-7b82-4e23-9a4c-b807c69e1385.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "1d12cfc6e735",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La camminata giapponese che conta i minuti invece dei passi",
+   "estratto": "La camminata giapponese sostituisce il conteggio dei passi con trenta minuti a intervalli: tre veloci e tre lenti, quattro volte a settimana. Il contapassi tratta allo stesso modo…",
+   "link": "https://runlovers.it/2026/camminata-giapponese-intervalli-minuti-passi/",
+   "data": "2026-12-04",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/07-202612041730-Camminata-giapponese-W-Unsplash-Takashi-Sakamoto.jpeg?fit=1920%2C1282&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "75a99b2dc611",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "D’inverno il respiro si vede, e la fatica prende forma",
+   "estratto": "La prima nuvola dell’anno Succede sempre nei primi cento metri, quando il corpo non ha ancora cominciato a scaldarsi e le mani stanno chiuse dentro le maniche. Passo sotto un…",
+   "link": "https://runlovers.it/2026/espiro-inverno-fatica-visibile-corsa/",
+   "data": "2026-12-04",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/respiro-inverno-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9dd6583c6695",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Dopo la maratona il corpo è un cantiere",
+   "estratto": "Dopo una maratona il corpo è un cantiere, e resta aperto più a lungo di quanto pensiate. Il CK, l'enzima che segnala il danno ai muscoli…",
+   "link": "https://www.youtube.com/shorts/_3IiYG3qCKE",
+   "data": "2026-12-04",
+   "immagine": "https://i4.ytimg.com/vi/_3IiYG3qCKE/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "8abe8b9a79bf",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Correre a zero gradi: allenarsi in inverno in sicurezza",
+   "estratto": "Correre a zero gradi: come allenarsi in inverno senza compromettere la prestazione? Sommario Il termometro segna zero, il fiato diventa visibile e le gambe sembrano rigide. Ma il…",
+   "link": "https://podisti.net/correre-a-zero-gradi-allenarsi-in-inverno-in-sicurezza/",
+   "data": "2026-12-04",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Correre-a-zero-gradi_-scienza-e-strategie-invernali.png",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "053b5885209d",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Calendario Fidal mezze e maratone 2027: ultime news",
+   "estratto": "4 dicembre 2026. Calendario mezze e maratone Fidal sempre più «dinamico», rispetto alla precedente pubblicazione sono già una dozzina le aggiunte, se poi consideriamo che diverse…",
+   "link": "https://podisti.net/calendario-fidal-mezze-e-maratone-2027-ultime-news/",
+   "data": "2026-12-04",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Fidal-calendario-2027.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "2e96dda992fa",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Barare nella corsa: quando falsificare un risultato tradisce lo sport",
+   "estratto": "Tagliare il percorso, farsi trasportare o modificare i dati sui social: perché alterare una prestazione non è solo una scorrettezza, ma un tradimento dell’etica sportiva",
+   "link": "https://www.runnersworld.com/it/news/a74609470/barare-corsa-falsificare-risultati/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fe2b63dc-9744-40e5-9760-a29a6055bb41.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "36991f608ac7",
    "tipo": "articolo",
    "fonte": "Correre",
