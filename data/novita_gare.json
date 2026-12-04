@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-03T13:50Z",
+ "aggiornato": "2026-12-04T03:50Z",
  "novita": [
+  {
+   "id": "n861f19fdba5",
+   "gara": "E-valencia-42-2026",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Presentación oficial Maratón Valencia Trinidad Alfonso Zurich 2026",
+   "link": "https://www.youtube.com/watch?v=mnsLGyQD3lw",
+   "data": "2026-12-03",
+   "fonte": "YouTube della gara",
+   "ufficiale": true,
+   "tipo": "video",
+   "immagine": "https://i2.ytimg.com/vi/mnsLGyQD3lw/hqdefault.jpg",
+   "trovato": "2026-12-04T03:50Z"
+  },
   {
    "id": "n27a2661a4db",
    "gara": "H90a44ed91b-10",
