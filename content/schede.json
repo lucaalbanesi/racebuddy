@@ -558,5 +558,26 @@
   ],
   "verificato": "2026-11-28",
   "edizione": "2027"
+ },
+ "P98018bd51b-42": {
+  "sito": "https://www.veronarunmarathon.it/",
+  "canali": {
+   "youtube": "https://www.youtube.com/feeds/videos.xml?channel_id=UCM2S7zacMu75CWk4AXJQ_Gw",
+   "instagram": "https://www.instagram.com/verona_run_marathon/",
+   "facebook": "https://www.facebook.com/veronarunmarathon"
+  },
+  "nomi": [
+   "Verona Marathon",
+   "Maratona di Verona",
+   "Verona Run Marathon"
+  ],
+  "note": "Informazioni dell'edizione 2027 non ancora pubblicate: il sito annuncia la data (21 novembre 2027) e apre le iscrizioni su ENDU, ma il regolamento online è ancora quello del 2026.",
+  "fonti": [
+   "https://www.veronarunmarathon.it/",
+   "https://www.veronarunmarathon.it/regolamento-42k",
+   "https://www.veronarunevents.it/"
+  ],
+  "verificato": "2026-12-04",
+  "edizione": "2027"
  }
 }
