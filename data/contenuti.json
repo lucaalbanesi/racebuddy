@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-04",
  "contenuti": [
   {
    "id": "36991f608ac7",
@@ -126,6 +126,26 @@
    ]
   },
   {
+   "id": "e754227363b0",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Poco tempo per correre? 15 allenamenti efficaci da 30-40 minuti",
+   "estratto": "Hai solo 30-40 minuti per allenarti? Ecco 15 proposte per sfruttare al meglio il tempo a disposizione, dalla corsa facile agli esercizi di forza",
+   "link": "https://www.runnersworld.com/it/allenamento/a74602267/allenamenti-corsa-30-40-minuti/",
+   "data": "2026-12-03",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2ab24f15-ab8d-439f-9a3d-95b98992d985.jpeg",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
    "id": "63243b854e43",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -143,6 +163,51 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "b6e04ac844fc",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "L’ansia della domenica sera si disinnesca il venerdì pomeriggio",
+   "estratto": "L’ansia della domenica sera nasce dalle questioni lasciate aperte il venerdì: quindici minuti prima di chiudere il computer bastano a fermare il vortice di pensieri. La tensione…",
+   "link": "https://runlovers.it/2026/ansia-domenica-sera-venerdi/",
+   "data": "2026-12-03",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/06-202612031730-Ansia-domenica-W-Unsplash-Yan-Agrit.jpeg?fit=1920%2C1273&quality=75&ssl=1",
+   "argomenti": [
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "54c6dbdaa015",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Il Lungo: il gruppo della domenica a Roma",
+   "estratto": "Il Lungo: il gruppo di allenamento della domenica mattina, qui a Roma. Chi prepara una maratona lo sa: i lunghi da soli pesano. Quindi ci…",
+   "link": "https://www.youtube.com/shorts/nx0eOVcrfs4",
+   "data": "2026-12-03",
+   "immagine": "https://i3.ytimg.com/vi/nx0eOVcrfs4/hqdefault.jpg",
+   "argomenti": [
+    "rifornimento",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
   },
   {
    "id": "8c8cc453a2e7",
@@ -18090,84 +18155,6 @@
     "costruzione",
     "scarico",
     "gara"
-   ]
-  },
-  {
-   "id": "72475d1572c9",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Ti sei mai visto correre in un video e non ti è piaciuto quello che hai visto?",
-   "estratto": "Ti sei mai visto correre in un video e non ti è piaciuto quello che hai visto? È successo a me a giugno, e da lì ho lavorato sulla tecnica…",
-   "link": "https://www.youtube.com/shorts/gw_3o3Q5Skk",
-   "data": "2026-10-04",
-   "immagine": "https://i4.ytimg.com/vi/gw_3o3Q5Skk/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "ac32d8744db2",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Single Track Stile Ricky: Troppo Bello e Divertente!",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/cYMcUjJGJr0",
-   "data": "2026-10-04",
-   "immagine": "https://i4.ytimg.com/vi/cYMcUjJGJr0/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "35a11d7d412d",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le torsioni dello yoga per sciogliere la schiena rigida",
-   "estratto": "Sblocca la schiena rigida dalla scrivania comprendendo la biomeccanica del torace e usando il respiro per guidare cinque torsioni essenziali e misurate. La rotazione avviene quasi…",
-   "link": "https://runlovers.it/2026/torsioni-yoga-sciogliere-schiena/",
-   "data": "2026-10-04",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/10-20261004-1235-Yoga-W.-Unsplash-Margaret-Young-1.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "11bf3ef55adf",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Correre 5 km senza fermarsi partendo da zero",
-   "estratto": "Tre uscite a settimana per nove settimane, alternando corsa e camminata a un ritmo che ti lascia parlare, portano chi non ha mai corso a trenta minuti di corsa continua. Un…",
-   "link": "https://runlovers.it/2026/correre-5-km-senza-fermarsi-principianti/",
-   "data": "2026-10-04",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/09/programma-5k-foto.jpg?fit=1920%2C1284&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "recupero",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "dopo"
    ]
   }
  ]
