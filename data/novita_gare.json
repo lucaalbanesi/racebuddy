@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-04T03:50Z",
+ "aggiornato": "2026-12-04T15:50Z",
  "novita": [
+  {
+   "id": "nefe7eec1492",
+   "gara": "E-valencia-42-2026",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Maratona di Valencia, domenica al via: italiani, top runner e caccia al record del mondo",
+   "link": "https://www.runnersworld.com/it/news/a74598612/maratona-valencia-2026-top-runner-italiani-record-mondo/",
+   "data": "2026-12-04",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b7021f33-7b82-4e23-9a4c-b807c69e1385.jpeg",
+   "trovato": "2026-12-04T15:50Z"
+  },
   {
    "id": "n861f19fdba5",
    "gara": "E-valencia-42-2026",
