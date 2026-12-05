@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-05",
  "contenuti": [
   {
    "id": "fe73436cda65",
@@ -156,6 +156,43 @@
    "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/07-202612041730-Camminata-giapponese-W-Unsplash-Takashi-Sakamoto.jpeg?fit=1920%2C1282&quality=75&ssl=1",
    "argomenti": [
     "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "4239a8c347cd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il caso Andreas Almgren e l'illusione del Race Predictor: quanto fidarsi dello sportwatch?",
+   "estratto": "Lo sportwatch di Andreas Almgren gli ha previsto un tempo sotto le due ore in maratona. Ma quanto sono affidabili le stime del Race Predictor?",
+   "link": "https://www.runnersworld.com/it/allenamento/a74612588/andreas-almgren-race-predictor-sportwatch/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6f2c7c80-ff58-4aa6-a9c2-bd707d9f96da.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "b6d9362ee781",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Elastici di resistenza per runner: come usarli per aumentare la forza e allenare tutto il corpo",
+   "estratto": "Come usare gli elastici di resistenza per allenare la forza: consigli dei personal trainer e un workout total body utile anche ai runner",
+   "link": "https://www.runnersworld.com/it/allenamento/indoor/a74598685/elastici-resistenza-runner-forza-allenamento/",
+   "data": "2026-12-04",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/65a31e6b-7809-4244-8140-7e9f99ff3ec2.jpeg",
+   "argomenti": [
     "forza"
    ],
    "distanze": [],
@@ -18262,156 +18299,6 @@
    "argomenti": [],
    "distanze": [],
    "fasi": []
-  },
-  {
-   "id": "dd66e3c74233",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Tornare a correre dopo la maratona con il reverse taper",
-   "estratto": "Tre settimane per riportare il volume dove era prima dello scarico, risalendo un gradino alla volta invece di saltare dal divano alla tabella di sempre. Cosa succede a muscoli e…",
-   "link": "https://runlovers.it/2026/reverse-taper-tornare-correre-dopo-maratona/",
-   "data": "2026-10-05",
-   "immagine": "https://runlovers.it/wp-content/uploads/2026/10/reverse-taper-maratona-foto.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "mente"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "a7d81260f038",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Inizio Epico: 50km in Montagna - Vista Mozzafiato!",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/1H3a9Jf1Mt0",
-   "data": "2026-10-05",
-   "immagine": "https://i2.ytimg.com/vi/1H3a9Jf1Mt0/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "207fe26e2071",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il calendario delle maratone cambia per il clima",
-   "estratto": "Il calendario delle maratone poggiava sulla promessa del fresco autunnale, ma oggi preparare una gara significa scommettere su un meteo instabile. Le finestre stagionali storiche…",
-   "link": "https://runlovers.it/2026/clima-calendario-maratone-autunno-caldo/",
-   "data": "2026-10-05",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/01-20261005-1235-Calendario-Maratone-C-Unsplash-Felix-Yu.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "gara",
-    "tecnologia"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "e64bdc2dd25c",
-   "tipo": "articolo",
-   "fonte": "Garmin Blog Italia",
-   "fonteId": "garmin_blog",
-   "titolo": "Che cos’è una corsa a tappe",
-   "estratto": "Dalle distanze più brevi fino alla maratona, la maggior parte delle gare di corsa si concentra nell’arco di una singola giornata e verso un solo traguardo. Tuttavia, esiste un…",
-   "link": "https://www.garmin.com/it-IT/blog/running/corsa-a-tappe/",
-   "data": "2026-10-05",
-   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/10/corsa-a-tappe-in-montagna.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "9338aad68821",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Ammortizzazione mostruosa! Scarpe da ultra-distanza TOP",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/76DiZnE98D4",
-   "data": "2026-10-05",
-   "immagine": "https://i4.ytimg.com/vi/76DiZnE98D4/hqdefault.jpg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "37f57fec29dc",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Allenare tutto il corpo a casa con il protocollo Tabata",
-   "estratto": "Quattro blocchi Tabata a corpo libero, uno per esercizio, valgono qualcosa solo se i venti secondi di lavoro arrivano vicino al massimo: la seduta è costruita intorno a questa…",
-   "link": "https://runlovers.it/2026/tabata-corpo-libero-allenamento-casa-wow/",
-   "data": "2026-10-05",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/tabata-esercizi-foto.jpg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "forza",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "4d76f8ab9dba",
-   "tipo": "podcast",
-   "fonte": "Caffè Corsa (Esco a correre)",
-   "fonteId": "pod_caffecorsa",
-   "titolo": "A tre settimane dalla maratona: stop forzato e scelte difficili",
-   "estratto": "Caffè e Corsa torna nel momento più delicato della mia preparazione: problemi di stomaco, stop forzato e una maratona a tre settimane. Racconto come sto gestendo il rientro, quali…",
-   "link": "https://podcasters.spotify.com/pod/show/caffe-corsa/episodes/A-tre-settimane-dalla-maratona-stop-forzato-e-scelte-difficili-e3pugin",
-   "data": "2026-10-05",
-   "immagine": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44030550/44030550-1751963368445-ced14473c9721.jpg",
-   "durata": "01:02:59",
-   "argomenti": [
-    "gara",
-    "mente",
-    "racconti"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
   }
  ]
 }
