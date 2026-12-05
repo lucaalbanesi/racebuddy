@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-04T15:50Z",
+ "aggiornato": "2026-12-05T15:50Z",
  "novita": [
+  {
+   "id": "n1db27456a78",
+   "gara": "E-valencia-42-2026",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Maratona di Valencia, dove vederla in tv e streaming",
+   "link": "https://www.runnersworld.com/it/news/a74575105/maratona-valencia-2026-tv/",
+   "data": "2026-12-05",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fa85d494-1df3-4325-bf2e-705c76aad019.jpeg",
+   "trovato": "2026-12-05T15:50Z"
+  },
   {
    "id": "nefe7eec1492",
    "gara": "E-valencia-42-2026",
