@@ -82,3 +82,52 @@ $$;
 revoke all on function public.push_ricevuta(text, text), public.push_inviata(text) from public, anon, authenticated;
 grant execute on function public.push_ricevuta(text, text) to anon;
 grant execute on function public.push_inviata(text) to service_role;
+
+-- Iscrizioni scadute e rinnovo (dicembre 2026, ripetibile). Chrome su Android ogni tanto cambia l'indirizzo delle push:
+-- il vecchio risponde 404/410 e il job lo toglieva, con le preferenze (es. vestizione accesa); il telefono restava senza
+-- notifiche finché non riapriva l'app. Ora il job sposta l'iscrizione in push_scadute (push_scaduta, 30 giorni) e il
+-- telefono, appena si accorge del cambio (service worker con pushsubscriptionchange, o l'app all'apertura), chiama
+-- rinnova_iscrizione(vecchio, nuovo): il nuovo indirizzo eredita dati e stato del vecchio. Il controllo salute
+-- ("Iscrizioni scadute") avvisa se un'iscrizione con la vestizione accesa scade e non viene rinnovata.
+create table if not exists public.push_scadute (
+  endpoint text primary key,
+  dati jsonb not null default '{}'::jsonb,
+  stato jsonb not null default '{}'::jsonb,
+  scaduta timestamptz not null default now(),
+  rinnovata timestamptz
+);
+alter table public.push_scadute enable row level security;
+revoke all on table public.push_scadute from public, anon, authenticated;
+
+create or replace function public.push_scaduta(p_endpoint text) returns void
+language plpgsql security definer set search_path = '' as $$
+begin
+  insert into public.push_scadute (endpoint, dati, stato)
+    select endpoint, dati, stato from public.push_iscrizioni where endpoint = p_endpoint
+  on conflict (endpoint) do update set dati = excluded.dati, stato = excluded.stato, scaduta = now(), rinnovata = null;
+  delete from public.push_iscrizioni where endpoint = p_endpoint;
+  delete from public.push_scadute where scaduta < now() - interval '30 days';
+end $$;
+
+create or replace function public.rinnova_iscrizione(p_vecchio text, p_endpoint text, p_p256dh text, p_auth text)
+returns boolean language plpgsql security definer set search_path = '' as $$
+declare v_dati jsonb; v_stato jsonb;
+begin
+  if p_vecchio is null or p_endpoint is null or p_vecchio = p_endpoint then return false; end if;
+  select dati, stato into v_dati, v_stato from public.push_iscrizioni where endpoint = p_vecchio;
+  if not found then
+    select dati, stato into v_dati, v_stato from public.push_scadute where endpoint = p_vecchio;
+    if not found then return false; end if;
+  end if;
+  -- se il nuovo indirizzo c'è già (l'app l'ha appena mandato con le preferenze di adesso) restano i suoi dati
+  insert into public.push_iscrizioni (endpoint, p256dh, auth, dati, stato)
+  values (p_endpoint, p_p256dh, p_auth, v_dati, coalesce(v_stato, '{}'::jsonb))
+  on conflict (endpoint) do update set p256dh = excluded.p256dh, auth = excluded.auth, aggiornato = now();
+  delete from public.push_iscrizioni where endpoint = p_vecchio;
+  update public.push_scadute set rinnovata = now() where endpoint = p_vecchio;
+  return true;
+end $$;
+
+revoke all on function public.push_scaduta(text), public.rinnova_iscrizione(text, text, text, text) from public, anon, authenticated;
+grant execute on function public.push_scaduta(text) to service_role;
+grant execute on function public.rinnova_iscrizione(text, text, text, text) to anon;

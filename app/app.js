@@ -195,11 +195,20 @@
   }
   // L'errore si salva senza salva(), che rilancerebbe subito la sincronizzazione: si riprova al prossimo salvataggio o apertura.
   const memo = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* pieno */ } };
+  // Ultimo indirizzo push di questo telefono: nella Cache del dispositivo, condivisa col service worker (sw.js), e non in S,
+  // che viaggia con "Porta il profilo" e porterebbe l'indirizzo di un altro telefono.
+  const ultimoEndpointPush = () => (self.caches ? caches.open("rb-push").then((c) => c.match("rb-push-endpoint")).then((r) => (r ? r.text() : null)).catch(() => null) : Promise.resolve(null));
+  const ricordaEndpointPush = (ep) => (self.caches ? caches.open("rb-push").then((c) => c.put("rb-push-endpoint", new Response(ep))).catch(() => null) : null);
   async function sincronizzaPush() {
     try {
       const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription();
       if (sub) {
+        // l'indirizzo è cambiato (Chrome lo rinnova ogni tanto) e il service worker non se n'è accorto: il server passa al
+        // nuovo preferenze e stato del vecchio e lo toglie (rinnova_iscrizione), poi qui sotto si mandano i dati di adesso
+        const vecchio = await ultimoEndpointPush();
+        if (vecchio && vecchio !== sub.endpoint) { const j = sub.toJSON(); await rpc("rinnova_iscrizione", { p_vecchio: vecchio, p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth }).catch(() => null); }
         await inviaIscrizione(sub);
+        await ricordaEndpointPush(sub.endpoint);
         const prima = !!S.erroreSync; delete S.erroreSync; S.pushCodice = await codicePush(sub.endpoint); memo();
         if (prima && location.hash.startsWith("#/io/notifiche")) rerender();
       } else { S.push = null; memo(); }
@@ -232,7 +241,9 @@
       await navigator.serviceWorker.register("sw.js");
       const reg = await navigator.serviceWorker.ready;
       const sub = (await reg.pushManager.getSubscription()) || (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(C().vapidPublic) }));
-      await inviaIscrizione(sub);
+      const vecchio = await ultimoEndpointPush();
+      if (vecchio && vecchio !== sub.endpoint) { const j = sub.toJSON(); await rpc("rinnova_iscrizione", { p_vecchio: vecchio, p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth }).catch(() => null); }
+      await inviaIscrizione(sub); await ricordaEndpointPush(sub.endpoint);
       S.push = { attivo: true, dal: oggi() }; salva();
       toast("Notifiche attive"); rerender();
     } catch (e) {

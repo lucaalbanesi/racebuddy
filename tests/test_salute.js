@@ -72,3 +72,16 @@ assert.strictEqual(c.stato, "ko");
 assert.ok(/7953f7 \(Android, 4 senza conferma/.test(c.dettaglio), c.dettaglio);
 assert.ok(/riattivare/.test(c.dettaglio));
 console.log("consegna ok");
+
+// iscrizioni scadute (dicembre 2026)
+const scad = (h, x = {}) => ({ codice: "71929b", telefono: "Android", scaduta: ore(h), rinnovata: null, vestizione: true, ...x });
+assert.strictEqual(S.valutaScadute([], adesso).stato, "ok");
+assert.strictEqual(S.valutaScadute([scad(1)], adesso).stato, "ok", "meno di 2 ore: il telefono ha tempo di rinnovarla");
+assert.strictEqual(S.valutaScadute([scad(60)], adesso).stato, "ok", "oltre 48 ore non si ripete");
+const sv = S.valutaScadute([scad(5)], adesso);
+assert.strictEqual(sv.stato, "ko");
+assert.ok(/71929b \(Android/.test(sv.dettaglio) && /vestizione/.test(sv.dettaglio), sv.dettaglio);
+assert.strictEqual(S.valutaScadute([scad(5, { vestizione: false })], adesso).stato, "attenzione", "senza vestizione solo attenzione");
+const rin = S.valutaScadute([scad(5, { rinnovata: ore(4) })], adesso);
+assert.strictEqual(rin.stato, "ok"); assert.ok(/1 rinnovata/.test(rin.dettaglio), rin.dettaglio);
+console.log("scadute ok");

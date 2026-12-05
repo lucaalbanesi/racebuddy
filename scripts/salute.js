@@ -107,9 +107,24 @@ function valutaConsegna(righe, adesso) {
   const testo = mute.map((r) => `${r.codice} (${r.telefono}, ${r.senza_ricevuta} senza conferma dal ${quando(r.prima_senza, adesso)}${r.ricevuta ? `, ultima arrivata ${quando(r.ricevuta, adesso)}` : ""})`).join("; ");
   return { ...base, stato: "ko", dettaglio: `${mute.length === 1 ? "Un telefono non riceve" : `${mute.length} telefoni non ricevono`}: ${testo}. Chiedi di disattivare e riattivare le notifiche` };
 }
+/** Iscrizioni scadute (dicembre 2026): Chrome cambia l'indirizzo delle push, il job sposta la vecchia in push_scadute e il
+ *  telefono la rinnova (service worker o app all'apertura). KO se un'iscrizione con la vestizione accesa è scaduta da più
+ *  di 2 ore senza rinnovo nelle ultime 48 ore (quel telefono non riceve più niente); le altre senza rinnovo solo attenzione. */
+const SCADUTE = { ore: 48, attesa: 2 };
+function valutaScadute(righe, adesso) {
+  const base = { id: "scadute", nome: "Iscrizioni scadute" };
+  const ore = (t) => (adesso - new Date(t)) / ORA_MS;
+  const aperte = (righe || []).filter((r) => !r.rinnovata && ore(r.scaduta) <= SCADUTE.ore && ore(r.scaduta) >= SCADUTE.attesa);
+  const rinnovate = (righe || []).filter((r) => r.rinnovata && ore(r.scaduta) <= SCADUTE.ore).length;
+  const vest = aperte.filter((r) => r.vestizione), altre = aperte.filter((r) => !r.vestizione);
+  const elenco = (l) => l.map((r) => `${r.codice} (${r.telefono}, scaduta ${quando(r.scaduta, adesso)})`).join("; ");
+  if (vest.length) return { ...base, stato: "ko", dettaglio: `${vest.length === 1 ? "Un telefono con la vestizione" : `${vest.length} telefoni con la vestizione`} senza notifiche: ${elenco(vest)}. Chiedi di aprire RaceBuddy (Io → Notifiche)` };
+  if (altre.length) return { ...base, stato: "attenzione", dettaglio: `Non rinnovate: ${elenco(altre)}` };
+  return { ...base, stato: "ok", dettaglio: rinnovate ? `${rinnovate} ${rinnovate === 1 ? "rinnovata" : "rinnovate"} da sole negli ultimi 2 giorni` : "Nessuna iscrizione persa" };
+}
 const tipoTelefono = (e) => (/fcm\.googleapis|android\.googleapis/.test(e) ? "Android" : /push\.apple\.com/.test(e) ? "iPhone" : "altro");
 
-module.exports = { JOBS, DATI, CONSEGNA, valuta, valutaJob, valutaDato, valutaConsegna, quando };
+module.exports = { JOBS, DATI, CONSEGNA, SCADUTE, valuta, valutaJob, valutaDato, valutaConsegna, valutaScadute, quando };
 
 // ------------------------------------------------------------------ dal vivo
 async function main() {
@@ -176,6 +191,14 @@ async function main() {
     if (!r.ok) return { stato: "attenzione", dettaglio: "Conferme non leggibili (docs/supabase_salute.sql non ancora applicato?)" };
     const righe = (await r.json()).map((x) => ({ ...x, codice: require("crypto").createHash("sha256").update(x.endpoint).digest("hex").slice(0, 6), telefono: tipoTelefono(x.endpoint) }));
     const { stato, dettaglio } = valutaConsegna(righe, adesso);
+    return { stato, dettaglio };
+  });
+  await servizio("scadute", "Iscrizioni scadute", async () => {
+    const da = new Date(adesso - SCADUTE.ore * ORA_MS).toISOString();
+    const r = await sb(`push_scadute?select=endpoint,scaduta,rinnovata,dati&scaduta=gte.${encodeURIComponent(da)}`);
+    if (!r.ok) return { stato: "attenzione", dettaglio: "Scadute non leggibili (docs/supabase_salute.sql non ancora applicato?)" };
+    const righe = (await r.json()).map((x) => ({ scaduta: x.scaduta, rinnovata: x.rinnovata, vestizione: !!(((x.dati || {}).pref || {}).vestizione), codice: require("crypto").createHash("sha256").update(x.endpoint).digest("hex").slice(0, 6), telefono: tipoTelefono(x.endpoint) }));
+    const { stato, dettaglio } = valutaScadute(righe, adesso);
     return { stato, dettaglio };
   });
   await servizio("buddy", "Chat Buddy", async () => {

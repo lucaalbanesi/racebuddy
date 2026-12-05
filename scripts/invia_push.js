@@ -88,7 +88,7 @@ async function main() {
     if (re && re.ok) for (const e of await re.json()) (esitiPer[e.membro] = esitiPer[e.membro] || []).push(e);
     else console.error("Esiti delle classifiche non letti", re ? re.status : "");
   }
-  let inviati = 0, scaduti = 0, valutati = 0, falliti = 0;
+  let inviati = 0, scaduti = 0, scaduteVest = 0, valutati = 0, falliti = 0;
   const saltati = {}; // perché una push in programma non è partita (meteo, gara, gia): solo totali
   const perTipo = {}; // totali per la pagina delle statistiche (nessun dato dell'utente)
   const tipoInvio = (tag) => (String(tag).match(/^(mattino|meteo|novita|vigilia|gara|dopo|fase|esito|vestizione)-/) || [, "altro"])[1];
@@ -111,7 +111,13 @@ async function main() {
       if (d.ricevute && RICEVUTA) await sb("rpc/push_inviata", { method: "POST", body: JSON.stringify({ p_endpoint: it.endpoint }) }).catch(() => null);
       try { await webpush.sendNotification(sub, JSON.stringify(RICEVUTA ? { ...msg, r: RICEVUTA } : msg), N.opzioniInvio(msg.tag)); inviati++; inviato = true; if (!PROVA) perTipo[tipoInvio(msg.tag)] = (perTipo[tipoInvio(msg.tag)] || 0) + 1; }
       catch (e) {
-        if (e.statusCode === 404 || e.statusCode === 410) { scaduta = true; scaduti++; await sb(`push_iscrizioni?endpoint=eq.${encodeURIComponent(it.endpoint)}`, { method: "DELETE" }); }
+        if (e.statusCode === 404 || e.statusCode === 410) {
+          // l'indirizzo è morto (Chrome l'ha cambiato o l'app è stata tolta): l'iscrizione va in push_scadute con le
+          // preferenze, così il telefono la può rinnovare (rinnova_iscrizione) e il controllo salute la vede
+          scaduta = true; scaduti++; if (d.pref && d.pref.vestizione) scaduteVest++;
+          const m = await sb("rpc/push_scaduta", { method: "POST", body: JSON.stringify({ p_endpoint: it.endpoint }) }).catch(() => null);
+          if (!m || !m.ok) await sb(`push_iscrizioni?endpoint=eq.${encodeURIComponent(it.endpoint)}`, { method: "DELETE" });
+        }
         else { falliti++; console.error("Invio fallito", e.statusCode || "", String(e.body || e.message || e).slice(0, 200)); }
       }
     };
@@ -156,7 +162,7 @@ async function main() {
   const tipi = Object.entries(perTipo).filter(([k]) => !["scadute", "falliti", "senza_meteo"].includes(k)).map(([k, n]) => `${k} ${n}`).join(", ");
   const NOMI_SALTO = { meteo: "senza meteo", gara: "gara", gia: "già inviata" };
   const salti = Object.entries(saltati).map(([k, n]) => `${NOMI_SALTO[k] || k} ${n}`).join(", ");
-  const riepilogo = `${OGGI} ore ${ORA}${PROVA ? " (prova)" : ""}: iscritti ${iscritti.length}, valutati ${valutati}, inviati ${inviati}${tipi ? ` (${tipi})` : ""}${salti ? `, vestizione saltata (${salti})` : ""}, falliti ${falliti}, iscrizioni scadute rimosse ${scaduti}${meteoFalliti ? `, meteo non disponibile ${meteoFalliti}` : ""}`;
+  const riepilogo = `${OGGI} ore ${ORA}${PROVA ? " (prova)" : ""}: iscritti ${iscritti.length}, valutati ${valutati}, inviati ${inviati}${tipi ? ` (${tipi})` : ""}${salti ? `, vestizione saltata (${salti})` : ""}, falliti ${falliti}, iscrizioni scadute rimosse ${scaduti}${scaduteVest ? ` (con vestizione ${scaduteVest})` : ""}${meteoFalliti ? `, meteo non disponibile ${meteoFalliti}` : ""}`;
   console.log(riepilogo);
   // Evidenza degli invii: annotazione del giro (leggibile dall'API di GitHub) e riepilogo nella pagina del giro. Solo totali.
   if (process.env.GITHUB_ACTIONS) {
