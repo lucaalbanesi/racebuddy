@@ -1,6 +1,34 @@
 {
- "aggiornato": "2026-12-06T04:50Z",
+ "aggiornato": "2026-12-06T15:50Z",
  "novita": [
+  {
+   "id": "naa0d78ca505",
+   "gara": "E-valencia-42-2026",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Maratona di Valencia: trionfa l'esordiente Ngetich, crolla Tesfay. Niente record del mondo",
+   "link": "https://www.runnersworld.com/it/news/a74622413/maratona-valencia-ngetich-tesfay/",
+   "data": "2026-12-06",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/159b0a7f-138c-4c5d-b64c-c3b2195d32bd.jpg",
+   "trovato": "2026-12-06T15:50Z"
+  },
+  {
+   "id": "n9486e48611b",
+   "gara": "E-valencia-42-2026",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Maratona di Valencia: sotto la pioggia trionfa Deriba. Ottimi gli azzurri Oudha e Selvarolo",
+   "link": "https://www.runnersworld.com/it/news/a74622484/maratona-valencia-deriba-oudha-e-selvarolo/",
+   "data": "2026-12-06",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5f0e091e-9f07-41d1-b52f-d4e5589efeb1.jpg",
+   "trovato": "2026-12-06T15:50Z"
+  },
   {
    "id": "na88e90cf2d0",
    "gara": "E-valencia-42-2026",
