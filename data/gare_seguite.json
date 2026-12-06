@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-06",
  "gare": [
   {
    "id": "E-valencia-42-2026",
@@ -64,8 +64,8 @@
    "distanza": "21",
    "fonte": "FIDAL",
    "prima_aggiunta": "2026-10-22",
-   "aggiunte": 2,
-   "ultima_aggiunta": "2026-10-22"
+   "aggiunte": 3,
+   "ultima_aggiunta": "2026-12-05"
   },
   {
    "id": "P8cb521dda8-42",
