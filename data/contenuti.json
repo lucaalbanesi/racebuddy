@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05",
+ "aggiornato": "2026-12-06",
  "contenuti": [
   {
    "id": "6818fc20bb69",
@@ -105,6 +105,25 @@
    "fasi": []
   },
   {
+   "id": "64b5d090cc33",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "L’allenamento in cui l’ultimo chilometro è sempre il più veloce",
+   "estratto": "Il progressivo è un’uscita continua divisa in tre terzi, ognuno un poco più veloce del precedente, che si dosa ascoltando quanto si riesce a parlare. Cos’è un progressivo e perché…",
+   "link": "https://runlovers.it/2026/progressivo-corsa-ultimo-chilometro-veloce-programma-mese/",
+   "data": "2026-12-05",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/11/allenamento-progressivo-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "ac2106b24273",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -140,6 +159,48 @@
    ],
    "distanze": [
     "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "8bc3c6da1cba",
+   "tipo": "video",
+   "fonte": "Riccardo Bugari · Running Bug",
+   "fonteId": "yt_runningbug",
+   "titolo": "DOMANI CORRO LA MARATONA DI VALENCIA “Ecco le scarpe che userò, FORSE “",
+   "estratto": "Domani si corre Valencia! Finalmente svelo le scarpe che mi accompagneranno nei 42,195 km della Maratona di Valencia. Anche se c’è un…",
+   "link": "https://www.youtube.com/watch?v=HTCp6zxhR2g",
+   "data": "2026-12-05",
+   "immagine": "https://i1.ytimg.com/vi/HTCp6zxhR2g/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "8c7030781440",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "AlgueRunway, la corsa da record: 5 e 10 km certificate all'aeroporto di Alghero",
+   "estratto": "La prima corsa al mondo in un aeroporto omologata Fidal e World Athletics si correrà nella notte del 20 marzo ad Alghero. Solo 600 posti disponibili",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74608840/alguerunway-corsa-sulla-pista-aeroporto-di-alghero/",
+   "data": "2026-12-05",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/46f7f6c8-5ec3-49c8-92d3-0ce50d684313.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [
+    "10"
    ],
    "fasi": []
   },
@@ -18334,130 +18395,6 @@
    "link": "https://runlovers.it/2026/hip-thrust-tecnica-glutei-casa/",
    "data": "2026-10-07",
    "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/hip-thrust-divano-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "cfc230963132",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Tre scarpe da gara Nike per tre obiettivi, da Swooshfly ad Apex",
-   "estratto": "Nike ha strutturato le sue scarpe da gara in base alla gara che stai preparando: Swooshfly per cominciare, Alphafly 4 per il personale in maratona, Apex per chi si gioca i…",
-   "link": "https://runlovers.it/2026/nike-apex-alphafly-swooshfly-scarpe-gara-obiettivi/",
-   "data": "2026-10-06",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/nike-system-speed-foto-02.jpg?resize=1160%2C773&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "ac3190d27401",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "L’effetto Zeigarnik e i compiti a metà che non ci lasciano staccare",
-   "estratto": "I compiti lasciati a metà consumano energia mentale fino a notte fonda, ma un piano preciso puoi aiutarti a disperdere forze inutili. Un compito interrotto mantiene il cervello in…",
-   "link": "https://runlovers.it/2026/effetto-zeigarnik-compiti-meta-staccare/",
-   "data": "2026-10-06",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/03-20261006-1730-Zeigarnik-W-Unsplash-Sander-Sammy.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "recupero",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "31dbb4567776",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il sesto segno vitale è la velocità con cui cammini",
-   "estratto": "La velocità con cui ti sposti ogni giorno misura l’efficienza integrata del tuo corpo, rivelando il tuo stato di salute biologica. La velocità del cammino misura l’azione…",
-   "link": "https://runlovers.it/2026/velocita-cammino-sesto-segno-vitale-longevita/",
-   "data": "2026-10-06",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/02-20261006-0715-Segno-vitale-W-Unsplash-Mahabis-Footwear-1.jpeg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "forza",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "2446656d46db",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Il SEGRETO è il RECUPERO: se non recuperi non migliori - PODCAST",
-   "estratto": "L'allenamento non è solo spingere al massimo sull'acceleratore. Se vuoi davvero migliorare ed evitare gli infortuni, devi capire come…",
-   "link": "https://www.youtube.com/watch?v=7-oKBTldjmg",
-   "data": "2026-10-06",
-   "immagine": "https://i4.ytimg.com/vi/7-oKBTldjmg/hqdefault.jpg",
-   "argomenti": [
-    "alimentazione",
-    "scarpe",
-    "allenamento",
-    "recupero"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "0312a6f29bd7",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Follia! Collaborazione con un Brand Top! 🚀",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/jdniJgOq6v4",
-   "data": "2026-10-06",
-   "immagine": "https://i3.ytimg.com/vi/jdniJgOq6v4/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "0b434f7829d3",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "48km, gambe cotte: Non si molla mai!",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/j4PAW8jOVgk",
-   "data": "2026-10-06",
-   "immagine": "https://i3.ytimg.com/vi/j4PAW8jOVgk/hqdefault.jpg",
    "argomenti": [],
    "distanze": [],
    "fasi": []
