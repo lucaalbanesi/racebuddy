@@ -2,6 +2,179 @@
  "aggiornato": "2026-12-06",
  "contenuti": [
   {
+   "id": "0634c8978c37",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Vestiti tutti da Babbo Natale, nessuno sa più chi va forte",
+   "estratto": "Sotto una giacca rossa di feltro spariscono gerarchie e cronometri: cosa svelano le corse dei Babbi Natale sul nostro bisogno di misurarci. Alla partenza di una gara bastano pochi…",
+   "link": "https://runlovers.it/2026/corsa-babbi-natale-costume-nessuno-tempo/",
+   "data": "2026-12-06",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/10-202612061235-Babbo-Natale-L-Unsplash-Devon-Divine.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "fd2ffbcbe814",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Valencia, Deriba e Ngetich vincono sotto la pioggia. Ouhda e Selvarolo da primato",
+   "estratto": "L’etiope si impone in 2h03:11, la keniana debutta sulla distanza con 2h15:31. Niente record mondiale per la vincitrice, ma grande giornata per i colori azzurri: Ouhda 14° in…",
+   "link": "https://podisti.net/valencia-deriba-e-ngetich-vincono-sotto-la-pioggia-ouhda-e-selvarolo-da-primato/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/VincitoriValencia2026FotoFbOrganizzatori.jpg",
+   "argomenti": [
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "d1a360c79220",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Quanto può essere breve una corsa facile per darti comunque benefici?",
+   "estratto": "Gli allenatori spiegano come far sì che una corsa breve e facile contribuisca ai tuoi progressi, e cosa si ottiene quando si ha meno tempo a disposizione",
+   "link": "https://www.runnersworld.com/it/allenamento/a74576247/quanto-puo-essere-breve-corsa-facile/",
+   "data": "2026-12-06",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e44e32b1-86a4-464d-8863-aa6baec0b15f.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "6f9028123ff5",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Quanto ci vuole a recuperare una maratona?",
+   "estratto": "Quanto ci vuole a recuperare una maratona? In linea generale una settimana per la mezza, due per la maratona e anche tre o quattro per un…",
+   "link": "https://www.youtube.com/shorts/RxUsUSFapz4",
+   "data": "2026-12-06",
+   "immagine": "https://i3.ytimg.com/vi/RxUsUSFapz4/hqdefault.jpg",
+   "argomenti": [
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "1f81313a2a90",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Protetto: Shokz OpenDots 2 e OpenDots Air, i nuovi auricolari a clip per l’ascolto quotidiano",
+   "estratto": "Questo contenuto è protetto da password. Per visualizzarlo inserisci la password qui sotto. Password: L'articolo Protetto: Shokz OpenDots 2 e OpenDots Air, i nuovi auricolari a…",
+   "link": "https://correre.it/shokz-opendots-2-opendots-air-auricolari-a-clip/",
+   "data": "2026-12-06",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/colorazioni_auricolari_shokz_opendots_2.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "f06c9c901b08",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia: trionfa l'esordiente Ngetich, crolla Tesfay. Niente record del mondo",
+   "estratto": "Fallisce l'attacco al record del mondo: Ngetich vince al debutto, Tesfay ko dopo una prima metà di gara velocissima. Spazio per record nazionali",
+   "link": "https://www.runnersworld.com/it/news/a74622413/maratona-valencia-ngetich-tesfay/",
+   "data": "2026-12-06",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/159b0a7f-138c-4c5d-b64c-c3b2195d32bd.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "c504d39f0772",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia: sotto la pioggia trionfa Deriba. Ottimi gli azzurri Oudha e Selvarolo",
+   "estratto": "Valencia sorride all’Italia: Oudha e Selvarolo aggiornano le liste azzurre di sempre. Vince Tesfaye Deriba, sorprende Abdalla, sudanese d'America",
+   "link": "https://www.runnersworld.com/it/news/a74622484/maratona-valencia-deriba-oudha-e-selvarolo/",
+   "data": "2026-12-06",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5f0e091e-9f07-41d1-b52f-d4e5589efeb1.jpg",
+   "argomenti": [
+    "gara",
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "3c389606b1b3",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Lo yoga da fare a letto per sciogliere la schiena",
+   "estratto": "Cinque posizioni dolci da fare direttamente sul materasso, contate in respiri, per sciogliere la schiena appena svegli o prima di dormire. Il pavimento freddo crea attrito e il…",
+   "link": "https://runlovers.it/2026/yoga-letto-schiena-posizioni-materasso/",
+   "data": "2026-12-06",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/09-202612060930-Yoga-letto-W-Unsplash-Diana-Light.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "2cc0ae355b57",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come sfruttare la off-season per mantenersi in forma e prepararsi alla prossima gara",
+   "estratto": "Impara a recuperare, ricostruire e mantenerti in forma dopo la stagione agonistica, senza esagerare con l'allenamento invernale.",
+   "link": "https://www.runnersworld.com/it/allenamento/a74608841/sfruttare-off-season-mantenersi-in-forma/",
+   "data": "2026-12-06",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/32a774d4-697a-4fe7-be8a-ae99a480a535.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
    "id": "6818fc20bb69",
    "tipo": "video",
    "fonte": "Personal Running Coach",
