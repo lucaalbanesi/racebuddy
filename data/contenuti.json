@@ -1,6 +1,25 @@
 {
- "aggiornato": "2026-12-06",
+ "aggiornato": "2026-12-07",
  "contenuti": [
+  {
+   "id": "2c8b872b4ae2",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Wout Marc C. Feys e Melanie Lustremant vincono la 9^ Maratona di Sanremo",
+   "estratto": "6 dicembre – Anche quest’anno il clima che ha accompagnato i partecipanti alla 9^ edizione della Sanremo Marathon è stato clemente con una splendida giornata di sole apprezzata da…",
+   "link": "https://podisti.net/wout-marc-c-feys-e-melanie-lustremant-vincono-la-9-maratona-di-sanremo/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/sanremo-podio-maratona.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
   {
    "id": "0634c8978c37",
    "tipo": "articolo",
@@ -44,6 +63,31 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "1efc76a852bc",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Risultati della maratona di Valencia 2026: vincono Deriba e Ngetich",
+   "estratto": "Non cade il record del mondo, né quello del percorso, ma i risultati della maratona di Valencia 2026 raccontano una gara tutt’altro che scontata. Sotto la pioggia, l’etiope…",
+   "link": "https://correre.it/risultati-della-maratona-di-valencia-2026-vincono-deriba-e-ngetich/",
+   "data": "2026-12-06",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/deriba_maratona_valencia_2026.jpeg",
+   "argomenti": [
+    "gara",
+    "mente",
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
   },
   {
    "id": "d1a360c79220",
@@ -96,6 +140,40 @@
    "fasi": []
   },
   {
+   "id": "2efe2557d926",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Monte Misma Xmas Trail, vittoria e nuovo record per Alain Cavagna e vittoria per Cecilia Basso",
+   "estratto": "È andata in scena domenica 6 dicembre la Monte Misma Xmas Trail, l’appuntamento che, come da tradizione, chiude ogni anno la stagione sportiva di Fly-Up Sport. Una giornata di…",
+   "link": "https://podisti.net/monte-misma-xmas-trail-vittoria-e-nuovo-record-per-alain-cavagna-e-vittoria-per-cecilia-basso/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Poli.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "98a08fcf8f58",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Monopoli (BA) – 16^ Mezza Maratona, Albanese e Giampaolo i vincitori",
+   "estratto": "6 dicembre – I cantieri che si spera migliorino le città d’Italia, in atto pure a Monopoli, portano per il terzo anno consecutivo, la Mezzamaratona in via Palmiro Togliatti, nei…",
+   "link": "https://podisti.net/monopoli-ba-16-mezza-maratona-albanese-e-giampaolo-i-vincitori/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/20265138_6qyGjgink2RWi2-bnliiPKZ.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
    "id": "f06c9c901b08",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -135,6 +213,25 @@
    "fasi": []
   },
   {
+   "id": "f86cde72a389",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia 2026: i risultati degli italiani",
+   "estratto": "Dieci atleti sotto le 2h20', 14 sotto le 2h25' e dieci donne sotto il muro delle tre ore: a Valencia gli italiani hanno corso forte",
+   "link": "https://www.runnersworld.com/it/news/a74622568/maratona-valencia-2026-risultati-italiani/",
+   "data": "2026-12-06",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/65db953f-f40a-41cc-ae47-5c1d8ba2a245.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
    "id": "3c389606b1b3",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -152,6 +249,43 @@
    "fasi": [
     "costruzione"
    ]
+  },
+  {
+   "id": "3ab558e2f32d",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Latina – 25^ Maratona, vincono Lazzaroni ed Ungania",
+   "estratto": "6 dicembre – Le nozze d’argento non potevano essere celebrate in modo migliore: la 25esima “Maratona di Latina – Trofeo Concessionaria Fiori” ha fatto registrare numeri mai…",
+   "link": "https://podisti.net/latina-25-maratona-vincono-lazzaroni-ed-ungania/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/maratona-26-lazzaroni.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "aa2d2031e3dd",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Como Lake Half Marathon e 5K Fast",
+   "estratto": "Bella mattinata di sport e precisamente di running, oggi 6 dicembre sulle rive del Lago di Como. In programma la 15^ edizione della Como Lake Half Marathon a cui era abbinata la…",
+   "link": "https://podisti.net/como-lake-half-marathon-e-5k-fast/",
+   "data": "2026-12-06",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Podiomaschile-5KFast-Como2026-Foto-R-Lollini.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
   },
   {
    "id": "2cc0ae355b57",
@@ -18438,137 +18572,6 @@
    "argomenti": [
     "tecnologia"
    ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "d91bce969df2",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Zaino per 100km in solitaria: spazio per tutto?",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/FNzrEc0-mlM",
-   "data": "2026-10-07",
-   "immagine": "https://i3.ytimg.com/vi/FNzrEc0-mlM/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "5c43d898f253",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Respirare a narici alternate per calmarsi prima di dormire",
-   "estratto": "Un gesto meccanico delle dita e un flusso d’aria controllato assegnano all’attenzione un compito preciso, riducendo frequenza cardiaca e tensione prima del sonno. Spegnere la luce…",
-   "link": "https://runlovers.it/2026/respirazione-narici-alternate-sonno/",
-   "data": "2026-10-07",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/04-20261007-1730-Respiro-sonno-W-Unsplash-Ajay-Karpur.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "recupero",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "ae52173fecb0",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Più ti alleni senza recuperare, più aumenti il rischio di infortunarti e perdere mesi di preparazion",
-   "estratto": "Più ti alleni senza recuperare, più aumenti il rischio di infortunarti e perdere mesi di preparazione. Guarda l'ultimo video per scoprire…",
-   "link": "https://www.youtube.com/shorts/JzA3fY1j0Ic",
-   "data": "2026-10-07",
-   "immagine": "https://i3.ytimg.com/vi/JzA3fY1j0Ic/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "62432ed73358",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Mucca al Pascolo in Montagna: Che Spettacolo!",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/JvCNEaaDu_Q",
-   "data": "2026-10-07",
-   "immagine": "https://i3.ytimg.com/vi/JvCNEaaDu_Q/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "4090351e830c",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Mizuno Hyperwarp 96, prestazione al top in 96 grammi",
-   "estratto": "Mizuno ha presentato la nuova Hyperwarp 96 . Una scarpa pensata per gli atleti élite che ricercano leggerezza e reattività. Realizzata secondo la filosofia “ Beyond Light ” la…",
-   "link": "https://correre.it/mizuno-hyperwarp-96/",
-   "data": "2026-10-07",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/Mizuno_Hyperwarp_96_3D_PLATE.jpg",
-   "argomenti": [
-    "scarpe",
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "3fa50b0ebc0a",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La corsa sui social è tutta uguale",
-   "estratto": "Il pollice dopo cena Ho cenato tardi e le gambe sono ancora fredde dentro, di quel freddo che resta nei muscoli dopo quaranta minuti di pioggia presa lungo l’argine. Sul divano il…",
-   "link": "https://runlovers.it/2026/creator-corsa-social-comunicazione-appiattimento/",
-   "data": "2026-10-07",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/creator-social-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "forza",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "1111c5dd9e5e",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Hip thrust: la tecnica per allenare i glutei anche a casa",
-   "estratto": "Con le spalle appoggiate al bordo del divano e il bacino che sale fino a distendere l’anca, la fatica si concentra sui glutei proprio nel tratto in cui lavorano di più. Cosa…",
-   "link": "https://runlovers.it/2026/hip-thrust-tecnica-glutei-casa/",
-   "data": "2026-10-07",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/hip-thrust-divano-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [],
    "distanze": [],
    "fasi": []
   }
