@@ -2,6 +2,211 @@
  "aggiornato": "2026-12-07",
  "contenuti": [
   {
+   "id": "e22941eb8fff",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Valencia: personal best per Ouhda e Selvarolo",
+   "estratto": "La pioggia continua e fredda ha dettato legge nella 46ª Maraton Valencia Trinidad Alfonso Zurich condizionando non solo i risultati dei top runner, ma anche le performance dei…",
+   "link": "https://correre.it/italiani-alla-maratona-di-valencia-personal-best-per-ouhda-e-selvarolo/",
+   "data": "2026-12-07",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/ahmed_ouhda.jpg",
+   "argomenti": [
+    "gara",
+    "abbigliamento",
+    "racconti",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "5f6be3960d46",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Ricominciare a correre dopo uno stop: come fare e tabella per ripartire",
+   "estratto": "Non è facile ricominciare a correre dopo un infortunio, qui ti diamo qualche dritta per riprendere nel modo corretto e senza farti male",
+   "link": "https://www.runnersworld.com/it/allenamento/a40513553/ricominciare-correre-dopo-infortunio/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3dd4c530-25f5-441f-9ae8-c953763b3a04.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "7684b4ed6c30",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Quanto tempo ci vuole per perdere la forma se smetti di correre",
+   "estratto": "Quanto influisce una pausa nella corsa: ecco cosa succede al tuo corpo quando ci si prende una pausa dagli allenamenti",
+   "link": "https://www.runnersworld.com/it/allenamento/a42118419/perdere-forma-quando-non-alleni/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cb8ef141-9d7e-41d3-af80-0b4c0b1c6615.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "64b72690f8a2",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Quanti pesi devono sollevare i runner durante la off-season?",
+   "estratto": "Gli esercizi a corpo libero hanno la loro utilità, ma il sollevamento pesi può portare a miglioramenti più significativi nella corsa",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a74609100/pesi-sollevare-off-season/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ad254126-c0de-4ef6-9759-f3dee75f5750.jpeg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "c3beb8371aa9",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Quando servono i ramponcini per correre sui sentieri ghiacciati",
+   "estratto": "Dove il sentiero d’inverno ghiaccia per primo, quando fermarsi a calzare i ramponcini e quando nessun accessorio basta più. I punti di un sentiero di collina dove il ghiaccio si…",
+   "link": "https://runlovers.it/2026/ramponcini-trail-sentieri-ghiacciati/",
+   "data": "2026-12-07",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ramponcini-sentieri-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "1adc3ea6d7ed",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Ogni runner ha un punto debole: come allenarlo per correre più veloce",
+   "estratto": "Velocità, resistenza o un profilo più equilibrato: capire che tipo di runner sei può aiutarti ad adattare gli allenamenti e arrivare più preparato alla prossima gara",
+   "link": "https://www.runnersworld.com/it/allenamento/indoor/a74620397/punti-deboli-runner-come-allenarli/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b350ebc8-a401-4b87-be58-1b4ab17a5428.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "2cc42eb967b3",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia da record: sei nuovi primati nazionali",
+   "estratto": "Dall'Austria al Sudan alla Tanzania, fino al record storico del Portogallo: tutti i primati",
+   "link": "https://www.runnersworld.com/it/news/a74627258/maratona-valencia-record-primati-nazionali/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fa85d494-1df3-4325-bf2e-705c76aad019.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "aa64966b0121",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Licastro e Gargia Conde i trionfatori della 10 Km di Capo Peloro – X Trofeo Luigi Cacopardi",
+   "estratto": "La decima edizione dell’evento podistico brillantemente organizzato dalla Torre Bianca, tra Ganzirri e Torre Faro, con circa 200 atleti partecipanti, ha celebrato i successi del…",
+   "link": "https://podisti.net/licastro-e-gargia-conde-i-trionfatori-della-10-km-di-capo-peloro-x-trofeo-luigi-cacopardi/",
+   "data": "2026-12-07",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Larrivo-del-vincitore.jpg",
+   "argomenti": [],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "2defee7ac6c3",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Lemon Trail, Di Mauro e Pietribiasi conquistano la Costiera",
+   "estratto": "A Minori 167 atleti al traguardo nella quinta edizione della gara di trail running: 12 chilometri e 680 metri di dislivello positivo. Sul podio maschile Ruocco e Severino, tra le…",
+   "link": "https://podisti.net/lemon-trail-di-mauro-e-pietribiasi-trionfano-conquistano-la-costiera/",
+   "data": "2026-12-07",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/LemonTrail2026DiMauroOlmoFotoOrganizzatori.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "d737d7aeae5c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Di corsa sul ghiaccio: 8 gare estreme dal Polo Nord all'Himalaya",
+   "estratto": "Laghi ghiacciati, banchise polari e il villaggio di Babbo Natale: tutte le gare su ghiaccio più spettacolari del 2027 per chi ama freddo, neve e avventura",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74619450/corse-sul-ghiaccio-otto-gare-estreme-polo-nord-himalaya/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/99d39df3-542f-475a-9cf7-1e9030d89094.jpg",
+   "argomenti": [
+    "gara",
+    "abbigliamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "30221febaa4a",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Decathlon trasforma i danni dei vandali in arte e in una palestra per il quartiere",
+   "estratto": "Il 18 ottobre a Milano Cairoli Ingrandisco la fotografia finché sullo schermo resta soltanto una linea d’oro. Corre sulla superficie nera di un attrezzo sportivo, si divide in…",
+   "link": "https://runlovers.it/2026/decathlon-danni-arte-palestra-quartiere-gorla/",
+   "data": "2026-12-07",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/decathlon02.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
    "id": "2c8b872b4ae2",
    "tipo": "articolo",
    "fonte": "Podisti.net",
