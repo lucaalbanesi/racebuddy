@@ -329,8 +329,8 @@
  },
  "H90a44ed91b-10": {
   "luogoPartenza": "Partenza e arrivo in Viale dell'Industria (Eur)",
-  "deposito": "Area deposito borse prevista; luogo e orari non ancora pubblicati.",
-  "ristori": "Un ristoro intermedio e uno all'arrivo",
+  "deposito": "Piazzale dell'Industria, entro le 8:00 di domenica 13 dicembre.",
+  "ristori": "Un ristoro intermedio e uno finale con acqua.",
   "mappa": "Viale dell'Industria, Roma",
   "percorsoDescrizione": "10 km sulle strade del quartiere Eur.",
   "sito": "https://www.romaurbsmundi.it/",
@@ -343,15 +343,20 @@
    "Roma Urbs Mundi",
    "Urbs Mundi"
   ],
-  "note": "Tempo massimo 1h40. Orario della competitiva non indicato nel suo regolamento (quello della non competitiva dice partenza 8:30).",
+  "note": "Ritrovo alle 7:00. Tempo massimo 1h40. Pacer da 3:50 a 6:00 min/km nella griglia competitiva. Classifiche in tempo reale (EvoData, chip).",
   "fonti": [
    "https://www.romaurbsmundi.it/regolamento-2026/",
-   "https://www.romaurbsmundi.it/regolamento-2/"
+   "https://www.romaurbsmundi.it/regolamento-2/",
+   "https://www.romaurbsmundi.it/wp-content/uploads/2026/11/GUIDA-RUM-2026.pdf",
+   "https://www.romaurbsmundi.it/"
   ],
-  "verificato": "2026-11-29",
+  "verificato": "2026-12-07",
   "edizione": "2026",
-  "pettorale": "Villaggio RUM nel Luneur Park (ingresso Viale dell'Industria 47, Cancello 11), sabato 12 dicembre 9-18. Società: ritiro cumulativo su appuntamento via email entro mercoledì 9 dicembre.",
-  "griglia": "3 griglie: top runner (pettorale verde), competitiva (giallo), non competitiva (rosa)."
+  "pettorale": "Ritiro pacco gara e maglia al Villaggio RUM nel Luneur Park (ingresso Viale dell'Industria 47, Cancello 11), sabato 12 dicembre 9-18. Società: ritiro cumulativo su appuntamento via email entro mercoledì 9 dicembre.",
+  "griglia": "3 griglie: top runner (pettorale verde), competitiva (giallo), non competitiva (rosa).",
+  "partenza": "8:30",
+  "arrivare": "Metro B fermata EUR Fermi; bus 170 o 791.",
+  "percorsoLink": "https://www.romaurbsmundi.it/wp-content/uploads/2026/11/GUIDA-RUM-2026.pdf"
  },
  "L12edf35333-10": {
   "partenza": "9:10",
@@ -426,7 +431,7 @@
    "https://romaostia.it/percorso/",
    "https://romaostia.it/"
   ],
-  "verificato": "2026-11-22",
+  "verificato": "2026-12-07",
   "edizione": "2027"
  },
  "L49616bcc0c-10": {
