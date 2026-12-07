@@ -1,17 +1,6 @@
 {
- "aggiornato": "2026-12-06",
+ "aggiornato": "2026-12-07",
  "gare": [
-  {
-   "id": "E-valencia-42-2026",
-   "nome": "Maratón Valencia Trinidad Alfonso Zurich",
-   "data": "2026-12-06",
-   "luogo": "Valencia",
-   "distanza": "42",
-   "fonte": "FIDAL",
-   "prima_aggiunta": "2026-10-25",
-   "aggiunte": 1,
-   "ultima_aggiunta": "2026-10-25"
-  },
   {
    "id": "H90a44ed91b-10",
    "nome": "XXIV^ Roma Urbs Mundi",
