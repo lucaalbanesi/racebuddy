@@ -2,6 +2,186 @@
  "aggiornato": "2026-12-08",
  "contenuti": [
   {
+   "id": "b9129c1e35db",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia, sempre velocissima: un runner su 5 corre sotto le 3 ore",
+   "estratto": "Il percorso, si sa, è tra i più veloci, ma c’era anche il fattore maltempo a rendere ostile la gara",
+   "link": "https://www.runnersworld.com/it/news/a74637889/maratona-valencia-runner-sotto-3-ore/",
+   "data": "2026-12-08",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e41a509a-7533-4b00-ac9f-3a6d9944e90a.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "05ba2e184684",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le posizioni yoga per le gambe stanche dopo una giornata in piedi",
+   "estratto": "Cinque posizioni a terra prima di cena o di dormire per sciogliere la pesantezza accumulata dopo ore in piedi. Dopo molte ore in piedi il volume delle gambe tende ad aumentare, e…",
+   "link": "https://runlovers.it/2026/yoga-gambe-stanche-giornata-piedi/",
+   "data": "2026-12-08",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2023/05/runlovers-og-1.jpg?fit=1200%2C675&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "99350a21461c",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La scarpa da corsa da donna non è una scarpa da uomo più piccola",
+   "estratto": "Rimpicciolire una scarpa da uomo e colorarla di rosa non basta: ecco come riconoscere una vera forma femminile. La forma (in inglese last ) è il calco tridimensionale attorno a…",
+   "link": "https://runlovers.it/2026/scarpa-corsa-donna-forma-femminile/",
+   "data": "2026-12-08",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/01-202612080715-Scarpa-donna-T-UA.jpeg?fit=1922%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "12e837e6966a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La maratona può renderti più veloce sulle distanze brevi: come trasformare il fondo in velocità",
+   "estratto": "Sfruttare il grande motore aerobico costruito per la regina delle distanze per brillare nelle gare veloci del mese successivo: la rivoluzione dell'allenamento",
+   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74631365/maratona-puo-renderti-piu-veloce-distanze-brevi/",
+   "data": "2026-12-08",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/da47932d-2be5-4d85-9be0-d24d4d275b91.jpeg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "430a18f0ce22",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Corre una maratona nello spazio in meno di 4 ore: l’impresa dell’astronauta della NASA",
+   "estratto": "Anil Menon ha completato la St. Jude Memphis Marathon su un tapis roulant della Stazione Spaziale Internazionale, a circa 400 km dalla Terra",
+   "link": "https://www.runnersworld.com/it/news/a74637177/maratona-spazio-astronauta-nasa-anil-menon/",
+   "data": "2026-12-08",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0dcdd26b-c82e-4c15-8c13-119dca6cb11f.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "cd087b86c004",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come correre in inverno e ridurre il rischio di raffreddore e influenza: 4 strategie per i runner",
+   "estratto": "Abbigliamento, sonno, alimentazione e recupero: una cardiologa dello sport spiega come i runner possono sostenere il sistema immunitario nei mesi più freddi",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74637181/runner-inverno-raffreddore-influenza-prevenzione/",
+   "data": "2026-12-08",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0bf15d96-b486-4893-89d9-d6e2a517f79f.jpeg",
+   "argomenti": [
+    "alimentazione",
+    "recupero",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "f251e056d3d8",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Cardito (NA) – Corri per Amore, Russo e Ciriello firmano la quarta edizione",
+   "estratto": "8 dicembre Cardito (NA) – Una mattinata di corsa, ritmo e partecipazione per la quarta edizione della Corri per Amore, appuntamento ormai consolidato nel calendario podistico…",
+   "link": "https://podisti.net/cardito-na-corri-per-amore-russo-e-ciriello-firmano-la-quarta-edizione/",
+   "data": "2026-12-08",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Screenshot_2026-12-08-10-20-34-789_com.android.chrome-edit-1.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
+   "id": "3e0ae9368f54",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Bagni in acqua fredda dopo la corsa: recuperare prima significa allenarsi meglio?",
+   "estratto": "Dopo un lungo impegnativo o una gara, immergere le gambe in acqua fredda può sembrare una scorciatoia per tornare rapidamente in forma. Ma attenuare la sensazione di fatica non…",
+   "link": "https://podisti.net/bagni-in-acqua-fredda-dopo-la-corsa-recuperare-prima-significa-allenarsi-meglio/",
+   "data": "2026-12-08",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Bagni-freddi_-recupero-e-scienza-della-corsa-1.png",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "e6777c7045e9",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Ad Alex Tucci e Sara Di Prinzio il 5° Trail Monte Pallano",
+   "estratto": "6 dicembre – Nel parco di Monte Pallano si è disputata la quinta edizione del Trail Monte Pallano, gara podistica organizzata sotto l’egida di OPES Abruzzo e valevole quale prova…",
+   "link": "https://podisti.net/ad-alex-tucci-e-sara-di-prinzio-il-5-trail-monte-pallano/",
+   "data": "2026-12-08",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/PALLANO.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "e22941eb8fff",
    "tipo": "articolo",
    "fonte": "Correre",
@@ -3378,6 +3558,32 @@
    ],
    "distanze": [],
    "fasi": []
+  },
+  {
+   "id": "a0868abcab94",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Over 40: si migliora ancora nella corsa? - PODCAST",
+   "estratto": "Dopo i 40 anni si migliora ancora nella corsa? Secondo noi sì: è difficile trovare qualcuno che prima dei 40 abbia davvero espresso il suo…",
+   "link": "https://www.youtube.com/watch?v=ogG3IsYBvc8",
+   "data": "2026-11-26",
+   "immagine": "https://i4.ytimg.com/vi/ogG3IsYBvc8/hqdefault.jpg",
+   "argomenti": [
+    "alimentazione",
+    "scarpe",
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
   },
   {
    "id": "59c4165a4338",
