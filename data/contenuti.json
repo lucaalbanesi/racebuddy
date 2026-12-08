@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-08",
  "contenuti": [
   {
    "id": "e22941eb8fff",
@@ -20,6 +20,24 @@
    "distanze": [
     "42",
     "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "9c491abdd1ab",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Ultrabericus Winter, la firma vincente è di Meridio e Cumerlato",
+   "estratto": "Nella Speed trionfo per l’inglese Collier e per la già vincitrice della Recoaro Marathon 2026, Giulia Bruttomesso 6 dicembre Arcugnano (VI) – Dopo uno stop di 7 anni, il ritorno…",
+   "link": "https://podisti.net/ultrabericus-winter-la-firma-vincente-e-di-meridio-e-cumerlato/",
+   "data": "2026-12-07",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/JakeCollierASDLaRecastello.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [
+    "42"
    ],
    "fasi": []
   },
@@ -99,6 +117,20 @@
    ]
   },
   {
+   "id": "cfbc9b2cfe43",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Otto ore in ufficio e le corse alla sera: Giacomo Esposito vola a Valencia e corre in 2h13’50”",
+   "estratto": "Dopo una giornata in ufficio si cambia e si va a correre. A Valencia Giacomo Esposito è stato il terzo italiano migliorando di 7 minuti, sotto il diluvio",
+   "link": "https://www.runnersworld.com/it/vip/a74630822/giacomo-esposito-ingegnere-maratona-valencia/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7d79cc48-abdb-4970-9529-5aa516662187.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "1adc3ea6d7ed",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -127,7 +159,7 @@
    "estratto": "Dall'Austria al Sudan alla Tanzania, fino al record storico del Portogallo: tutti i primati",
    "link": "https://www.runnersworld.com/it/news/a74627258/maratona-valencia-record-primati-nazionali/",
    "data": "2026-12-07",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fa85d494-1df3-4325-bf2e-705c76aad019.jpeg",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9374dec6-164a-4b13-a6b7-3062995d3f5a.jpg",
    "argomenti": [
     "gara",
     "notizie"
@@ -136,6 +168,26 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "b6aa7414257f",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "L’allenamento dei dodici giorni di Natale per migliorare la forma",
+   "estratto": "Un circuito a corpo libero che a ogni giro aggiunge un esercizio e ogni volta torna fino al primo: dodici giri da salotto, venti o trenta minuti, una sola regola da ricordare. La…",
+   "link": "https://runlovers.it/2026/dodici-giorni-natale-circuito-corpo-libero-wow/",
+   "data": "2026-12-07",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/training-natale-wow-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
   },
   {
    "id": "aa64966b0121",
@@ -165,6 +217,40 @@
    "immagine": "https://podisti.net/wp-content/uploads/2026/12/LemonTrail2026DiMauroOlmoFotoOrganizzatori.jpg",
    "argomenti": [
     "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "1ac1ba8cf9cf",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I trail runner volano anche in maratona: grandi tempi nel weekend",
+   "estratto": "Tra Valencia, Sacramento e Shanghai, diversi i trail runner hanno corso maratone velocissime, con prestazioni di assoluto livello",
+   "link": "https://www.runnersworld.com/it/news/a74630246/trail-runner-maratona-valencia-tempi/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9c445e52-7f39-482c-a1bf-245a4c2ab132.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "5bb876fb5c99",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "E’ di Marcelo Mantecon lo sprint dell’anno!",
+   "estratto": "Marcelo Mantecon è uno studente statunitense con la passione per la corsa che grazie ai buoni risultati ottenuti, come illustrato dalla sua scheda personale su World Athletics, lo…",
+   "link": "https://podisti.net/e-di-marcelo-mantecon-lo-sprint-dellanno/",
+   "data": "2026-12-07",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Mantecon-Hassan-Oregon-Sprint-2026-quater.png",
+   "argomenti": [
+    "notizie"
    ],
    "distanze": [],
    "fasi": []
@@ -18638,147 +18724,6 @@
     "picco",
     "scarico"
    ]
-  },
-  {
-   "id": "e53b775fe72c",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Vitamina D in autunno: cosa fare quando il sole non basta",
-   "estratto": "Quando la luce d’autunno taglia l’orizzonte di sbieco, la sintesi cutanea di vitamina D rallenta: la risposta corretta sta nel consulto medico, non negli scaffali degli…",
-   "link": "https://runlovers.it/2026/vitamina-d-autunno-sole-carenza/",
-   "data": "2026-10-08",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/05-20261008-0715-Vitamina-W-Unsplash-Michele-Blackwell.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "d5873bc9ef05",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Quando il punteggio del sonno toglie il sonno",
-   "estratto": "Sessantadue prima di aprire gli occhi La mano arriva al comodino prima che io sappia di essere sveglio. Le dita tastano il legno nel buio, trovano il telefono sotto il filo del…",
-   "link": "https://runlovers.it/2026/punteggio-sonno-ortosonnia-wearable/",
-   "data": "2026-10-08",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/sonno-ortosonnia-wearable-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "forza",
-    "recupero",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "3768f0bf7549",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Panorama Mozzafiato: Si Vede Già uno Spiraglio!",
-   "estratto": "",
-   "link": "https://www.youtube.com/shorts/kUBKCAQQrcM",
-   "data": "2026-10-08",
-   "immagine": "https://i4.ytimg.com/vi/kUBKCAQQrcM/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "1974e7536a5b",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le posizioni yoga per sciogliere le anche rigide dopo ore seduti",
-   "estratto": "Cinque movimenti controllati sul pavimento di casa per liberare le anche dopo ore di sedia, ripristinando la mobilità articolare senza dispersioni. La permanenza sulla sedia fissa…",
-   "link": "https://runlovers.it/2026/yoga-anche-rigide-posizioni-seduti/",
-   "data": "2026-10-08",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/06-20261008-1730-Yoga-W-Depositphotos.jpeg?fit=1919%2C1275&quality=75&ssl=1",
-   "argomenti": [
-    "alimentazione",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "9ea52c4c6db1",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Il LUNGHISSIMO MARATONA - La mia routine 37km",
-   "estratto": "Il lungo del fine settimana è l'allenamento che non salto mai. In questo video vi porto con me per 37 km: dal rituale della sera prima ai…",
-   "link": "https://www.youtube.com/watch?v=tPuA2Pq4o3o",
-   "data": "2026-10-08",
-   "immagine": "https://i1.ytimg.com/vi/tPuA2Pq4o3o/hqdefault.jpg",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "gara",
-    "abbigliamento"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "1e8152d9d5ec",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Correre di NOTTE da solo in montagna: frontali testate su 15 KM | VERSO LA 100K #3",
-   "estratto": "#100km #trailrunning #DolomitiFriulane Terzo episodio della mia sfida verso i 100 KM. Questa volta ho deciso di affrontare 15 km di corsa…",
-   "link": "https://www.youtube.com/watch?v=ORBzj0RN3Wo",
-   "data": "2026-10-08",
-   "immagine": "https://i4.ytimg.com/vi/ORBzj0RN3Wo/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "gara"
-   ]
-  },
-  {
-   "id": "7d0cb75b7893",
-   "tipo": "video",
-   "fonte": "Andrea Vignone",
-   "fonteId": "yt_crazyvigno",
-   "titolo": "ANDRÒ ALLA DAKAR?!? | Tutto sul nuovo WHIP 4.0 + SCONTO SPECIALE",
-   "estratto": "NOVITA' DAKAR E AGGIORNAMENTO APP WHIP LIVE + SCONTO SPECIALE WHIP 4.0 È ARRIVATO… MA LA DOMANDA È UNA SOLA: ANDRÒ ALLA DAKAR?!? 🏁🔥 🔥 WHIP…",
-   "link": "https://www.youtube.com/watch?v=xEeceXmy_ow",
-   "data": "2026-10-08",
-   "immagine": "https://i1.ytimg.com/vi/xEeceXmy_ow/hqdefault.jpg",
-   "argomenti": [
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
