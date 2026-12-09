@@ -2,6 +2,294 @@
  "aggiornato": "2026-12-09",
  "contenuti": [
   {
+   "id": "79d4eec886c4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tutti pazzi per la Maratona di Chicago: oltre 350mila richieste per il 2027",
+   "estratto": "Dopo il boom di Londra e New York, anche Chicago registra numeri spaventosi",
+   "link": "https://www.runnersworld.com/it/news/a74642387/chicago-marathon-record-richieste-2027/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/809ab426-0114-4d9a-93b6-88ded5ed4b31.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "ef2968be8660",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Sovrallenamento (overtraining): sintomi, cause e cosa fare",
+   "estratto": "Il rischio di andare in sovrallenamento può colpire tutti i runner e spesso comporta l'insorgere di gravi infortuni. Scopri i segnali che indicano di fermarti con la corsa",
+   "link": "https://www.runnersworld.com/it/salute/infortuni/a9370/sovrallenamento-overtraining-7-segnali-troppo-allenamento-rischio-infortunio/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1e0e1f40-80ff-4051-872f-8377f0eb361d.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "8b39e44907dc",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Reggello (FI) – 51^ Corsa dell’Olio – I 4 Frantoi, successi di Nucera e Dalla Marta",
+   "estratto": "8 dicembre – Chiude alla grande la sua stagione organizzativa il Gruppo Podisti Resco con una riuscitissima 51esima edizione della Corsa dell’Olio-I Quattro Frantoi, sulle…",
+   "link": "https://podisti.net/reggello-fi-51-corsa-dellolio-i-4-frantoi-successi-di-nucera-e-dalla-marta/",
+   "data": "2026-12-09",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Vincitore-23-km.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "5f96139fb43e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Recupero attivo e passivo: cosa sono e quando sceglierli nella corsa",
+   "estratto": "Non tutti i riposi sono uguali: ecco qual è il migliore per reciuperare dall'allenamento e raggiungere nuovi record",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a62300173/recupero-attivo-passivo/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ccc6fe02-4c42-461b-b5fd-c84b40a9e44e.jpeg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "4dd2c51c9a46",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Protetto: ASICS presenta GEL-NIMBUS™ 29, più morbidezza per correre col massimo comfort",
+   "estratto": "Questo contenuto è protetto da password. Per visualizzarlo inserisci la password qui sotto. Password: L'articolo Protetto: ASICS presenta GEL-NIMBUS™ 29, più morbidezza per…",
+   "link": "https://correre.it/asics-gel-nimbus-29/",
+   "data": "2026-12-09",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/asics_gel_nimbus_29.png",
+   "argomenti": [
+    "rifornimento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "5470c1f9838a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Potere verde: mangia due kiwi alla sera per dormire meglio",
+   "estratto": "Due kiwi prima di andare a letto possono migliorare la qualità del sonno e favorire il recupero muscolare dell’atleta",
+   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74641483/kiwi-sera-dormire-meglio/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/24a9db55-574d-41fc-9b69-14f623768a23.jpg",
+   "argomenti": [
+    "alimentazione",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "24bcd773a94f",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Niente lunghi ogni domenica: come mantenere la resistenza in inverno",
+   "estratto": "Un ex atleta olimpico e attuale coach spiega un modo semplice per mantenersi in forma nella pausa invernale, senza esagerare",
+   "link": "https://www.runnersworld.com/it/allenamento/a74646822/maratona-resistenza-allenamento-fuori-stagione/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3a7f845f-5986-4f14-9a43-9f0eb023fdd2.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "664a2deef2bf",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Influencer e nutrizione, uno studio boccia quasi otto post su dieci",
+   "estratto": "Un gruppo di ricercatori australiani ha controllato i post di nutrizione dei cento influencer più seguiti su Instagram e TikTok. Ecco quali sono i segnali che tornano nei consigli…",
+   "link": "https://runlovers.it/2026/consigli-alimentari-social-segnali-sbagliati/",
+   "data": "2026-12-09",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/influencer-nutrizione-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "16cea6ff89b6",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il dolore ai polsi nei piegamenti e come appoggiare le mani",
+   "estratto": "Piega il polso a novanta gradi sotto il peso del corpo e il fastidio arriva prima della fatica muscolare: ecco come cambiare appoggio. Durante un piegamento il polso lavora in…",
+   "link": "https://runlovers.it/2026/dolore-polsi-piegamenti-appoggio-mani/",
+   "data": "2026-12-09",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/03-202612090715-Dolore-polsi-T-Unsplash-Sven-Mieke.jpeg?fit=1920%2C1282&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "90c346f42fa9",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Il calendario delle maratone italiane del 2027",
+   "estratto": "Il calendario delle maratone italiane del 2027 , in continuo aggiornamento, per programmare al meglio la tua stagione, diviso mese per mese. Gennaio 2027 17 gennaio, Maratona di…",
+   "link": "https://correre.it/calendario-maratone-italiane-2027/",
+   "data": "2026-12-09",
+   "immagine": "https://correre.it/wp-content/uploads/2026/04/Run-Rome-Marathon.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "b0bea4309370",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Europei di cross 2026: tutti gli italiani in gara",
+   "estratto": "Quarantadue azzurri (21 donne e 21 uomini) rappresenteranno l’Italia ai Campionati Europei di cross 2026 in programma domenica 13 dicembre a Belgrado (Serbia), dove correranno 636…",
+   "link": "https://correre.it/europei-di-cross-2026-italiani-in-gara/",
+   "data": "2026-12-09",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/battocletti_majori_orizzontale.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "gara"
+   ]
+  },
+  {
+   "id": "5844bdce417d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Esercizi per rinforzare le gambe: 5 movimenti monopodalici per runner",
+   "estratto": "Correre allena le gambe, ma non sostituisce il lavoro di forza. Mattia Red, “Coach del mese” di Runner’s World, propone 5 esercizi a corpo libero per rinforzare gli arti inferiori",
+   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74651231/esercizi-rinforzo-gambe-monopodalici-runner/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/79a22321-c1e2-45ea-8911-6243a6e62e6a.png",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "01608da35b4b",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Dopo i 40 anni si migliora ancora?",
+   "estratto": "Si può migliorare anche dopo i 40 anni? Secondo noi sì: è difficile trovare qualcuno che prima dei 40 abbia davvero espresso il suo massimo…",
+   "link": "https://www.youtube.com/shorts/dXcrpv5MTpI",
+   "data": "2026-12-09",
+   "immagine": "https://i1.ytimg.com/vi/dXcrpv5MTpI/hqdefault.jpg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0af39905817d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dal paddock alla maratona: la Formula 1 correrà la London Marathon",
+   "estratto": "Dopo la maratona sotto le 3 ore di Vettel, il mondo della Formula 1 è pronto a correre un'altra maratona per una buona causa",
+   "link": "https://www.runnersworld.com/it/news/a74647937/formula-1-london-marathon/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/19cb8b9b-a3b2-4684-a959-b0f38ec72a30.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "582926573ca3",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Analisi dei dati Garmin: Report Sport & Fitness 2026",
+   "estratto": "Il report di fine anno Garmin Connect racconta le tendenze delle attività sportive, indoor e outdoor, di milioni di utenti Garmin, insieme ai dati su salute, qualità del sonno e…",
+   "link": "https://www.garmin.com/it-IT/blog/fitness/report-sport-fitness-2026/",
+   "data": "2026-12-09",
+   "immagine": "https://res.garmin.com/shared/emea/2861/25509/it/images/Graph1.jpg",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "forza",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
    "id": "36e1ec1ce52b",
    "tipo": "articolo",
    "fonte": "Podisti.net",
