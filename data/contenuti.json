@@ -1,6 +1,26 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-09",
  "contenuti": [
+  {
+   "id": "36e1ec1ce52b",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Molfetta (BA) -3^ Molfetta Roads Run, vincono Roselli e Iania",
+   "estratto": "8 dicembre – Sembrava che quest’anno, dopo la mancata qualificazione nelle quindici prove del Trofeo provinciale Terra di Bari, la terza edizione della “Molfetta Roads Run – 3°…",
+   "link": "https://podisti.net/molfetta-ba-3-molfetta-roads-run-vincono-roselli-e-iania/",
+   "data": "2026-12-08",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/0178-1.jpg",
+   "argomenti": [
+    "mente",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
   {
    "id": "b9129c1e35db",
    "tipo": "articolo",
@@ -87,6 +107,29 @@
    ]
   },
   {
+   "id": "5253b1d4bbf4",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "GEL-CUMULUS 29 di ASICS, nata per correre ogni giorno",
+   "estratto": "La GEL-CUMULUS 29 di ASICS arriva alla ventinovesima edizione con una schiuma nuova, più ammortizzazione sotto il piede e una suola di nuovo tutta in gomma, pensate per le uscite…",
+   "link": "https://runlovers.it/2026/gel-cumulus-29-asics-corsa-ogni-giorno/",
+   "data": "2026-12-08",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ASICS_GEL-CUMULUS-29_00.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "rifornimento",
+    "scarpe",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
    "id": "430a18f0ce22",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -143,6 +186,24 @@
    "fasi": [
     "gara"
    ]
+  },
+  {
+   "id": "e1c87f3f3aa8",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Capri (NA) – V Memorial Vespoli, Turco e Palomba i più forti sull’Isola Azzurra",
+   "estratto": "Il portacolori della Vicenza Marathon conquista la quinta edizione in 50’07”98, davanti a Vetrano e Caggiano. Tra le donne successo per Francesca Palomba (Caivano Runners) in…",
+   "link": "https://podisti.net/capri-na-v-memorial-vespoli-turco-e-palomba-i-piu-forti-sullisola-azzurra/",
+   "data": "2026-12-08",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/AlCentroFrancescaPalombaVMermorialVespoli2026FotoGareInFoto.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
   },
   {
    "id": "3e0ae9368f54",
@@ -18656,279 +18717,6 @@
     "costruzione",
     "scarico",
     "gara"
-   ]
-  },
-  {
-   "id": "d5cd2a3bdff4",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Spartan torna a Milano: arriva la nuova City Race all’Idroscalo",
-   "estratto": "La competizione internazionale di corsa a ostacoli aprirà la stagione italiana 2027 con una nuova destinazione e una giornata interamente dedicata a sport e community",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74087417/spartan-race-milano-2027/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e81ab061-bcbb-423e-be94-93837fbe05d8.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "76aa88693d77",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Qual è il tuo rituale che rende la corsa qualcosa di più di un semplice sport?",
-   "estratto": "Che colazione fare prima della gara? Che scarpe usare il giorno della gara? Come mangiare durante la gara? Semplice, come faresti nei tuoi…",
-   "link": "https://www.youtube.com/shorts/YrXSuheAgsA",
-   "data": "2026-10-09",
-   "immagine": "https://i2.ytimg.com/vi/YrXSuheAgsA/hqdefault.jpg",
-   "argomenti": [
-    "alimentazione",
-    "scarpe",
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "ec5fa4930456",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "New Balance SC Elite v6, la superscarpa da gara cambia passo",
-   "estratto": "New Balance ha rinnovato la sua scarpa da maratona più veloce. SC Elite v6 è una vera superscarpa pensata per il giorno della gara e per i runner efficienti che puntano alla…",
-   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a73849510/new-balance-sc-elite-v6-super-scarpe-corsa-gara/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/vidthumb/7b122c3c-1e8e-48a4-8e3e-cd72d136fb24/3476827c-1241-4612-a3e8-9b632af5a9d7.jpg",
-   "argomenti": [
-    "scarpe",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "gara"
-   ]
-  },
-  {
-   "id": "71c92d3098cb",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Mondiale Ironman di Kona, la corsa può decidere tutto: i favoriti e i runner più forti",
-   "estratto": "Alla vigilia della gara delle Hawaii che ha di fatto creato il triathlon, vediamo chi sono i favoriti e chi nella frazione di corsa cercherà di fare la differenza",
-   "link": "https://www.runnersworld.com/it/news/a74091500/favoriti-ironman-kona/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/939d1cb4-ef67-47e7-8f7c-7279cfbad447.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico"
-   ]
-  },
-  {
-   "id": "73b24f36913d",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Chicago 2026: dove vederla in tv e streaming",
-   "estratto": "Kiplimo va a caccia del record del mondo: ecco dove seguire la Maratona di Chicago in tv e streaming",
-   "link": "https://www.runnersworld.com/it/news/a74048788/maratona-chicago-2026-dove-vederla-tv-streaming/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3bdbbba6-55cf-4088-9578-0e61d5c77490.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "347a7f617b7f",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "La medaglia della Maratona di New York non è mai stata così grande",
-   "estratto": "Un omaggio ai cinque distretti da cui passa la major, per il suo 50° anniversario",
-   "link": "https://www.runnersworld.com/it/news/a74091283/medaglia-maratona-new-york/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8aa5a532-3ebb-417a-b827-ac214c0b6326.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "69f59184f662",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Gli esercizi per rinforzare la presa di mani e avambracci",
-   "estratto": "La presa è il primo anello a cedere sotto un carico, e si rinforza con pochi esercizi mirati da mettere in coda alla seduta, a casa come in palestra. Perché mani e avambracci…",
-   "link": "https://runlovers.it/2026/esercizi-rinforzare-presa-mani-avambracci/",
-   "data": "2026-10-09",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/forza-presa-barra-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "67353f48ccdf",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Fuga X330 Grip Fotonico: Testato su fango e pioggia!",
-   "estratto": "Abbiamo messo alla prova le Fuga X330 con il rivoluzionario Grip Fotonico nelle condizioni più difficili: fango profondo e pioggia…",
-   "link": "https://www.youtube.com/shorts/URKWPZBbIUA",
-   "data": "2026-10-09",
-   "immagine": "https://i2.ytimg.com/vi/URKWPZBbIUA/hqdefault.jpg",
-   "argomenti": [
-    "scarpe",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "b87bc2fd66a0",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Fast Shoes Tour, New Balance in giro per l’Italia con Orlando Pizzolato",
-   "estratto": "Nell’epoca in cui le connessioni digitali sembrano aver surclassato quelle umane, New Balance sceglie di recuperare il contatto vis-à-vis con la sua community italiana con il Fast…",
-   "link": "https://correre.it/fast-shoes-tour-new-balance-orlando-pizzolato/",
-   "data": "2026-10-09",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/fast_tour_shoes_new_balance_rebel_v1_elite_v6.jpg",
-   "argomenti": [
-    "recupero",
-    "abbigliamento",
-    "racconti"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "dopo"
-   ]
-  },
-  {
-   "id": "96c874d45237",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Dove camminare nel foliage d’autunno, cinque boschi italiani",
-   "estratto": "Cinque camminate di un giorno nelle faggete vetuste italiane, per capire quando la quota trasforma il bosco e scegliere il sentiero corretto. I faggi scandiscono l’autunno montàno…",
-   "link": "https://runlovers.it/2026/foliage-camminate-boschi-autunno-italia/",
-   "data": "2026-10-09",
-   "immagine": "https://runlovers.it/wp-content/uploads/2026/10/07-20261009-1730-Foliage-W-Unsplash-Wilfried-Santer.jpeg",
-   "argomenti": [
-    "allenamento",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "00bf0856de96",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Cosa mangiare e bere durante le lunghe uscite di trail",
-   "estratto": "La crisi di metà uscita si decide nella prima ora, quando non hai ancora fame: si evita mangiando presto e a piccole dosi regolari, e bevendo senza aspettare la sosta lunga…",
-   "link": "https://runlovers.it/2026/alimentazione-idratazione-uscite-lunghe-trail/",
-   "data": "2026-10-09",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/alimentazione-integrazione-trail-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "4d39fe3b222a",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Chicago Marathon 2026: la rivincita di Kiplimo?",
-   "estratto": "Inutile negarlo: fino alla vigilia della London Marathon del 26 aprile scorso i pronostici su chi sarebbe potuto diventare il primo maratoneta a scendere sotto le due ore erano in…",
-   "link": "https://correre.it/chicago-marathon-2026/",
-   "data": "2026-10-09",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/Feysa_Hawi_Chicago_2026.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "scarico"
-   ]
-  },
-  {
-   "id": "1741a140de9e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Chiara Pavan, la cheffe runner verso la Maratona di Venezia",
-   "estratto": "Cheffe stellata, volto di MasterChef Italia e anche runner, Chiara Pavan si prepara alla sua prima maratona tra i turni al ristorante Venissa e gli impegni di una vita sempre di…",
-   "link": "https://www.runnersworld.com/it/vip/a71215857/chiara-pavan-cheffe-maratona-di-venezia/",
-   "data": "2026-10-09",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/46210d7b-99ea-41fd-a76e-73b6f6f5dc6b.png",
-   "argomenti": [
-    "rifornimento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
    ]
   }
  ]
