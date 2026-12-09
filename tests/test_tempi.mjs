@@ -103,7 +103,8 @@ const finta = async (url) => {
   chiamate.push(url);
   const pag = url.includes("garepodistichelazio") ? (url.includes("anno=2026") ? f("gpl_atleta.html") : url.includes("anno=2025") ? f("gpl_anno.html") : f("gpl_vuoto.html"))
     : url.includes("result.php") ? f("fidal_cerca.html") : url.includes("/atleta/") ? f("fidal_atleta.html")
-    : url.includes("marathonview") ? (url.endsWith("Luigi-Verdi") ? f("mview_atleta.html") : f("mview_vuoto.html")) : "";
+    : url.includes("marathonview") ? (url.endsWith("Luigi-Verdi") ? f("mview_atleta.html") : f("mview_vuoto.html"))
+    : url.includes("endu.net/api/events") ? '{"items":[]}' : "";
   return new Response(pag, { status: 200 });
 };
 const h = T.crea({}, finta, () => new Date("2026-10-18T19:00:00"));
@@ -112,7 +113,8 @@ const post = (corpo) => h(new Request("https://x/functions/v1/tempi", { method: 
 let r = await post({ nome: "Luigi", cognome: "Verdi", codice: "MI704" });
 let j = await r.json();
 assert.strictEqual(r.status, 200);
-assert.deepStrictEqual(j.fonti, { gpl: "ok", fidal: "ok", mview: "ok" });
+assert.deepStrictEqual(j.fonti, { endu: "ok", gpl: "ok", fidal: "ok", mview: "ok" }, "FIDAL ha trovato una gara: ENDU la cerca");
+assert.ok(chiamate.some((u) => u.includes("endu.net/api/events?dateFrom=2018-03-24&dateTo=2018-03-26")), "la gara FIDAL (Milano, 25/3/2018) cercata su ENDU per data");
 assert.strictEqual(chiamate.filter((u) => u.includes("marathonview")).length, 1, "una sola pagina MarathonView");
 assert.ok(chiamate.includes("https://marathonview.net/marathon-results-of-Luigi-Verdi"));
 assert.deepStrictEqual(j.persone.filter((x) => x.fonte === "mview").map((x) => x.id), ["mview:ita-M", "mview:usa-M"]);
@@ -348,10 +350,56 @@ assert.deepStrictEqual(j.persone.filter((p) => p.fonte === "endu").map((p) => p.
 assert.strictEqual(chE.length, 3, "una ricerca della gara, i percorsi, la classifica");
 assert.ok(chE[0].includes("searchText=Firenze+Marathon") && chE[0].includes("dateFrom=2026-11-28") && chE[0].includes("dateTo=2026-11-30"));
 assert.ok(chE[2].includes("editionId=102457") && chE[2].includes("raceId=63516") && chE[2].includes("optionId=657316") && chE[2].includes("searchText=Verdi"));
-// senza gare ENDU non si interroga e la risposta resta com'era
+// senza gare dell'app ENDU cerca le gare trovate su FIDAL (Milano 2018): le gare di quei giorni, senza nome; qui nessuna a Milano
 chE.length = 0;
 j = await (await he(conEndu())({ nome: "Luigi", cognome: "Verdi" })).json();
+assert.strictEqual(j.fonti.endu, "ok");
+assert.deepStrictEqual(chE, [`${T.ENDU}/api/events?dateFrom=2018-03-24&dateTo=2018-03-26&pageSize=100`], "una sola richiesta: nessuna gara a Milano");
+assert.ok(!j.persone.some((p) => p.fonte === "endu"));
+// senza gare dell'app e senza gare FIDAL (FIDAL giù) ENDU non si interroga
+chE.length = 0;
+j = await (await he(async (u, o) => (String(u).includes("fidal") ? new Response("", { status: 503 }) : conEndu()(u, o)))({ nome: "Luigi", cognome: "Verdi" })).json();
 assert.ok(!("endu" in j.fonti) && chE.length === 0);
+
+// ---- ENDU dalle gare FIDAL: FIDAL dice dove ha corso (data, città, distanza), nome e tempo li dà ENDU
+const MIL = (id, nome, citta = "MILANO") => ({ id, name: nome, location: { city: citta }, date: { from: "2018-03-25T08:00:00.000Z" }, results: { type: "dynamic" }, sport: { id: "running" }, discipline: { id: "road_running" } });
+const ev18 = [MIL(6, "Stramilano 10 km"), MIL(5, "Stramilano Half Marathon"), MIL(7, "Trail dei Navigli", "Milano"), MIL(8, "Mezza di Monza", "Monza")];
+ev18[2].discipline.id = "trail_running";
+const fdMil = { nome: "", luogo: "Milano", data: "2018-03-25", distanza: "21", rif: [6689] };
+assert.deepStrictEqual(T.edizioniEndu(ev18, fdMil).map((e) => e.id), [6, 5], "stessa città (maiuscole non contano), niente trail né altre città");
+assert.ok(T.stessaCitta("Roma", "ROMA OSTIA") && !T.stessaCitta("Roma", "Romano di Lombardia") && !T.stessaCitta("", "Roma"));
+assert.deepStrictEqual(T.edizioniEndu(ev18, { ...fdMil, luogo: "" }).map((e) => e.id).length, 4, "senza nome né città: tutte (non succede: FIDAL dà sempre la città)");
+assert.ok(T.tempoCoerente(6640, [6689]) && !T.tempoCoerente(6689 + 61, [6689]) && !T.tempoCoerente(6689 - 1801, [6689]) && T.tempoCoerente(100, undefined), "effettivo ≤ sparo, entro mezz'ora");
+assert.deepStrictEqual(T.gareDaFidal([{ risultati: [{ data: "2018-03-25", distanza: "21", luogo: "Milano", secondi: 6689 }, { data: "2026-11-29", distanza: "42", luogo: "Firenze", secondi: 12600 }, { data: "2025-04-06", distanza: "21", luogo: "", secondi: 6000 }] },
+  { risultati: [{ data: "2018-03-25", distanza: "21", luogo: "MILANO", secondi: 7000 }, { data: "2024-10-20", distanza: "10", luogo: "Roma", secondi: 2500, km_reali: 9.9 }] }], [FIRENZE]),
+  [{ nome: "", luogo: "Roma", data: "2024-10-20", distanza: "10", km: 9.9, rif: [2500] }, { nome: "", luogo: "Milano", data: "2018-03-25", distanza: "21", rif: [6689, 7000] }],
+  "dalla più recente; Firenze c'è già col nome; senza città fuori; stessa gara di due omonimi = una con i due tempi");
+assert.strictEqual(T.gareDaFidal([{ risultati: Array.from({ length: 30 }, (_, i) => ({ data: `2020-01-${String(i + 1).padStart(2, "0")}`, distanza: "10", luogo: "Roma", secondi: 2500 })) }]).length, T.MAX_GARE_FIDAL);
+const SET = (km, nome) => ({ races: [{ id: km, name: nome, categories: [{ id: 0, name: "general", options: [{ id: km * 10, type: "general", columns: ["officialTime", "realTime"] }] }] }] });
+const chF = [];
+const daFidal = async (url) => {
+  const u = String(url);
+  if (!u.startsWith(T.ENDU)) return finta(u);
+  chF.push(u);
+  const js = (o) => new Response(JSON.stringify(o), { status: 200 });
+  if (u.includes("/api/events?")) return js({ items: ev18 });
+  if (u.includes("/events/6/settings")) return js(SET(10, "10 km"));
+  if (u.includes("/events/5/settings")) return js(SET(21, "Half Marathon"));
+  if (u.includes("/api/results?")) return js({ items: [
+    { firstName: "LUIGI", lastName: "VERDI", columns: { realTime: "01:50:40", officialTime: "01:51:29", teamName: "ATL. ESEMPIO", category: "SM45", yearOfBirth: "1972" } },
+    { firstName: "LUIGI", lastName: "VERDI", columns: { realTime: "01:20:00", officialTime: "01:20:30", teamName: "ALTRA", category: "SM", yearOfBirth: "1995" } }] });
+  return new Response("", { status: 404 });
+};
+j = await (await he(daFidal)({ nome: "Luigi", cognome: "Verdi" })).json();
+const pEndu = j.persone.filter((p) => p.fonte === "endu");
+assert.deepStrictEqual(pEndu.map((p) => p.id), ["endu:luigi-verdi-1972"], "l'omonimo con un tempo lontano da quello FIDAL fuori");
+assert.deepStrictEqual(pEndu[0].risultati.map((x) => [x.data, x.distanza, x.tempo, x.gara, x.luogo]), [["2018-03-25", "21", "1:50:40", "Stramilano Half Marathon", "MILANO"]], "nome e tempo effettivo da ENDU");
+assert.ok(chF.some((u) => u.includes("/events/6/settings")) && chF.some((u) => u.includes("/events/5/settings")), "la 10 km non ha la mezza: prova la candidata dopo");
+assert.ok(chF.filter((u) => u.includes("/api/events?")).every((u) => !u.includes("searchText")), "senza nome: per data");
+// un anno solo: le gare FIDAL di altri anni non si cercano
+chF.length = 0;
+j = await (await he(daFidal)({ nome: "Luigi", cognome: "Verdi", anno: 2026 })).json();
+assert.ok(!("endu" in j.fonti) && chF.length === 0);
 // ENDU ci blocca: "bloccato", le altre fonti vanno avanti
 j = await (await he(conEndu(403))({ nome: "Luigi", cognome: "Verdi", gare: [FIRENZE] })).json();
 assert.strictEqual(j.fonti.endu, "bloccato");
@@ -385,3 +433,13 @@ assert.strictEqual(chE.filter((u) => u.includes("/api/events?")).length, 1, "la 
 assert.strictEqual(chE.filter((u) => u.includes("/api/results?")).length, 2, "una classifica per socio");
 
 console.log("ok");
+
+// ---- dicembre 2026: in tutto al massimo 12 gare su ENDU (prima quelle dell'app, poi FIDAL a riempire)
+{
+  const tante = [{ risultati: Array.from({ length: 30 }, (_, i) => ({ data: `2021-02-${String(i + 1).padStart(2, "0")}`, distanza: "10", luogo: "Roma", secondi: 2500 })) }];
+  assert.strictEqual(T.MAX_GARE_ENDU, 12);
+  assert.strictEqual(T.gareDaFidal(tante, [], T.MAX_GARE_ENDU).length, 12);
+  assert.strictEqual(T.gareDaFidal(tante, [], Math.max(0, T.MAX_GARE_ENDU - 9)).length, 3, "9 gare dell'app: FIDAL ne aggiunge 3");
+  assert.strictEqual(T.gareDaFidal(tante, [], 0).length, 0);
+}
+console.log("ok tetto ENDU");

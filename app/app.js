@@ -2141,7 +2141,7 @@
     const { nome, cognome } = nomeTempi(), cl = CL();
     if (nome && cognome && (!TEMPI || TEMPI.chiave !== chiaveTempi(nome, cognome))) setTimeout(() => cercaTempi(nome, cognome, null), 0);
     let corpo = "";
-    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">ENDU sulle gare che hai nell'app (tempo effettivo), Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView: qualche secondo.</span></section>`;
+    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView; poi ENDU, col tempo effettivo, sulle gare trovate e su quelle dell'app: qualche secondo in più.</span></section>`;
     else if (TEMPI && TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span></section>`;
     else if (TEMPI && TEMPI.persone) {
       const P = TEMPI.persone, scelti = TEMPI.scelti || [];
@@ -3106,7 +3106,7 @@
     const salta = `<button class="btn ghost block" type="button" data-act="entra-salta" data-k="tempi">Non mi trovo, salta</button>`;
     let corpo = "", pronto = false;
     if (!nome || !cognome) corpo = altroNome.replace("<details ", "<details open ");
-    else if (!TEMPI || TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">ENDU sulle gare che hai nell'app (tempo effettivo), Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    else if (!TEMPI || TEMPI.carico) corpo = `<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">Gare Podistiche Lazio dal 2019, FIDAL e, per le maratone all'estero, MarathonView; poi ENDU, col tempo effettivo, sulle gare trovate e su quelle dell'app: qualche secondo in più.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
     else if (TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span><button class="btn ghost" data-act="tempi-riprova">Riprova</button></section>`;
     else if (!TEMPI.persone.length) corpo = `<section class="card"><span class="title">Non ti trovo</span><span class="small">Nessuna gara a nome di <b>${esc(nome)} ${esc(cognome)}</b> su ENDU, Gare Podistiche Lazio, FIDAL e MarathonView. Se ci sei con un altro nome, cercalo qui sotto.</span></section>${altroNome}`;
     else {
@@ -3128,7 +3128,7 @@
         pronto = true;
       }
     }
-    return `<h1>Sei tu?</h1><p class="sub">${nome && cognome ? `Ho cercato <b>${esc(nome)} ${esc(cognome)}</b> su ENDU (le gare che hai nell'app, col tempo effettivo), Gare Podistiche Lazio e FIDAL e, per le maratone all'estero, su MarathonView.` : "Scrivi nome e cognome come nelle classifiche."}</p>${corpo}
+    return `<h1>Sei tu?</h1><p class="sub">${nome && cognome ? `Ho cercato <b>${esc(nome)} ${esc(cognome)}</b> su ENDU (col tempo effettivo, sulle gare trovate su FIDAL e su quelle che hai nell'app), Gare Podistiche Lazio e FIDAL e, per le maratone all'estero, su MarathonView.` : "Scrivi nome e cognome come nelle classifiche."}</p>${corpo}
       <div class="piede">${pronto ? `<button class="btn block" type="button" data-act="entra-tempi">Sono io: usa questi dati</button>` : ""}${salta}
         <p class="small muted centro">I personali restano sul tuo telefono anche se esci dal gruppo.</p></div>`;
   }
@@ -3742,7 +3742,7 @@
       <p class="sub">I tempi da Strava restano sul telefono. Entrano nella classifica del gruppo solo quelli che salvi, e solo se hai scelto di comparire.</p>`;
   }
   // ---------------------------------------------------------------- tempi dalle classifiche
-  // Una sola ricerca su quattro fonti (ENDU sulle gare dell'app, Gare Podistiche Lazio, FIDAL e, solo per le maratone all'estero, MarathonView) con la
+  // Una sola ricerca su quattro fonti (ENDU sulle gare dell'app e su quelle trovate su FIDAL, Gare Podistiche Lazio, FIDAL e, solo per le maratone all'estero, MarathonView) con la
   // funzione "tempi", che non salva niente.
   // Si apre da I tuoi personali (#/tempi) e da "Com'è andata?" (#/tempi?gara=id). Chi sei tra gli omonimi lo sceglie
   // l'utente; nome, cognome e scelta restano sul telefono (S.tempi) per la volta dopo.
@@ -3776,13 +3776,84 @@
     } catch (e) { TEMPI = { chiave, gare, errore: "Le classifiche non rispondono adesso: riprova tra poco." }; }
     if (/^#\/(tempi|gruppo\/recupero|entra)/.test(location.hash)) rerender();
   }
+  // ---------------------------------------------------------------- Verifica tempi (Io → Strumenti di prova)
+  // La stessa ricerca di #/tempi con un nome qualsiasi, per provare le fonti: stato di ognuna, chi trova, come lo unisce
+  // RaceBuddy (L.tempiUniti) e tutti i risultati grezzi. Non salva niente (né S.tempi né personali).
+  let VT = null; // { nome, cognome, anno, app, carico, errore, persone, fonti, errori, scelti, ms, gare }
+  async function verificaTempi(nome, cognome, anno, app) {
+    const gare = app ? gareEndu(null).filter((g) => !anno || g.data.startsWith(String(anno))) : [];
+    VT = { nome, cognome, anno, app, carico: true, gare }; rerender();
+    const t0 = Date.now();
+    try {
+      const r = await fetch(`${C().supabaseUrl}/functions/v1/tempi`, { method: "POST", headers: { apikey: C().supabaseKey, "Content-Type": "application/json" },
+        body: JSON.stringify({ nome, cognome, ...(anno ? { anno } : {}), ...(gare.length ? { gare } : {}) }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.errore || `HTTP ${r.status}`);
+      const persone = j.persone || [];
+      VT = { ...VT, carico: false, persone, fonti: j.fonti || {}, errori: j.errori || {}, scelti: L.personeProposte(persone, {}), ms: Date.now() - t0 };
+    } catch (e) { VT = { ...VT, carico: false, errore: e.message || "La funzione non risponde", ms: Date.now() - t0 }; }
+    if (location.hash.startsWith("#/verifica")) rerender();
+  }
+  const distVT = (r) => (r.km_reali ? `${L.fmtKm(r.km_reali)} km` : L.DIST_LABEL[r.distanza] || `${r.distanza} km`);
+  const dataVT = (d) => `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}`;
+  const rigaVT = (r) => [dataVT(r.data), distVT(r), r.tempo, L.nomeRisultato(r), FONTE_TEMPI[r.fonte] || r.fonte || ""];
+  function testoVT() {
+    const uniti = L.tempiUniti(VT.persone, VT.scelti);
+    return [["Data", "Distanza", "Tempo", "Gara", "Fonte"], ...uniti.map(rigaVT)].map((x) => x.join("\t")).join("\n");
+  }
+  function vistaVerificaTempi() {
+    const v = VT || {}, testa = `<header class="head-back">${back("#/io/strumenti")}<div><span class="eyebrow">Strumenti di prova</span><h1 style="font-size:28px">Verifica tempi</h1></div></header>`;
+    const form = `<form id="vt-cerca" class="card" style="gap:10px">
+        <div class="grid2"><div class="field"><label for="vt-nome">Nome</label><input class="input" id="vt-nome" required maxlength="40" value="${esc(v.nome || "")}"></div>
+        <div class="field"><label for="vt-cognome">Cognome</label><input class="input" id="vt-cognome" required maxlength="40" value="${esc(v.cognome || "")}"></div></div>
+        <div class="field"><label for="vt-anno">Anno (facoltativo)</label><input class="input" id="vt-anno" type="number" inputmode="numeric" min="2005" max="2100" placeholder="tutti" value="${esc(v.anno || "")}"></div>
+        <label class="check" style="border:0;padding:4px 0"><input type="checkbox" id="vt-app" ${v.app ? "checked" : ""}><span><span class="t">Usa anche le gare della mia app</span><br><span class="d">Come la ricerca vera: ENDU cerca anche le tue gare già corse. Spento, ENDU cerca solo quelle trovate su FIDAL.</span></span></label>
+        <button class="btn" type="submit"${v.carico ? " disabled" : ""}>${v.persone ? "Cerca di nuovo" : "Cerca"}</button>
+        <span class="small muted">Stessa ricerca dell'app, con qualunque nome. Non salva niente.</span></form>`;
+    if (!VT) return `${testa}${form}`;
+    if (v.carico) return `${testa}${form}<section class="card" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco ${esc(v.nome)} ${esc(v.cognome)}</span></div><span class="small muted">Prima FIDAL, Gare Podistiche Lazio e MarathonView, poi ENDU sulle gare trovate: anche 15-20 secondi.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    if (v.errore) return `${testa}${form}<section class="card"><span class="title">La ricerca non è riuscita</span><span class="small">${esc(v.errore)} · ${(v.ms / 1000).toFixed(1)} s</span></section>`;
+    const P = v.persone, sec = (v.ms / 1000).toFixed(1);
+    // Fonti
+    const stato = { ok: ["sal-ok", "risponde"], errore: ["sal-ko", "errore"], bloccato: ["sal-ko", "ci ha bloccati"] };
+    const fonti = ["endu", "gpl", "fidal", "mview"].map((k) => {
+      const st = v.fonti[k], qui = P.filter((p) => p.fonte === k), nr = qui.reduce((n, p) => n + p.risultati.length, 0);
+      const [cl, t] = st ? stato[st] || ["sal-attenzione", st] : ["sal-attenzione", "non interrogata"];
+      const dett = !st ? (k === "endu" ? "nessuna gara su cui cercare (FIDAL non ha trovato niente)" : "")
+        : v.errori[k] ? v.errori[k] : `${qui.length} ${qui.length === 1 ? "persona" : "persone"} · ${nr} ${nr === 1 ? "risultato" : "risultati"}`;
+      return `<div class="row" style="gap:10px;align-items:flex-start"><span class="sal-dot ${cl}" aria-hidden="true"></span><span><b>${FONTE_TEMPI[k]}</b> · ${esc(t)}<br><span class="small muted">${esc(dett)}</span></span></div>`;
+    }).join("");
+    const gareApp = v.gare && v.gare.length ? `<span class="small muted">Gare dell'app mandate a ENDU: ${v.gare.length}.</span>` : "";
+    // Chi è
+    const chi = P.length ? P.map((p) => {
+      const on = v.scelti.includes(p.id), info = [FONTE_TEMPI[p.fonte], p.societa || p.descr || "", p.nato ? `classe ${p.nato}` : "", p.codice || ""].filter(Boolean).join(" · ");
+      return `<button type="button" class="riga-percorso" data-act="vt-scegli" data-id="${esc(p.id)}" aria-pressed="${on}" style="display:flex;text-align:left;width:100%;background:none;border:0;border-top:1px solid var(--line, #e5e5e5);padding:8px 0;font:inherit;color:inherit;cursor:pointer"><span><b>${on ? "☑" : "☐"} ${esc(p.nome)}</b><br><span class="small muted">${esc(info)} · ${p.risultati.length} gare</span></span></button>`;
+    }).join("") : `<span class="small">Nessuna persona trovata.</span>`;
+    // Come lo vede RaceBuddy
+    const uniti = L.tempiUniti(P, v.scelti), pb = L.tempiPerDistanza(uniti);
+    const tab = (righe) => `<div style="overflow-x:auto"><table class="small" style="width:100%;border-collapse:collapse">${righe.map((r) => `<tr style="border-top:1px solid var(--line, #e5e5e5)">${r.map((c, i) => `<td style="padding:4px 6px 4px 0;vertical-align:top;${i === 2 ? "font-weight:700;white-space:nowrap" : i < 2 ? "white-space:nowrap" : ""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
+    const personali = ["10", "21", "42"].filter((d) => pb[d][0]).map((d) => `${L.DIST_LABEL[d]} <b>${esc(pb[d][0].tempo)}</b> (${esc(L.nomeRisultato(pb[d][0]))}, ${FONTE_TEMPI[pb[d][0].fonte] || ""})`).join(" · ");
+    const vede = !v.scelti.length ? `<span class="small">Spunta una persona qui sopra.</span>`
+      : `<span class="small">${personali ? `Personali: ${personali}` : "Nessun personale su 10 km, mezza o maratona esatte."}</span>${tab(uniti.map(rigaVT))}<button class="btn ghost" type="button" data-act="vt-copia">Copia</button>`;
+    // Tutto quello che arriva
+    const grezzi = ["endu", "gpl", "fidal", "mview"].map((k) => {
+      const qui = P.filter((p) => p.fonte === k);
+      if (!qui.length) return "";
+      return `<details><summary><b>${FONTE_TEMPI[k]}</b>&nbsp;· ${qui.length} ${qui.length === 1 ? "persona" : "persone"}</summary>${qui.map((p) => `<p class="small" style="margin:8px 0 2px"><b>${esc(p.nome)}</b> · ${esc([p.societa || p.descr, p.nato ? `classe ${p.nato}` : "", p.categoria, p.codice].filter(Boolean).join(" · "))}</p>${tab(p.risultati.map((r) => [dataVT(r.data), distVT(r), r.tempo, r.gara || r.luogo || "", r.luogo && r.gara ? r.luogo : ""]))}`).join("")}</details>`;
+    }).join("");
+    return `${testa}${form}
+      <section class="card" style="gap:8px"><div class="between"><h2>Fonti</h2><span class="small muted">${sec} s</span></div>${fonti}${gareApp}</section>
+      <section class="card" style="gap:0"><h2 style="margin-bottom:6px">Chi è</h2>${chi}</section>
+      <section class="card" style="gap:8px"><h2>Come lo vede RaceBuddy</h2>${vede}</section>
+      <section class="card" style="gap:8px"><h2>Tutto quello che arriva</h2>${grezzi || `<span class="small">Niente.</span>`}</section>`;
+  }
   function vistaTempi(param = {}) {
     const g = param.gara ? S.gare.find((x) => x.id === param.gara) : null;
     const { nome, cognome } = nomeTempi(), anno = g ? Number(g.data.slice(0, 4)) : null;
     // con il nome già noto, la ricerca parte da sola
     if (nome && cognome && (S.tempi || {}).nome && (!TEMPI || TEMPI.chiave !== chiaveTempi(nome, cognome, anno, g && g.id))) setTimeout(() => cercaTempi(nome, cognome, anno, g && g.id), 0);
     let corpo = "";
-    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-live="polite" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">${g ? "ENDU su questa gara (tempo effettivo)" : "ENDU sulle gare che hai nell'app (tempo effettivo)"}, Gare Podistiche Lazio${g ? ` (${anno})` : " dal 2019"}, FIDAL e MarathonView: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    if (TEMPI && TEMPI.carico) corpo = `<section class="card" aria-live="polite" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco nelle classifiche</span></div><span class="small muted">${g ? "ENDU su questa gara (tempo effettivo)" : "Gare Podistiche Lazio dal 2019, FIDAL e MarathonView, poi ENDU (tempo effettivo) sulle gare trovate e su quelle dell'app"}${g ? `, Gare Podistiche Lazio (${anno}), FIDAL e MarathonView` : ""}: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
     else if (TEMPI && TEMPI.errore) corpo = `<section class="card"><span class="small">${esc(TEMPI.errore)}</span></section>`;
     else if (TEMPI && TEMPI.persone) corpo = risultatiTempi(g);
     return `${bannerProva()}<header class="head-back">${back(g ? `#/risultato/${encodeURIComponent(g.id)}` : "#/pb")}<div><span class="eyebrow">${g ? esc(titoloGara(g.nome)) + " · " + esc(L.fmtGiorno(g.data)) : "I tuoi personali"}</span><h1 style="font-size:28px">Trova i tuoi tempi</h1></div></header>
@@ -3790,7 +3861,7 @@
         <div class="grid2"><div class="field"><label for="tc-nome">Nome</label><input class="input" id="tc-nome" required maxlength="40" autocomplete="given-name" value="${esc(nome)}"></div>
         <div class="field"><label for="tc-cognome">Cognome</label><input class="input" id="tc-cognome" required maxlength="40" autocomplete="family-name" value="${esc(cognome)}"></div></div>
         <button class="btn" type="submit">${TEMPI && TEMPI.persone ? "Cerca di nuovo" : "Cerca"}</button>
-        <span class="small muted">Scrivili come nelle classifiche. Cerco prima su ENDU, che ha il tempo effettivo (${g ? "su questa gara" : "sulle gare che hai nell'app"}), poi su Gare Podistiche Lazio (anche le non competitive), su FIDAL e, per le maratone all'estero, su MarathonView; il nome serve solo alla ricerca e online non resta.</span></form>
+        <span class="small muted">Scrivili come nelle classifiche. Cerco prima su ENDU, che ha il tempo effettivo (${g ? "su questa gara" : "sulle gare che trovo su FIDAL e su quelle che hai nell'app"}), poi su Gare Podistiche Lazio (anche le non competitive), su FIDAL e, per le maratone all'estero, su MarathonView; il nome serve solo alla ricerca e online non resta.</span></form>
       ${corpo}`;
   }
   function risultatiTempi(g) {
@@ -3933,7 +4004,7 @@
         <span class="small muted" style="padding-top:8px">Ogni passo si vede dall'inizio, anche quelli già fatti. Quello che confermi si salva come sempre.</span></section>`);
     if (sez === "strumenti") return pag("Strumenti di prova", `<section class="card"><form id="prova" style="display:flex;flex-direction:column;gap:10px"><div class="field"><label for="d-prova">Fai finta che oggi sia</label><input class="input" id="d-prova" type="date" value="${esc(S.prova)}"></div>
         <div class="grid2"><button class="btn" type="submit">Applica</button><button class="btn ghost" type="button" data-act="prova-off">Torna a oggi</button></div></form>
-        <div class="strumenti">${[["#/salute", "Stato dell'app", "Job, dati e servizi, e gli avvisi se qualcosa è KO"], ["#/statistiche", "Statistiche", "Attivi al giorno, notifiche inviate, gare più seguite"], ["#/super", "Superamministratore", "Entra in qualunque gruppo come amministratore"]]
+        <div class="strumenti">${[["#/salute", "Stato dell'app", "Job, dati e servizi, e gli avvisi se qualcosa è KO"], ["#/statistiche", "Statistiche", "Attivi al giorno, notifiche inviate, gare più seguite"], ["#/verifica", "Verifica tempi", "Cerca un nome qualsiasi e vedi cosa arriva da ogni fonte"], ["#/super", "Superamministratore", "Entra in qualunque gruppo come amministratore"]]
           .map(([h, t, d]) => `<a class="link-card riga-percorso" href="${h}"><span><b>${t}</b><br><span class="small muted">${d}</span></span><span aria-hidden="true">›</span></a>`).join("")}</div>
         </section>`);
     if (sez === "privacy") {
@@ -4110,6 +4181,7 @@
       case "statistiche": html = vistaStatistiche(); break;
       case "super": html = vistaSuper(); break;
       case "salute": html = vistaSalute(); break;
+      case "verifica": html = vistaVerificaTempi(); break;
       case "buddy": html = C().buddy ? vistaBuddy() : vistaOggi(); break;
       case "risultato": html = vistaRisultato(parts[1], param); break;
       case "io": { let sez = parts[1] || "", pio = param;
@@ -4490,6 +4562,11 @@
       confirmBox(t, "Togli questa gara e la sua preparazione?", () => { S.gare = S.gare.filter((g) => g.id !== t.dataset.id); salva(); toast("Gara tolta"); location.hash = "#/gare"; });
     } else if (act === "del-scarpa") {
       S.scarpe = S.scarpe.filter((s) => s.id !== t.dataset.id); salva(); rerender();
+    } else if (act === "vt-scegli") {
+      if (!VT || !VT.scelti) return;
+      const id = t.dataset.id; VT.scelti = VT.scelti.includes(id) ? VT.scelti.filter((x) => x !== id) : [...VT.scelti, id]; rerender();
+    } else if (act === "vt-copia") {
+      if (VT && VT.persone) copia(testoVT(), "Elenco");
     } else if (act === "prova-off") {
       S.prova = ""; salva(); toast("Torniamo a oggi"); rerender();
     } else if (act === "svuota-personali") {
@@ -4922,6 +4999,10 @@
       })();
     } else if (f.id === "g-rinomina") {
       azioneGruppo(() => rpc("admin_gruppo", { p_token: token(), p_nome: v("g-nn").trim(), p_nuovo_codice: false }), "Nome aggiornato");
+    } else if (f.id === "vt-cerca") {
+      const nome = v("vt-nome").trim().replace(/\s+/g, " "), cognome = v("vt-cognome").trim().replace(/\s+/g, " "), anno = Number(v("vt-anno")) || null;
+      if (!nome || !cognome) { toast("Scrivi nome e cognome"); return; }
+      verificaTempi(nome, cognome, anno && anno >= 2005 && anno <= 2100 ? anno : null, document.getElementById("vt-app").checked);
     } else if (f.id === "tempi-cerca") {
       const nome = v("tc-nome").trim().replace(/\s+/g, " "), cognome = v("tc-cognome").trim().replace(/\s+/g, " ");
       if (!nome || !cognome) { toast("Scrivi nome e cognome"); return; }

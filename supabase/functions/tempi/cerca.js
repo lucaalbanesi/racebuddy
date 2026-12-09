@@ -242,14 +242,38 @@ export const dataRoma = (iso) => { const d = new Date(iso); return isNaN(d) ? ""
 /** Dalla ricerca eventi di ENDU l'edizione della gara: corsa su strada, classifica pubblicata su ENDU, entro un giorno
  *  dalla data e, se il nome ha parole che lo distinguono, almeno una in comune. Tra più candidate: la data giusta, poi il punteggio. */
 export function scegliEdizioneEndu(items, gara) {
-  const voglio = paroleGara(gara.nome);
+  return edizioniEndu(items, gara)[0] || null;
+}
+/** Stessa città (FIDAL dà solo la città): uguale, o una contenuta nell'altra ("Roma" e "Roma Ostia"). */
+export const stessaCitta = (a, b) => { const x = chiave(a), y = chiave(b); return !!x && !!y && (x === y || ` ${x} `.includes(` ${y} `) || ` ${y} `.includes(` ${x} `)); };
+/** Le edizioni candidate, dalla più probabile. Con il nome della gara: una parola in comune. Senza nome (gara trovata su
+ *  FIDAL, che dà data e città): stessa città e su strada (niente trail); possono essere più d'una (mezza e maratona lo
+ *  stesso giorno), il percorso giusto lo sceglie la distanza. */
+export function edizioniEndu(items, gara) {
+  const voglio = paroleGara(gara.nome), perCitta = !voglio.length && !!gara.luogo;
   const ok = (items || []).filter((e) => e && e.id && e.results && e.results.type === "dynamic"
     && (!e.sport || e.sport.id === "running")
     && Math.abs(giorni(dataRoma(e.date && e.date.from), gara.data)) <= 1
-    && (!voglio.length || paroleGara(e.name).some((w) => voglio.includes(w))));
+    && (perCitta ? stessaCitta(e.location && e.location.city, gara.luogo) && !/trail/.test((e.discipline && e.discipline.id) || "")
+      : !voglio.length || paroleGara(e.name).some((w) => voglio.includes(w))));
   ok.sort((a, b) => Math.abs(giorni(dataRoma(a.date.from), gara.data)) - Math.abs(giorni(dataRoma(b.date.from), gara.data)) || (b.score || 0) - (a.score || 0));
-  return ok[0] || null;
+  return ok;
 }
+/** Dalle gare trovate su FIDAL (data, città, distanza, tempo allo sparo) le gare da cercare su ENDU, dalla più recente,
+ *  senza quelle che l'app manda già col nome. `rif`: i tempi FIDAL, per controllare che il tempo ENDU sia della stessa
+ *  gara (il tempo effettivo non supera quello allo sparo e ne dista al massimo mezz'ora). */
+export const MAX_GARE_FIDAL = 10, MAX_GARE_ENDU = 12;
+export function gareDaFidal(persone, note = [], max = MAX_GARE_FIDAL) {
+  const per = new Map();
+  for (const p of persone || []) for (const r of p.risultati || []) {
+    if (!r.luogo || note.some((g) => g.data === r.data && g.distanza === r.distanza)) continue;
+    const k = `${r.data}|${r.distanza}|${chiave(r.luogo)}`;
+    if (!per.has(k)) per.set(k, { nome: "", luogo: r.luogo, data: r.data, distanza: r.distanza, ...(r.km_reali ? { km: r.km_reali } : {}), rif: [] });
+    per.get(k).rif.push(r.secondi);
+  }
+  return [...per.values()].sort((a, b) => (a.data < b.data ? 1 : -1)).slice(0, max);
+}
+export const tempoCoerente = (sec, rif) => !rif || !rif.length || rif.some((f) => sec <= f + 60 && f - sec <= 1800);
 /** Km di un percorso di ENDU dal nome ("Marathon" 42,195; "Half Marathon", "Mezza", "21K" 21,0975; "10 Km" 10; "Family run 3 km" 3). */
 export function kmPercorsoEndu(nome) {
   const n = chiave(nome);
@@ -285,6 +309,7 @@ export function leggiEndu(items, nome, edizione, percorso, gara) {
     if (!voglio.length || !voglio.every((w) => chi.includes(w))) continue;
     const sec = secondi(conReal ? c.realTime : (c.realTime || c.officialTime));
     if (!sec) continue;
+    if (!tempoCoerente(sec, gara.rif)) continue;
     out.push({ data: gara.data, gara: String(edizione.name || "").trim().slice(0, 120), luogo: (edizione.location && edizione.location.city) || "",
       km: gara.km || percorso.km, tempo: hms(sec), secondi: sec, societa: String(c.teamName || "").trim(), categoria: String(c.category || "").slice(0, 12),
       nato: /^\d{4}$/.test(c.yearOfBirth || "") ? c.yearOfBirth : "", nomeEndu: `${it.firstName || ""} ${it.lastName || ""}`.trim() });
@@ -398,16 +423,21 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     finally { clearTimeout(t); }
   };
   // Edizione e percorso di una gara su ENDU (una volta per richiesta: il direttivo cerca tanti soci sulla stessa gara)
+  // Con il nome: ricerca per nome. Senza (gara da FIDAL): tutte le gare di quei giorni (una richiesta per data, in memoria)
+  // filtrate per città; si prova il percorso delle prime tre candidate.
+  const eventi = (q, memo) => { const k = `ev|${q}`; if (!memo.has(k)) memo.set(k, jsonEndu(`/api/events?${q}`)); return memo.get(k); };
   function trovaEndu(gara, memo) {
-    const k = `${gara.data}|${gara.distanza}|${gara.km || ""}|${gara.nome}`;
+    const k = `${gara.data}|${gara.distanza}|${gara.km || ""}|${gara.nome}|${gara.luogo || ""}`;
     if (!memo.has(k)) memo.set(k, (async () => {
       const da = new Date(Date.parse(`${gara.data}T12:00:00Z`) - 864e5).toISOString().slice(0, 10), a = new Date(Date.parse(`${gara.data}T12:00:00Z`) + 864e5).toISOString().slice(0, 10);
-      const q = new URLSearchParams({ searchText: nomeRicercaEndu(gara.nome), dateFrom: da, dateTo: a, pageSize: "10" });
-      const ev = await jsonEndu(`/api/events?${q}`);
-      const edizione = scegliEdizioneEndu(ev && ev.items, gara);
-      if (!edizione) return null;
-      const percorso = scegliPercorsoEndu(await jsonEndu(`/api/results/events/${edizione.id}/settings`), gara);
-      return percorso ? { edizione, percorso } : null;
+      const q = gara.nome ? new URLSearchParams({ searchText: nomeRicercaEndu(gara.nome), dateFrom: da, dateTo: a, pageSize: "10" })
+        : new URLSearchParams({ dateFrom: da, dateTo: a, pageSize: "100" });
+      const ev = await eventi(q, memo);
+      for (const edizione of edizioniEndu(ev && ev.items, gara).slice(0, 3)) {
+        const percorso = scegliPercorsoEndu(await jsonEndu(`/api/results/events/${edizione.id}/settings`), gara);
+        if (percorso) return { edizione, percorso };
+      }
+      return null;
     })());
     return memo.get(k);
   }
@@ -453,9 +483,16 @@ export function crea(env = {}, fetchImpl = fetch, adesso = () => new Date()) {
     return personeMview(gare, chi);
   }
 
-  // ENDU solo se l'app manda le gare (lavora gara per gara): è la prima fonte, con il tempo effettivo.
+  // ENDU è la prima fonte (tempo effettivo) ma lavora gara per gara: cerca sulle gare che manda l'app (col nome) e su
+  // quelle trovate su FIDAL (data, città, distanza), che serve solo a sapere dove ha corso. Nome e tempo li dà ENDU;
+  // se ENDU non ha la gara resta il risultato FIDAL.
   async function cerca(nome, cognome, anno, codice, gare = []) {
-    const fonti = { ...(gare.length ? { endu: cercaEndu(nome, cognome, gare) } : {}), gpl: cercaGpl(nome, cognome, anno), fidal: cercaFidal(nome, cognome, codice), mview: cercaMview(nome, cognome, anno) };
+    // GPL e MarathonView partono subito; ENDU aspetta FIDAL, che gli dice dove cercare. In tutto al massimo 12 gare su
+    // ENDU: prima quelle dell'app (col nome), poi le più recenti trovate su FIDAL.
+    const gpl = cercaGpl(nome, cognome, anno), mview = cercaMview(nome, cognome, anno), fidal = cercaFidal(nome, cognome, codice);
+    const daFidal = (await fidal.catch(() => [])).map((p) => ({ ...p, risultati: p.risultati.filter((r) => !anno || r.data.startsWith(String(anno))) }));
+    const tutte = [...gare, ...gareDaFidal(daFidal, gare, Math.max(0, MAX_GARE_ENDU - gare.length))];
+    const fonti = { ...(tutte.length ? { endu: cercaEndu(nome, cognome, tutte) } : {}), gpl, fidal, mview };
     const esiti = await Promise.allSettled(Object.values(fonti)), stato = {}, errori = {}, persone = [];
     Object.keys(fonti).forEach((k, i) => {
       stato[k] = esiti[i].status === "fulfilled" ? "ok" : esiti[i].reason && esiti[i].reason.bloccato ? "bloccato" : "errore";
