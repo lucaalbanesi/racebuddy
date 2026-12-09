@@ -186,7 +186,7 @@ function pianifica(ctx) {
   const corsaOggi = gare.find((g) => g.data === oggi && !spunte[`${g.id}:P051`] && !gia(`dopo:${g.id}`) && !certificata(g));
   if (pref.gara && corsaOggi && ora === oraDopo(corsaOggi, schede[corsaOggi.id])) {
     segna(`dopo:${corsaOggi.id}`);
-    return { invio: { title: `Com'è andata la ${titolo(corsaOggi.nome)}?`, body: "Verifica il tuo risultato: lo cerchiamo nelle classifiche, su Strava o su ENDU, e lo segni con un tocco.", url: `./#/risultato/${encodeURIComponent(corsaOggi.id)}`, tag: `dopo-${corsaOggi.id}` }, stato };
+    return { invio: { title: `Com'è andata la ${titolo(corsaOggi.nome)}?`, body: "Il tuo tempo lo cerchiamo noi nelle classifiche: lo segni con un tocco.", url: `./#/risultato/${encodeURIComponent(corsaOggi.id)}`, tag: `dopo-${corsaOggi.id}` }, stato };
   }
   if (pref.gara && garaDomani && ora === 19 && !gia(`vigilia:${garaDomani.id}`)) {
     const s = schede[garaDomani.id] || {}, m = ctx.meteoGara && ctx.meteoGara(garaDomani, s.partenza);

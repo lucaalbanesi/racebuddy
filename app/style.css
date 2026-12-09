@@ -815,3 +815,20 @@ dialog.foglio::backdrop { background: rgba(16, 22, 31, .5); }
 .sc-tab > div { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 10px; align-items: start; padding: 10px 12px; }
 .sc-tab > div + div { border-top: 1px solid var(--line2); }
 .sc-tab-pc { font: 700 24px/1 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
+
+/* Fine gara (dicembre 2026): "Segna un risultato" in Gare, accanto al titolo, come una notifica */
+.btn-segna { position: relative; min-height: 44px; min-width: 44px; padding: 0 14px 0 12px; border-radius: 22px; background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); color: var(--accent-strong); display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.btn-segna svg { color: var(--accent); }
+.btn-segna:not(:has(span)) { padding: 0; }
+.btn-segna .badge-n { position: absolute; top: -6px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--accent); color: #fff; font-size: 12px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); }
+/* "Cosa succede ora": tre righe con l'icona di stato */
+.fatto-riga { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line2); }
+.fatto-riga:last-child { border-bottom: 0; }
+.fatto-testo { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.fatto-ico { width: 28px; height: 28px; border-radius: 14px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-weight: 700; background: var(--line2); color: var(--fg2); }
+.fatto-ico.ok { background: var(--ok-soft); color: var(--ok); }
+.fatto-ico.da-fare, .fatto-ico.attesa { background: var(--accent-soft); color: var(--accent-strong); }
+details.manda-ref > summary { list-style: none; text-align: center; }
+details.manda-ref > summary::-webkit-details-marker { display: none; }
+details.manda-ref > summary { display: flex; width: 100%; }
+.field[hidden] { display: none; }

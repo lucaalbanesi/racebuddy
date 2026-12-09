@@ -1182,7 +1182,7 @@
   function vistaVuota(concluse) {
     const o = oggi(), pil = L.pillola(D.pillole, "nessuna", "21", o, Number(o.slice(5, 7)));
     return `${bannerProva()}<header class="head"><div><span class="eyebrow">${esc(L.fmtGiorno(o))}</span><h1>${S.profilo.nome ? "Ciao, " + esc(S.profilo.nome.trim().split(/\s+/)[0]) : "Buongiorno"}</h1></div>${pulsanteBuddy()}</header>
-      ${cardEntra() || cardPrepara()}${cardScarpiera()}
+      ${cardSenzaRisultato()}${cardEntra() || cardPrepara()}${cardScarpiera()}
       <a class="card dark" href="#/gare" style="text-decoration:none;font-weight:inherit"><span class="eyebrow">${concluse ? "Tutte le tue gare sono concluse" : "Nessuna gara in vista"}</span><span style="font:700 24px/1.1 var(--display)">${concluse ? "Qual è la prossima?" : "Scegli la tua prossima gara"}</span><span class="sub">Ti preparo la strada fino al via: cosa fare e quando, info gara, borsa ›</span></a>
       ${cardMeteo()}
       ${cardInvitoPB()}
@@ -1228,8 +1228,8 @@
       blocco += `<section class="card"><h2>Da fare oggi</h2><span class="small">Niente di speciale oggi.${prossima ? ` Prossima cosa: <b>${esc(prossima.titolo)}</b> (${esc(L.fmtGiorno(prossima.data))}).` : ""}</span></section>`;
     }
     blocco = cardDallaGara() + blocco;
-    const daRaccontare = garaDaRaccontare();
-    if (daRaccontare) blocco = `<a class="card dark" href="#/risultato/${encodeURIComponent(daRaccontare.id)}" style="text-decoration:none;font-weight:inherit"><span class="eyebrow">Dopo la gara</span><span style="font:700 24px/1.1 var(--display)">Com'è andata la ${esc(titoloGara(daRaccontare.nome))}?</span><span class="sub">Segna il tuo tempo${S.gruppo && S.gruppo.dentro ? " e condividilo con il gruppo" : ""} ›</span></a>` + blocco;
+    const senza = cardSenzaRisultato();
+    if (senza) blocco = senza + blocco;
     if (recuperi) blocco += `<a class="card soft" href="${urlGara(obiettivo.id, "preparazione")}" style="text-decoration:none;color:inherit"><span class="between"><span class="title">Hai ${recuperi} ${recuperi === 1 ? "cosa" : "cose"} da recuperare</span><span aria-hidden="true">›</span></span><span class="small">Ti sei iscritto a preparazione iniziata.</span></a>`;
     if (focus.mancano >= 0 && focus.mancano <= 2) blocco += `<a class="btn block" href="${urlGara(focus.id, "borsa")}">Apri la checklist della borsa</a>`;
     blocco += cardInvitoPB();
@@ -1290,7 +1290,7 @@
     const estero = (D.estero || []).length > 0;
     const vista = ["mie", "italia", "estero"].includes(param.v) && (param.v !== "estero" || estero) ? param.v : param.q || param.d || !(mie.length || archivio.length || L.nelMirino(S.mirino, o).length) ? "italia" : "mie";
     const seg = (k, l) => `<a href="#/gare?v=${k}" ${vista === k ? 'aria-current="page"' : ""}>${l}</a>`;
-    const testa = `${bannerProva()}<header class="head"><h1>Gare</h1></header>
+    const testa = `${bannerProva()}<header class="head" style="align-items:center"><h1>Gare</h1>${pulsanteSegna()}</header>
       <nav class="seg" aria-label="Gare">${seg("mie", `Le mie${mie.length ? " · " + mie.length : ""}`)}${seg("italia", "Italia")}${estero ? seg("estero", "Circuiti") : ""}</nav>`;
     if (vista === "mie") return testa + vistaLeMieGare(o, mie, archivio);
     if (vista === "estero") return testa + vistaEstero(param, o);
@@ -1564,7 +1564,7 @@
         ${g.tempo && kmDellaGara(g) ? `<span class="sub" style="font-size:12px;opacity:.85">${esc(testoPasso(kmDellaGara(g), L.leggiTempo(g, g.tempo).tempo))}</span>` : ""}</div>
         <div style="text-align:right">${n > 0 ? `<div class="big" style="font-size:44px">${n}</div><span class="sub">${n === 1 ? "giorno" : "giorni"}</span>` : `<span class="pill navy">${n === 0 ? "oggi!" : "conclusa"}</span>`}</div></div>
         ${n >= 0 ? `${barraFasi(g, true)}<span class="sub">${f.id === "prima" ? "Preparazione non ancora iniziata" : `Fase: <b style="color:#fff">${esc(f.nome)}</b>`}</span>` : ""}</section>
-      ${daSegnare(g, o) ? `<a class="card soft" href="#/risultato/${encodeURIComponent(g.id)}" style="text-decoration:none;color:inherit;font-weight:inherit"><span class="title">${ris ? `Il tuo tempo: ${esc(ris.tempo)}${ris.pb ? " · personale!" : ""}` : g.esito ? ESITO[g.esito] : "Com'è andata?"}</span><span class="small">${ris ? "Modifica o condividi ›" : g.esito ? "Cambia ›" : "Segna il tuo tempo ›"}</span></a>` : ""}
+      ${daSegnare(g, o) ? `<a class="card soft" href="#/risultato/${encodeURIComponent(g.id)}" style="text-decoration:none;color:inherit;font-weight:inherit"><span class="title">${ris ? `Il tuo tempo: ${esc(ris.tempo)}${ris.pb ? " · personale!" : ""}` : g.esito ? ESITO[g.esito] : "Com'è andata?"}</span><span class="small">${ris ? "Modifica ›" : g.esito ? "Cambia ›" : "Segna il tuo tempo ›"}</span></a>` : ""}
       ${n >= 0 ? riquadriTop(g, false) : ""}
       ${cardStagioneGara(g, fatte, tot)}
       ${riquadroNovita(g)}
@@ -1893,7 +1893,7 @@
       S.gruppo.dati = d; S.gruppo.aggiornato = new Date().toISOString(); localStorage.setItem(KEY, JSON.stringify(S));
       aggiornaClassifiche();
       if (G().unione) rpc("mia_unione", { p_token: token() }).then((j) => { if (j && !j.richiesta) { delete G().unione; salva(); toast("Profili uniti: ritrovi i tuoi dati nel gruppo"); aggiornaGruppo(true); rerender(); } }).catch(() => {});
-      if (prima !== JSON.stringify(d) && /^#\/(gruppo|risultato)/.test(location.hash)) rerender();
+      if (prima !== JSON.stringify(d) && /^#\/(gruppo|risultato|fatto)/.test(location.hash)) rerender();
     } catch (e) {
       if (/non sei in un gruppo/.test(e.message)) { S.gruppo = { token: S.gruppo.token }; salva(); toast("Non fai più parte del gruppo"); rerender(); }
       else if (!silenzioso) toast("Gruppo non raggiungibile: riprova tra poco");
@@ -1946,7 +1946,7 @@
       localStorage.setItem(KEY, JSON.stringify(S));
       sincronizzaStagione();
       proponiEntra();
-      if (prima !== JSON.stringify([d, S.gruppo.st || null, S.gruppo.quote || null]) && (!location.hash || /^#\/(gruppo|risultato|io|entra|oggi)/.test(location.hash))) rerender();
+      if (prima !== JSON.stringify([d, S.gruppo.st || null, S.gruppo.quote || null]) && (!location.hash || /^#\/(gruppo|risultato|fatto|io|entra|oggi)/.test(location.hash))) rerender();
     } catch (e) { /* database non ancora aggiornato o rete assente: restano i dati di prima */ }
   }
   // Impronta del codice (sha256 esadecimale, come public._hash): va con le notifiche solo per chi partecipa.
@@ -3329,9 +3329,23 @@
 
   // ---------------------------------------------------------------- risultato dopo la gara
   const fmtDiff = (s) => { s = Math.abs(s); const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60; return h ? `${h}:${String(m).padStart(2, "0")}:${String(x).padStart(2, "0")}` : `${m}:${String(x).padStart(2, "0")}`; };
-  function garaDaRaccontare() {
-    const o = oggi();
-    return S.gare.filter((g) => (cicloGara(g, o) === "postgara" || (g.data === o && daSegnare(g, o))) && !(S.risultati || {})[g.id] && !g.esito).sort((a, b) => (a.data < b.data ? 1 : -1))[0] || null;
+  // Gare corse senza risultato (dicembre 2026): ultimi 30 giorni, anche se già in archivio (L.senzaRisultato).
+  const gareSenzaRisultato = () => L.senzaRisultato(S.gare, oggi(), S.risultati || {}, (g) => daSegnare(g));
+  // In Oggi una sola scheda: con una gara "Com'è andata la …?" (apre il tempo), con più gare "Hai N gare senza risultato"
+  // (apre "Quale gara?").
+  function cardSenzaRisultato() {
+    const l = gareSenzaRisultato();
+    if (!l.length) return "";
+    const stile = `style="text-decoration:none;font-weight:inherit"`;
+    if (l.length === 1) return `<a class="card dark" href="#/risultato/${encodeURIComponent(l[0].id)}" ${stile}><span class="eyebrow">Dopo la gara</span><span style="font:700 24px/1.1 var(--display)">Com'è andata la ${esc(titoloGara(l[0].nome))}?</span><span class="sub">Segna il tuo tempo ›</span></a>`;
+    const nomi = l.slice(0, 3).map((g) => `${titoloGara(g.nome)} (${L.fmtBreve(g.data)})`).join(", ") + (l.length > 3 ? ` e altre ${l.length - 3}` : "");
+    return `<a class="card dark" href="#/segna" ${stile}><span class="eyebrow">Dopo la gara</span><span style="font:700 24px/1.1 var(--display)">Hai ${l.length} gare senza risultato</span><span class="sub">${esc(nomi)}</span><span style="font-weight:700">Segna i tuoi tempi ›</span></a>`;
+  }
+  // In Gare, accanto al titolo, come una notifica: quante gare senza risultato; senza, la sola bandierina.
+  function pulsanteSegna() {
+    const n = gareSenzaRisultato().length;
+    return n ? `<a class="btn-segna" href="#/segna" aria-label="${n} ${n === 1 ? "gara" : "gare"} senza risultato: segna un risultato">${ICO.bandiera}<span>${n} senza risultato</span><span class="badge-n" aria-hidden="true">${n}</span></a>`
+      : `<a class="btn-segna" href="#/segna" aria-label="Segna un risultato">${ICO.bandiera}</a>`;
   }
   // ---------------------------------------------------------------- immagine del risultato da condividere
   // Tutto sul telefono: la foto scelta e l'immagine non vanno online.
@@ -3390,7 +3404,7 @@
     const chip = (k, v, l) => `<button class="chip" data-act="cnd" data-k="${k}" data-v="${v}" aria-pressed="${CND[k] === v}">${l}</button>`;
     const sfondo = (v, l, cls) => `<button class="cnd-sfondo ${cls}" data-act="cnd" data-k="stile" data-v="${v}" aria-pressed="${CND.stile === v}">${l}</button>`;
     const interr = (k, l, sub) => `<label class="check" style="border:0;padding:6px 0"><input type="checkbox" data-act-change="cnd-flag" data-k="${k}" ${CND[k] ? "checked" : ""}><span><span class="t">${l}</span>${sub ? `<br><span class="d">${sub}</span>` : ""}</span></label>`;
-    return `${bannerProva()}<header class="head-back">${back(urlGara(id))}<div style="min-width:0"><span class="eyebrow">${esc(titoloGara(g.nome))} · ${esc(L.fmtBreve(g.data))}</span><h1 style="font-size:28px">Condividi il risultato</h1></div></header>
+    return `${bannerProva()}<header class="head-back">${back(`#/fatto/${encodeURIComponent(id)}`)}<div style="min-width:0"><span class="eyebrow">${esc(titoloGara(g.nome))} · ${esc(L.fmtBreve(g.data))}</span><h1 style="font-size:28px">Condividi il risultato</h1></div></header>
       <div class="cnd-anteprima ${CND.formato}"><canvas id="cnd-canvas" width="1080" height="1920" role="img" aria-label="Anteprima dell'immagine del risultato"></canvas></div>
       <section style="display:flex;flex-direction:column;gap:8px"><h2>Formato</h2><div class="grid2">${chip("formato", "storia", "Storia")}${chip("formato", "quadrato", "Quadrato")}</div></section>
       <section style="display:flex;flex-direction:column;gap:8px"><h2>Sfondo</h2><div class="row" style="flex-wrap:wrap">${sfondo("blu", "Blu", "blu")}${sfondo("arancio", "Arancio", "arancio")}${sfondo("chiaro", "Chiaro", "chiaro")}${sf ? sfondo("citta", esc(nomeLuogo(g.luogo)), "citta") : ""}
@@ -3403,39 +3417,191 @@
       <p class="sub">L'immagine si crea su questo telefono: non va online niente.</p>`;
   }
 
+  // Salva il tempo di una gara sul telefono (S.risultati) e aggiorna il personale. Il confronto è con il personale di PRIMA
+  // di questa gara: se la si risalva (o corregge), non si confronta con sé stessa; altra distanza (g.km): niente personale,
+  // il tempo resta solo sulla gara. `dati`: testo e debrief (se assenti restano quelli di prima), fonte del tempo.
+  function salvaTempo(g, tempo, sec, dati = {}) {
+    const id = g.id;
+    S.pb = S.pb || {}; S.risultati = S.risultati || {};
+    const r0 = S.risultati[id], att = g.km ? null : S.pb[g.distanza];
+    const daQuesta = att && att.gara === g.nome && att.data === g.data;
+    const prec = g.km ? null : r0 && "precedente" in r0 ? r0.precedente : daQuesta ? null : att || null;
+    const pb = !g.km && (!prec || sec < prec.secondi);
+    const testo = "testo" in dati ? dati.testo : (r0 && r0.testo) || "";
+    const debrief = "debrief" in dati ? dati.debrief : r0 && r0.debrief;
+    const fonte = dati.fonte || (r0 && r0.fonte) || "";
+    S.risultati[id] = { tempo, secondi: sec, testo, pb, precedente: prec ? { tempo: prec.tempo, secondi: prec.secondi, gara: prec.gara || "", data: prec.data || "" } : null,
+      salvato: (r0 && r0.salvato) || oggi(), ...(fonte ? { fonte } : {}), ...(debrief && Object.values(debrief).some(Boolean) ? { debrief } : {}) };
+    delete g.esito; delete g.esitoData;
+    if (pb) S.pb[g.distanza] = { tempo, secondi: sec, gara: g.nome, data: g.data };
+    else if (daQuesta && prec) S.pb[g.distanza] = { ...prec }; // corretto al ribasso: torna il personale di prima
+    S.spunte[`${id}:P051`] = true; salva();
+    // La bacheca del gruppo è nascosta per ora: il risultato resta sul telefono, il personale va in classifica con sincronizzaPBGruppo.
+    return { pb, prec, sec };
+  }
+  const toastTempo = ({ pb, prec, sec }) => (pb && prec ? `Nuovo personale! −${fmtDiff(prec.secondi - sec)}` : pb ? "Primo tempo registrato" : "Tempo salvato");
+  // Confronto con il personale di prima di questa gara, in una riga
+  const SULLA = { "10": "sui 10 km", "21": "sulla mezza", "42": "sulla maratona" };
+  const fmtScarto = (s) => (s < 60 ? `${s} ${s === 1 ? "secondo" : "secondi"}` : fmtDiff(s));
+  function rigaPersonale(g, sec) {
+    if (g.km) return `Gara di ${L.etichettaDist(g)}: il tempo resta qui, non diventa un personale`;
+    const r0 = (S.risultati || {})[g.id], att = (S.pb || {})[g.distanza];
+    const prec = r0 && "precedente" in r0 ? r0.precedente : att && !(att.gara === g.nome && att.data === g.data) ? att : null;
+    if (!prec) return `Il tuo primo tempo ${SULLA[g.distanza]}`;
+    const d = sec - prec.secondi, pt = fmtSec(prec.secondi);
+    return d < 0 ? `Nuovo personale ${SULLA[g.distanza]}: ${fmtScarto(-d)} meno del tuo ${pt}` : d === 0 ? `Uguale al tuo personale (${pt})` : `A ${fmtScarto(d)} dal tuo personale ${SULLA[g.distanza]} (${pt})`;
+  }
+  // Omonimi veri: più persone dalla stessa fonte (la stessa persona compare una volta per fonte)
+  const conOmonimi = (P) => { const n = {}; for (const p of P || []) n[p.fonte] = (n[p.fonte] || 0) + 1; return Object.values(n).some((x) => x > 1); };
+  const ETICHETTA_EFFETTIVO = { endu: "tempo effettivo", gpl: "tempo effettivo", mview: "tempo netto" };
+
+  // "Com'è andata?" (dicembre 2026): senza tempo, l'app cerca da sola nelle classifiche (ENDU prima, poi Gare Podistiche
+  // Lazio, MarathonView; mai il tempo allo sparo di FIDAL: L.tempoProposto) e propone il tempo trovato con un tocco solo
+  // ("È il mio tempo: salva"). Il tempo dell'orologio si scrive sotto; con un tempo già salvato si modifica (con due parole
+  // e bilancio). Salvare porta sempre a "Cosa succede ora" (#/fatto/id).
   function vistaRisultato(id, param = {}) {
     const g = S.gare.find((x) => x.id === id);
     if (!g) return `<p class="sub">Gara non trovata.</p>`;
-    const r = (S.risultati || {})[id] || {}, pb = (S.pb || {})[g.distanza];
-    const inGruppo = S.gruppo && S.gruppo.dentro;
-    setTimeout(() => stravaRisultato(id), 0);
+    const r = (S.risultati || {})[id] || {};
     if (clOn()) setTimeout(aggiornaClassifiche, 0);
     // Da "Le mie gare in classifica": la freccia torna lì e la pagina scorre fino alla scheda con i punti
-    if (param.da === "mie") setTimeout(() => { const el = document.getElementById("scheda-cl"); if (el) el.scrollIntoView({ block: "start", behavior: "smooth" }); }, 60);
-    return `${bannerProva()}<header class="head-back">${back(param.da === "mie" ? "#/gruppo/mie" : "#/oggi")}<div><span class="eyebrow">${esc(titoloGara(g.nome))} · ${esc(L.fmtGiorno(g.data))}</span><h1 style="font-size:30px">Com'è andata?</h1></div></header>
+    if (param.da === "mie" || param.da === "fatto") setTimeout(() => { const el = document.getElementById("scheda-cl"); if (el) el.scrollIntoView({ block: "start", behavior: "smooth" }); }, 60);
+    const torna = param.da === "mie" ? "#/gruppo/mie" : param.da === "segna" ? "#/segna" : param.da === "fatto" ? `#/fatto/${encodeURIComponent(id)}` : "#/oggi";
+    const testa = `${bannerProva()}<header class="head-back">${back(torna)}<div><span class="eyebrow">${esc(titoloGara(g.nome))} · ${esc(L.fmtGiorno(g.data))}</span><h1 style="font-size:30px">Com'è andata?</h1></div></header>`;
+    const esiti = `<section class="card" aria-label="Com'è finita"><span class="title" style="font-size:16px">Segna com'è finita</span>
+        <div class="chips" role="group" aria-label="Esito della gara">${Object.entries(ESITO).map(([k, l]) => `<button class="chip" data-act="esito" data-id="${esc(id)}" data-v="${k}" aria-pressed="${g.esito === k && !r.tempo}">${l}</button>`).join("")}</div></section>`;
+    // Con il tempo già salvato: lo si modifica, con due parole e bilancio
+    if (r.tempo) return `${testa}
       <form id="risultato" data-id="${esc(id)}" style="display:flex;flex-direction:column;gap:12px">
       <section class="card" style="align-items:center;text-align:center"><span class="eyebrow" id="ris-tempo-l">Il tuo tempo effettivo</span>
-        ${campoTempo("ris-tempo", g, param.t || r.tempo || tempoCertificato(g), "ris-tempo-l", true)}
-        ${!param.t && !r.tempo && tempoCertificato(g) ? `<span class="small" style="color:var(--accent-strong);font-weight:700">Tempo certificato nelle classifiche del gruppo: controllalo e salva.</span>` : ""}
-        ${param.t && FONTE_TEMPI[param.f] ? `<span class="small" style="color:var(--accent-strong);font-weight:700">${param.f === "endu" ? "Tempo effettivo" : "Tempo"} da ${FONTE_TEMPI[param.f]}: controllalo e salva.</span>` : ""}
-        <div id="ris-strava" style="width:100%"></div>
-        ${r.tempo ? "" : `<div class="trova-tempo" aria-label="Trova il tuo tempo effettivo"><span class="small muted">Non ce l'hai sotto mano? Cercalo:</span><div class="cat-chips">
-          ${C().tempi ? `<a class="chip" href="#/tempi?gara=${encodeURIComponent(id)}">Classifiche</a>` : ""}
-          ${S.strava && S.strava.attivo ? `<button type="button" class="chip" data-act="ris-strava-cerca" data-id="${esc(id)}">Strava</button>` : ""}
-</div>
-          <span class="small muted">Classifiche: ENDU (prima, col tempo effettivo), Gare Podistiche Lazio, FIDAL e, per le maratone all'estero, MarathonView.</span></div>`}
-        <span class="small muted" id="ris-pb">${g.km ? `Gara di ${esc(L.etichettaDist(g))}: il tempo resta qui, non diventa un personale` : pb ? `Il tuo personale: ${esc(L.leggiTempo(g, pb.tempo).tempo || pb.tempo)}` : "Solo numeri: si passa da solo alla casella dopo"}</span></section>
+        ${campoTempo("ris-tempo", g, r.tempo, "ris-tempo-l", true)}
+        <span class="small muted">${esc(rigaPersonale(g, r.secondi))}</span></section>
       <div class="field"><label for="ris-testo">Due parole <span class="muted">(facoltativo)</span></label><textarea class="input" id="ris-testo" maxlength="280" placeholder="es. Crisi al 16, poi il traguardo mi ha tirato su.">${esc(r.testo || "")}</textarea></div>
       ${bilancio(r.debrief || {})}
-      ${inGruppo && !g.km && GD() && GD().io && GD().io.mostra_pb !== false ? `<p class="sub">Se è un nuovo personale, si aggiorna anche nella classifica del gruppo.</p>` : ""}
       <button class="btn block" type="submit">Salva</button>
-      ${r.tempo ? `<a class="btn ghost block" href="#/condividi/${encodeURIComponent(id)}">Crea l'immagine da condividere</a>` : ""}
       </form>
-      ${cardRisultatoCl(g, r)}
-      <section class="card" aria-label="Non l'hai finita"><span class="title" style="font-size:16px">Non hai un tempo?</span>
-        <div class="chips" role="group" aria-label="Esito della gara">${Object.entries(ESITO).map(([k, l]) => `<button class="chip" data-act="esito" data-id="${esc(id)}" data-v="${k}" aria-pressed="${g.esito === k && !r.tempo}">${l}</button>`).join("")}</div>
-        <span class="small muted">La gara va in archivio dal giorno dopo, come con il tempo.</span></section>`;
+      ${cardRisultatoCl(g, r)}${esiti}`;
+    // Senza tempo: prima la ricerca automatica
+    const { nome, cognome } = nomeTempi(), anno = Number(g.data.slice(0, 4));
+    const cerca = !!(C().tempi && nome && cognome && !param.t), chiave = cerca ? chiaveTempi(nome, cognome, anno, g.id) : null;
+    if (cerca && (!TEMPI || TEMPI.chiave !== chiave)) setTimeout(() => cercaTempi(nome, cognome, anno, g.id), 0);
+    const pronto = cerca && TEMPI && TEMPI.chiave === chiave && !TEMPI.carico;
+    let proposta = "", aperto = true;
+    if (cerca && !pronto) {
+      aperto = false;
+      proposta = `<section class="card" aria-live="polite" aria-busy="true"><div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="title">Cerco il tuo tempo</span></div><span class="small muted">Nelle classifiche ufficiali, a nome di ${esc(nome)} ${esc(cognome)}: qualche secondo.</span><div class="meter attesa" aria-hidden="true"><div></div></div></section>`;
+    } else if (pronto && !TEMPI.errore) {
+      const uniti = L.tempiUniti(TEMPI.persone || [], TEMPI.scelti || []), tr = L.tempoProposto(L.tempiDellaGara(uniti, g));
+      const omonimi = conOmonimi(TEMPI.persone);
+      if (tr) {
+        aperto = false;
+        const lt = L.leggiTempo(g, tr.tempo), et = ETICHETTA_EFFETTIVO[tr.fonte];
+        proposta = `<section class="card soft" style="align-items:center;text-align:center;gap:10px"><span class="eyebrow" style="color:var(--accent-strong)">Trovato su ${esc(FONTE_TEMPI[tr.fonte] || tr.fonte)}${et ? " · " + et : ""}</span>
+          <span class="big" style="font-size:56px">${esc(lt.secondi ? fmtSec(lt.secondi) : tr.tempo)}</span>
+          ${lt.secondi ? `<span class="small muted">${esc(rigaPersonale(g, lt.secondi))}</span>` : ""}
+          <button class="btn block" data-act="tempi-usa" data-gara="${esc(id)}" data-id="${esc(tr.id)}">È il mio tempo: salva</button>
+          ${omonimi ? `<a class="small" href="#/tempi?gara=${encodeURIComponent(id)}" style="font-weight:700">Controlla gli omonimi ›</a>` : ""}</section>`;
+      } else {
+        const estero = /^E-/.test(g.id);
+        proposta = `<section class="card soft" style="gap:6px"><span class="title" style="font-size:17px">${estero ? "La classifica arriva di solito entro qualche giorno" : "La classifica esce di solito in giornata"}</span>
+          <span class="small">Intanto scrivi il tempo del tuo orologio: lo puoi sempre cercare di nuovo da qui.</span>
+          <div class="row" style="gap:14px;flex-wrap:wrap"><button class="linkbtn small" data-act="ris-riprova" style="font-weight:700">Cerca di nuovo</button>${omonimi || ((TEMPI.persone || []).length && !(TEMPI.scelti || []).length) ? `<a class="small" href="#/tempi?gara=${encodeURIComponent(id)}" style="font-weight:700">Scegli chi sei tra gli omonimi ›</a>` : ""}</div></section>`;
+      }
+    } else if (pronto && TEMPI.errore) {
+      proposta = `<section class="card soft" style="gap:6px"><span class="title" style="font-size:17px">Scrivi il tempo del tuo orologio</span><span class="small">Le classifiche ora non rispondono: le puoi cercare di nuovo più tardi.</span><button class="linkbtn small" data-act="ris-riprova" style="font-weight:700;align-self:flex-start">Cerca di nuovo</button></section>`;
+    } else if (C().tempi) {
+      proposta = `<a class="card soft link-card" href="#/tempi?gara=${encodeURIComponent(id)}" style="text-decoration:none;color:inherit"><span class="title" style="font-size:16px">Cerca il tuo tempo nelle classifiche ›</span><span class="small">Scrivi nome e cognome come nelle classifiche: poi la ricerca parte da sola.</span></a>`;
+    }
+    const manuale = `<form id="risultato" data-id="${esc(id)}" style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;margin-top:8px">
+        <span class="eyebrow" id="ris-tempo-l">Il tuo tempo</span>
+        ${campoTempo("ris-tempo", g, param.t || tempoCertificato(g), "ris-tempo-l", true)}
+        <button class="btn block" type="submit">Salva</button></form>`;
+    return `${testa}${proposta}
+      <details class="card" ${aperto ? "open" : ""}><summary><span class="title" style="font-size:16px">Scrivi il tempo del tuo orologio</span></summary>${manuale}</details>
+      ${esiti}`;
   }
+  // "Segna un risultato" → "Quale gara?" (#/segna, dicembre 2026): le gare corse senza risultato (ultimi 30 giorni);
+  // per chi è nelle classifiche del gruppo anche le gare trovate nelle classifiche che nell'app non ci sono (ricerca
+  // generica per nome, L.gareDaAggiungere: "È mia" la aggiunge col tempo); "Aggiungi un'altra gara" (#/segna/nuova).
+  function vistaSegna() {
+    const lista = gareSenzaRisultato();
+    const mie = lista.length ? `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:4px">Le tue gare senza tempo</span>${lista.map((g, i) => `<a class="between link-card" href="#/risultato/${encodeURIComponent(g.id)}?da=segna" style="padding:10px 0;min-height:48px;${i ? "border-top:1px solid var(--line2)" : ""}"><span><b>${esc(titoloGara(g.nome))}</b><br><span class="small muted">${esc(L.fmtGiorno(g.data))} · ${esc(L.etichettaDist(g))}</span></span><span class="muted" aria-hidden="true">›</span></a>`).join("")}</section>` : "";
+    let trovate = "";
+    if (C().tempi && partecipo()) {
+      const { nome, cognome } = nomeTempi(), testaT = `<span class="eyebrow">Trovate nelle classifiche</span>`;
+      if (!nome || !cognome) trovate = `<a class="card link-card" href="#/tempi">${testaT}<span class="small">Scrivi nome e cognome come nelle classifiche: ti mostro le gare che hai corso e che non hai nell'app ›</span></a>`;
+      else {
+        const chiave = chiaveTempi(nome, cognome, null, null);
+        if (!TEMPI || TEMPI.chiave !== chiave) setTimeout(() => cercaTempi(nome, cognome, null, null), 0);
+        if (!TEMPI || TEMPI.chiave !== chiave || TEMPI.carico) trovate = `<section class="card" aria-busy="true">${testaT}<div class="row" style="gap:10px"><span class="spinner" aria-hidden="true"></span><span class="small">Cerco le gare che hai corso negli ultimi 30 giorni…</span></div></section>`;
+        else if (TEMPI.errore) trovate = `<section class="card">${testaT}<span class="small">Le classifiche ora non rispondono: riprova tra poco.</span></section>`;
+        else {
+          const nuove = L.gareDaAggiungere(L.tempiUniti(TEMPI.persone || [], TEMPI.scelti || []), S.gare, oggi());
+          const scegli = conOmonimi(TEMPI.persone) || ((TEMPI.persone || []).length && !(TEMPI.scelti || []).length);
+          trovate = `<section class="card" style="gap:10px">${testaT}<span class="small muted">Gare degli ultimi 30 giorni che non hai nell'app, a nome di <b style="color:var(--fg)">${esc(nome)} ${esc(cognome)}</b>.</span>
+            ${nuove.length ? nuove.map((r) => { const et = ETICHETTA_EFFETTIVO[r.fonte]; return `<div class="card-in" style="border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px">
+              <div class="between" style="align-items:flex-start;gap:10px"><span><b>${esc(L.nomeRisultato(r))}</b><br><span class="small muted">${esc(L.fmtGiorno(r.data))} · ${esc(r.km_reali ? `${L.fmtKm(r.km_reali)} km` : L.DIST_LABEL[r.distanza])} · ${esc(FONTE_TEMPI[r.fonte] || r.fonte)}</span></span>
+              <span style="text-align:right"><b class="pb-tempo">${esc(r.secondi ? fmtSec(r.secondi) : r.tempo)}</b>${et ? `<br><span class="small muted">${et}</span>` : ""}</span></div>
+              <button class="btn block" data-act="segna-mia" data-id="${esc(r.id)}">È mia: aggiungila col tempo</button></div>`; }).join("")
+              : `<span class="small">Le gare degli ultimi 30 giorni che trovo sono già tutte nell'app.</span>`}
+            <a class="small" href="#/tempi" style="font-weight:700">${scegli ? "Scegli chi sei tra gli omonimi ›" : "Cerca anche con un altro nome ›"}</a></section>`;
+        }
+      }
+    }
+    const altra = `<a class="card link-card between" href="#/segna/nuova" style="flex-direction:row;align-items:center;min-height:56px"><span><b>Aggiungi un'altra gara</b><br><span class="small muted">Nome, data e distanza, in un attimo</span></span><span class="muted" aria-hidden="true">›</span></a>`;
+    const vuoto = !lista.length && !trovate ? `<section class="card soft"><span class="small">Le tue gare degli ultimi 30 giorni hanno già il loro risultato. Per una gara che non hai nell'app, aggiungila qui sotto.</span></section>` : "";
+    return `${bannerProva()}<header class="head-back">${back("#/gare")}<div><span class="eyebrow">Segna un risultato</span><h1 style="font-size:30px">Quale gara?</h1></div></header>
+      ${vuoto}${mie}${trovate}${altra}`;
+  }
+  function vistaSegnaNuova() {
+    return `${bannerProva()}<header class="head-back">${back("#/segna")}<div><span class="eyebrow">Segna un risultato</span><h1 style="font-size:30px">Aggiungi la gara</h1></div></header>
+      <form id="segna-nuova" class="card" style="gap:12px">
+        <div class="field"><label for="sn-nome">Nome della gara</label><input class="input" id="sn-nome" required maxlength="120" placeholder="es. Corsa di Miguel" autocomplete="off"></div>
+        <div class="grid2"><div class="field"><label for="sn-data">Data</label><input class="input" id="sn-data" type="date" required max="${esc(oggi())}"></div>
+        <div class="field"><label for="sn-dist">Distanza</label><select class="input" id="sn-dist" data-act-change="sn-dist"><option value="10">10 km</option><option value="21">Mezza</option><option value="42">Maratona</option><option value="altra">Altra distanza</option></select></div></div>
+        <div class="field" id="sn-km-campo" hidden><label for="sn-km">Km della gara</label><input class="input" id="sn-km" inputmode="decimal" placeholder="es. 16" autocomplete="off"></div>
+        <button class="btn block" type="submit">Avanti: il tuo tempo</button></form>`;
+  }
+  // "Cosa succede ora" (#/fatto/id, dicembre 2026): dopo il salvataggio, in tre righe: il tuo tempo (e il personale), le
+  // classifiche del gruppo (conta già / dal referente / da certificare, con "Cerca nelle classifiche" e "Manda al
+  // referente") e l'archivio. Poi, facoltativa, l'immagine da condividere; "Fatto" torna a Oggi.
+  function vistaFatto(id) {
+    const g = S.gare.find((x) => x.id === id), r = (S.risultati || {})[id];
+    if (!g) return garaMancante();
+    if (!r || !r.tempo) return `<header class="head-back">${back("#/oggi")}<h1 style="font-size:28px">Cosa succede ora</h1></header><p class="sub">Prima segna il tuo tempo.</p><a class="btn" href="#/risultato/${encodeURIComponent(id)}">Com'è andata?</a>`;
+    if (clOn()) setTimeout(aggiornaClassifiche, 0);
+    const riga = (ico, tono, titolo, testo, extra = "") => `<div class="fatto-riga"><span class="fatto-ico ${tono}" aria-hidden="true">${ico}</span><span class="fatto-testo"><b>${titolo}</b>${testo ? `<span class="small muted">${testo}</span>` : ""}${extra}</span></div>`;
+    const OK = "✓", ARCH = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M6 7v12h12V7M9 4h6"/></svg>`;
+    const righe = [riga(OK, "ok", `Il tuo tempo: ${esc(r.secondi ? fmtSec(r.secondi) : r.tempo)}`, `Salvato. ${esc(rigaPersonale(g, r.secondi))}.`,
+      `<a class="small" href="#/risultato/${encodeURIComponent(id)}?da=fatto" style="font-weight:700">${r.testo || r.debrief ? "Modifica ›" : "Aggiungi due parole e il bilancio ›"}</a>`)];
+    if (partecipo() && DISTANZE.includes(g.distanza)) {
+      const m = (CL().miei || []).find((x) => x.data === g.data && x.distanza === g.distanza);
+      const azioni = `<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+          ${C().tempi ? `<a class="btn" href="#/tempi?gara=${encodeURIComponent(id)}">Cerca nelle classifiche</a>` : ""}
+          <details class="manda-ref"><summary class="btn ghost">Manda al referente</summary>
+            <form id="cl-invia" data-id="${esc(id)}" style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+              <div class="field"><label for="cl-link">Link alla classifica <span class="muted">(facoltativo)</span></label><input class="input" id="cl-link" type="url" inputmode="url" maxlength="300" placeholder="https://…"></div>
+              <div class="field"><label for="cl-nota">Nota per il referente <span class="muted">(facoltativa)</span></label><input class="input" id="cl-nota" maxlength="280" placeholder="es. la classifica è solo in PDF"></div>
+              <button class="btn" type="submit">Manda</button></form></details>
+          <span class="small muted">${/^E-/.test(g.id) ? "Le maratone all'estero arrivano di solito entro qualche giorno." : "La classifica esce di solito in giornata."}</span></div>`;
+      if (m && m.stato === "certificato" && m.esito === "arrivato") {
+        const soc = L.garaDellaSocieta(gareSoc(), g.data, g.distanza), me = ioId();
+        const punti = soc ? datiSt().eventi.filter((e) => e.membro_id === me && e.data === g.data && e.distanza === g.distanza).reduce((t, e) => t + e.punti, 0) : 0;
+        righe.push(riga(OK, "ok", "Conta già in classifica", `Certificato ${m.fonte === "manuale" ? "dal referente" : `dalla classifica di ${esc(FONTE_TEMPI[m.fonte] || m.fonte)}`}${soc ? `. È una gara della società: +${punti} punti Impegno` : ""}.`,
+          `<a class="small" href="#/risultato/${encodeURIComponent(id)}?da=fatto" style="font-weight:700">Vedi ${soc ? "i punti e " : ""}la scheda ›</a>`));
+      } else if (m && m.stato === "certificato") righe.push(riga(OK, "ok", "In classifica", `Certificato: ${esc(fmtSec(m.secondi))}.`));
+      else if (m && m.stato === "in_approvazione") righe.push(riga("…", "attesa", "Dal referente", "Lo vede il referente del gruppo: ti avvisiamo quando decide."));
+      else if (!m && r.fonte && r.fonte !== "manuale" && r.fonte !== "strava") righe.push(riga("…", "attesa", "Lo registro in classifica", "Qualche secondo: la pagina si aggiorna da sola."));
+      else righe.push(riga("!", "da-fare", m && m.stato === "rifiutato" ? "Il referente non l'ha approvato" : "Non conta ancora in classifica", "Un tempo scritto a mano va certificato: trovato in classifica conta subito.", azioni));
+    }
+    const archiviata = cicloGara(g) === "archiviata";
+    righe.push(riga(ARCH, "neutro", archiviata ? "La gara è in archivio" : "La gara va in archivio domani", "La ritrovi in Gare → Archivio, con il tuo tempo."));
+    return `${bannerProva()}<header class="head"><div><span class="eyebrow">${esc(titoloGara(g.nome))} · ${esc(L.fmtGiorno(g.data))}</span><h1>Cosa succede ora</h1></div></header>
+      <section class="card" style="gap:0;padding-top:4px;padding-bottom:4px">${righe.join("")}</section>
+      <section class="card" style="flex-direction:row;align-items:center;justify-content:space-between;gap:10px"><span><span class="eyebrow">Facoltativo</span><br><b>Vuoi condividerlo?</b></span><a class="btn ghost small" href="#/condividi/${encodeURIComponent(id)}" style="white-space:nowrap">Crea l'immagine</a></section>
+      <a class="btn block" href="#/oggi">Fatto</a>`;
+  }
+
   // Il mio tempo certificato online su questa gara (dalla mia ricerca su un altro telefono, dal direttivo o dal referente)
   function tempoCertificato(g) {
     if (!partecipo() || g.km) return "";
@@ -3774,7 +3940,7 @@
       const persone = j.persone || [], noti = ((S.tempi || {}).scelti || []).filter((id) => persone.some((x) => x.id === id));
       TEMPI = { chiave, gare, persone, fonti: j.fonti || {}, scelti: noti.length ? noti : L.personeProposte(persone, tessProposte(tess)), ricordati: noti.length > 0 };
     } catch (e) { TEMPI = { chiave, gare, errore: "Le classifiche non rispondono adesso: riprova tra poco." }; }
-    if (/^#\/(tempi|gruppo\/recupero|entra)/.test(location.hash)) rerender();
+    if (/^#\/(tempi|gruppo\/recupero|entra|risultato|segna)/.test(location.hash)) rerender();
   }
   // ---------------------------------------------------------------- Verifica tempi (Io → Strumenti di prova)
   // La stessa ricerca di #/tempi con un nome qualsiasi, per provare le fonti: stato di ognuna, chi trova, come lo unisce
@@ -4150,7 +4316,7 @@
     const parts = path.split("/").map(decodeURIComponent);
     const param = Object.fromEntries(new URLSearchParams(query || ""));
     const tab = parts[0] || "oggi";
-    document.querySelectorAll("nav.tabs a").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === ({ prepara: "oggi", aggiungi: "gare", gara: "gare", checklist: "gare", percorso: "gare", meteo: "oggi", pillole: "oggi", invito: "gruppo", entra: "gruppo", risultato: "oggi", pb: "io", tempi: "io", estera: "gare", statistiche: "io", super: "io", condividi: "gare", scarpiera: "io", catalogo: "io" }[tab] || tab) ? "page" : "false"));
+    document.querySelectorAll("nav.tabs a").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === ({ prepara: "oggi", aggiungi: "gare", gara: "gare", checklist: "gare", percorso: "gare", meteo: "oggi", pillole: "oggi", invito: "gruppo", entra: "gruppo", risultato: "oggi", segna: "gare", fatto: "oggi", pb: "io", tempi: "io", estera: "gare", statistiche: "io", super: "io", condividi: "gare", scarpiera: "io", catalogo: "io" }[tab] || tab) ? "page" : "false"));
     if (D.errore) { $app.innerHTML = `<section class="card"><span class="title">Qualcosa non va</span><span class="small">${esc(D.errore)}</span></section>`; return; }
     let html;
     if (param.rivedi) { RIVEDI = tab === "prepara" ? "prepara" : "entra"; invitoInSafari = false; }
@@ -4184,6 +4350,8 @@
       case "verifica": html = vistaVerificaTempi(); break;
       case "buddy": html = C().buddy ? vistaBuddy() : vistaOggi(); break;
       case "risultato": html = vistaRisultato(parts[1], param); break;
+      case "segna": html = parts[1] === "nuova" ? vistaSegnaNuova() : vistaSegna(); break;
+      case "fatto": html = vistaFatto(parts[1]); break;
       case "io": { let sez = parts[1] || "", pio = param;
         if (param.strava) { ritornoStrava(param.strava); history.replaceState(null, "", "#/io/strava"); sez = "strava"; pio = {}; }
         html = vistaIo(sez, pio); break; }
@@ -4533,14 +4701,28 @@
       if (!r) return;
       S.pb = S.pb || {}; S.pb[d] = { tempo: L.leggiTempo(d, r.tempo).tempo || r.tempo, secondi: r.secondi, gara: L.nomeRisultato(r), data: r.data, fonte: r.fonte };
       salva(); toast(`${L.DIST_LABEL[d]}: personale salvato`); rerender();
-    } else if (act === "tempi-usa") {
-      const r = tempoTrovato(t.dataset.id), g = S.gare.find((x) => x.id === t.dataset.gara);
-      if (r && g && partecipo()) {
+    } else if (act === "tempi-usa" || act === "segna-mia") {
+      // "È il mio tempo: salva" / "Usa" (una gara dell'app) e "È mia" (una gara trovata nelle classifiche che nell'app non
+      // c'è: la aggiunge): un tocco salva il tempo, lo certifica per chi è nelle classifiche e apre "Cosa succede ora".
+      const r = tempoTrovato(t.dataset.id);
+      let g = act === "tempi-usa" ? S.gare.find((x) => x.id === t.dataset.gara) : null;
+      if (!r) { toast("Tempo non più disponibile: cerca di nuovo"); return; }
+      if (act === "segna-mia") {
+        g = { id: "M" + Date.now().toString(36), nome: L.nomeRisultato(r), data: r.data, luogo: r.luogo || "", distanza: String(r.distanza), ...(r.km_reali ? { km: Number(r.km_reali) } : {}), ruolo: "divertimento", tempo: "", aggiunta: oggi() };
+        S.gare.push(g);
+      }
+      if (!g) return;
+      const lt = L.leggiTempo(g, r.tempo);
+      if (lt.errore) { toast(lt.errore); return; }
+      toast(toastTempo(salvaTempo(g, lt.tempo, lt.secondi, { fonte: r.fonte })));
+      if (partecipo()) {
         const [nome, cognome, anno] = String(TEMPI.chiave || "").split("|");
         certificaRisultati({ nome, cognome, anno: anno ? Number(anno) : null, persone: TEMPI.scelti || [], risultati: [r.id] })
-          .then((j) => { toast(esitoCertifica(j)); aggiornaClassifiche(); }).catch((e) => toast(e.message));
+          .then(() => aggiornaClassifiche()).catch((e) => toast(e.message));
       }
-      if (r && g) location.hash = `#/risultato/${encodeURIComponent(g.id)}?t=${encodeURIComponent(L.leggiTempo(g, r.tempo).tempo || r.tempo)}&f=${r.fonte}`;
+      location.hash = `#/fatto/${encodeURIComponent(g.id)}`;
+    } else if (act === "ris-riprova") {
+      TEMPI = null; rerender();
     } else if (act === "tempi-riprova") {
       const { nome, cognome } = nomeTempi(), f = document.getElementById("tempi-cerca");
       cercaTempi(nome, cognome, f && f.dataset.anno ? Number(f.dataset.anno) : null, f && f.dataset.gara || null);
@@ -4692,6 +4874,7 @@
 
   document.addEventListener("change", (e) => { if (e.target.dataset && campoScarpiera(e.target)) e.stopImmediatePropagation(); });
   document.addEventListener("change", (e) => {
+    if (e.target.dataset && e.target.dataset.actChange === "sn-dist") { const c = document.getElementById("sn-km-campo"); if (c) c.hidden = e.target.value !== "altra"; return; }
     if (e.target.dataset && e.target.dataset.actChange === "m-dist") { const c = document.getElementById("m-km-campo"); if (c) c.hidden = e.target.value !== "altra"; return; }
     if (e.target.id === "gm-dist") { const c = document.getElementById("gm-km-campo"); if (c) c.hidden = e.target.value !== "altra"; return; }
     if (e.target.dataset && (e.target.dataset.actChange === "scarpa-uso" || e.target.dataset.actChange === "scarpa-limite")) {
@@ -4945,7 +5128,15 @@
       }
       salva(); sincronizzaGareGruppo(); toast(nuove.length === 1 ? "Gara aggiunta: la preparazione è pronta" : `${nuove.length} gare aggiunte`); vaiEntra("gara"); return;
     }
-    if (f.id === "manuale") {
+    if (f.id === "segna-nuova") {
+      // "Aggiungi un'altra gara" da "Segna un risultato": una gara già corsa, poi "Com'è andata?"
+      const km = v("sn-dist") === "altra" ? Number(String(v("sn-km")).replace(",", ".")) : null;
+      if (v("sn-dist") === "altra" && !(km >= 5 && km <= 50)) { toast("Scrivi i km della gara, tra 5 e 50"); return; }
+      if (!v("sn-data") || v("sn-data") > oggi()) { toast("Scegli il giorno in cui l'hai corsa"); return; }
+      const g = { id: "M" + Date.now().toString(36), nome: v("sn-nome").trim(), data: v("sn-data"), luogo: "", distanza: km ? L.baseKm(km) : v("sn-dist"), ...(km ? { km: Math.round(km * 100) / 100 } : {}), ruolo: "divertimento", tempo: "", aggiunta: oggi() };
+      S.gare.push(g); salva();
+      location.hash = `#/risultato/${encodeURIComponent(g.id)}?da=segna`;
+    } else if (f.id === "manuale") {
       const id = "M" + Date.now().toString(36);
       // altra distanza: i km (5-50) e la classica più vicina come distanza, per preparazione e avvisi
       const km = v("m-dist") === "altra" ? Number(String(v("m-km")).replace(",", ".")) : null;
@@ -5051,24 +5242,16 @@
       const id = f.dataset.id, g = S.gare.find((x) => x.id === id);
       const lt = g ? leggiCampoTempo("ris-tempo", g) : { errore: "Gara non trovata" };
       if (lt.errore) { toast(lt.errore); return; }
-      const tempo = lt.tempo, sec = lt.secondi;
-      S.pb = S.pb || {}; S.risultati = S.risultati || {};
-      // Il confronto è con il personale di PRIMA di questa gara: se la si risalva (o corregge), non si confronta con sé stessa.
-      // altra distanza (g.km): niente personale, il tempo resta solo sulla gara
-      const r0 = S.risultati[id], att = g.km ? null : S.pb[g.distanza];
-      const daQuesta = att && att.gara === g.nome && att.data === g.data;
-      const prec = g.km ? null : r0 && "precedente" in r0 ? r0.precedente : daQuesta ? null : att || null;
-      const pb = !g.km && (!prec || sec < prec.secondi);
-      const scelto = (k) => (f.querySelector(`input[name="deb-${k}"]:checked`) || {}).value || "";
-      const debrief = { rifornimento: scelto("rifornimento"), scarpe: scelto("scarpe"), fastidi: scelto("fastidi"), nota: v("deb-nota").trim() };
-      S.risultati[id] = { tempo, secondi: sec, testo: v("ris-testo").trim(), pb, precedente: prec ? { tempo: prec.tempo, secondi: prec.secondi, gara: prec.gara || "", data: prec.data || "" } : null, salvato: (r0 && r0.salvato) || oggi(), ...(Object.values(debrief).some(Boolean) ? { debrief } : {}) };
-      delete g.esito; delete g.esitoData;
-      if (pb) S.pb[g.distanza] = { tempo, secondi: sec, gara: g.nome, data: g.data };
-      else if (daQuesta && prec) S.pb[g.distanza] = { ...prec }; // corretto al ribasso: torna il personale di prima
-      S.spunte[`${id}:P051`] = true; salva();
-      // La bacheca del gruppo è nascosta per ora: il risultato resta sul telefono, il personale va in classifica con sincronizzaPBGruppo.
-      toast(pb && prec ? `Nuovo personale! −${fmtDiff(prec.secondi - sec)}` : pb ? "Primo tempo registrato" : "Tempo salvato");
-      location.hash = `#/condividi/${encodeURIComponent(id)}`;
+      const dati = {};
+      // le due parole e il bilancio ci sono solo quando si modifica un tempo già salvato
+      if (document.getElementById("ris-testo")) {
+        const scelto = (k) => (f.querySelector(`input[name="deb-${k}"]:checked`) || {}).value || "";
+        dati.testo = v("ris-testo").trim();
+        dati.debrief = { rifornimento: scelto("rifornimento"), scarpe: scelto("scarpe"), fastidi: scelto("fastidi"), nota: v("deb-nota").trim() };
+        if (((S.risultati || {})[id] || {}).tempo !== lt.tempo) dati.fonte = "manuale";
+      } else dati.fonte = "manuale";
+      toast(toastTempo(salvaTempo(g, lt.tempo, lt.secondi, dati)));
+      location.hash = `#/fatto/${encodeURIComponent(id)}`;
     } else if (f.id === "gara-imp") {
       const g = S.gare.find((x) => x.id === f.dataset.id);
       const tg = g ? leggiTempoFacoltativo("gi-tempo", g) : {};

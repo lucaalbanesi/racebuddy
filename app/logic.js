@@ -100,6 +100,26 @@
     return n <= POST_GARA ? "postgara" : "archiviata";
   }
 
+  /** Gare corse senza risultato (né tempo né esito: ritirato, non partito, annullata) negli ultimi GIORNI_RISULTATO giorni,
+   *  dalla più recente: la scheda di Oggi, il conteggio in Gare e "Quale gara?" (dicembre 2026). Restano anche quando la
+   *  gara è in archivio. Il giorno della gara vale solo se è già finita (`finita(g)`, in app `daSegnare`). */
+  const GIORNI_RISULTATO = 30;
+  function senzaRisultato(gare, oggi, risultati = {}, finita = () => false) {
+    return (gare || []).filter((g) => g && g.data && !g.esito && !((risultati || {})[g.id] && risultati[g.id].tempo)
+      && (g.data < oggi ? diffDays(oggi, g.data) <= GIORNI_RISULTATO : g.data === oggi && !!finita(g)))
+      .sort((a, b) => b.data.localeCompare(a.data));
+  }
+  /** "Trovate nelle classifiche": gare corse negli ultimi GIORNI_RISULTATO giorni che l'atleta non ha nell'app (nessuna
+   *  gara dell'app con la stessa data e distanza). Mai FIDAL, che ha solo il tempo allo sparo: conta il tempo effettivo
+   *  (decisione di Luca, dicembre 2026). `uniti` = L.tempiUniti, già senza doppioni e con la priorità delle fonti. */
+  function gareDaAggiungere(uniti, gare, oggi) {
+    return (uniti || []).filter((r) => r && r.data && r.fonte !== "fidal" && r.data <= oggi && diffDays(oggi, r.data) <= GIORNI_RISULTATO
+      && !(gare || []).some((g) => g.data === r.data && String(g.distanza) === String(r.distanza)));
+  }
+  /** Il tempo da proporre in "Com'è andata?" (ricerca automatica): il primo per priorità tra quelli della gara
+   *  (L.tempiDellaGara), mai quello allo sparo di FIDAL. null se non c'è. */
+  const tempoProposto = (trovati) => (trovati || []).find((r) => r && r.fonte !== "fidal") || null;
+
   /** Le gare seguite divise per la vista Gare: attive (dalla più vicina), appena corse e archivio (dalla più recente). */
   function dividiGare(gare, oggi, risultati = {}, ora) {
     const out = { attive: [], postgara: [], archivio: [] };
@@ -1613,7 +1633,7 @@
     return { righe: lista, anni, pagati: lista.filter((x) => x.stato === "pagata").length, nonRinnova: lista.filter((x) => x.stato === "non_rinnova").length };
   }
 
-  const api = { MESI_LUNGHI, quotaAnnuale, rigaQuotaAnnuale, elencoAnnuale, fmtEuro, causaleQuota, quotaGara, bollinoQuota, elencoQuota, nomePersona, KM_CLASSICA, kmUfficiali, kmEsatta, kmObiettivo, obiettivoSu, obiettiviAdattati, anteprimaDistanza, correggibile, portingCrea, portingLeggi, fuoriMisura, esatte, kmAltra, fmtKm, etichettaDist, baseKm, PUNTI, CENTRATO, scartoObiettivo, garaDellaSocieta, garaSocDi, obiettivoAperto, eventiPunti, classificaImpegno, puntiCarriera, LIVELLI, livello, classificaObiettivo, alboEta, miglioramento12, badgeAtleta, gareMembri, riepilogoMembri, registrabile, ESITO_LABEL, mieGareClassifica, STATO_MIE, cercaMieGare, riepilogoMie, diffDays, addDays, todayISO, fmtBreve, fmtGiorno, DIST_LABEL, RUOLO_LABEL, fase, vociGara, stato, checklist, adatta, inCasa, kmAlGiorno, scarpaAlVia, personeProposte, tempiUniti, tempiPerDistanza, tempiDellaGara, nomeRisultato, POST_GARA, FINE_GARA, finitaPrima, ciclo, dividiGare, ultimoDebrief, gareAttive, pillola, pillolePool, vestizione, meteoOra, meteoCorsa, vestizioneCorsa, afaLivello, descriviMeteo, tipoCielo, avvisiMeteo, perTe, varieta, segnaVisti, ordinaNovita, novitaInEvidenza, sorriso, prossimaUscita, cercaGare, cercaEstero, circuitiDi, benvenutoTop, introEstera, nelMirino, statoScarpa, leggiTempo, tempoDaParti, candidatiPersonali, corsaDellaGara, SEZIONI_GARA, sezioneSwipe, PASSI_PREPARA, passiPrepara, leggiDocumento, contestoBuddy, sessoCategoria, conPosizioni, classificaGareCorse, pbEventi, classificaPBStagione, alboDoro, recordCategorie, primiETu, recuperoAperto, recuperoInEvidenza, daRecuperare, fontiNuove, fonteAperta, nuoveFontiInEvidenza, PASSI_ENTRA, passiEntra, prossimoEntra, SC_TIPI, SC_TK, SC_DA_APP, SC_A_APP, SC_PREZZO, SC_RUOLI, SC_RIGHE, SC_DOMANDE, SC_PROFILI, SC_KM_MIN, SC_KM_MAX, SC_KM_PASSO, scDistDa, scComanda, scCorsa, SC_BUDGET, scDurata, scInizio, scSettimana, scData, scOrizzonte, scWeekend, scUscite, scSimula, scPiano, scFineScarpa, scCoperture, scVita, scKmSettimana, scCosto, scValuta, scModelli, scProtezione };
+  const api = { MESI_LUNGHI, quotaAnnuale, rigaQuotaAnnuale, elencoAnnuale, fmtEuro, causaleQuota, quotaGara, bollinoQuota, elencoQuota, nomePersona, KM_CLASSICA, kmUfficiali, kmEsatta, kmObiettivo, obiettivoSu, obiettiviAdattati, anteprimaDistanza, correggibile, portingCrea, portingLeggi, fuoriMisura, esatte, kmAltra, fmtKm, etichettaDist, baseKm, PUNTI, CENTRATO, scartoObiettivo, garaDellaSocieta, garaSocDi, obiettivoAperto, eventiPunti, classificaImpegno, puntiCarriera, LIVELLI, livello, classificaObiettivo, alboEta, miglioramento12, badgeAtleta, gareMembri, riepilogoMembri, registrabile, ESITO_LABEL, mieGareClassifica, STATO_MIE, cercaMieGare, riepilogoMie, diffDays, addDays, todayISO, fmtBreve, fmtGiorno, DIST_LABEL, RUOLO_LABEL, fase, vociGara, stato, checklist, adatta, inCasa, kmAlGiorno, scarpaAlVia, personeProposte, tempiUniti, tempiPerDistanza, tempiDellaGara, nomeRisultato, GIORNI_RISULTATO, senzaRisultato, gareDaAggiungere, tempoProposto, POST_GARA, FINE_GARA, finitaPrima, ciclo, dividiGare, ultimoDebrief, gareAttive, pillola, pillolePool, vestizione, meteoOra, meteoCorsa, vestizioneCorsa, afaLivello, descriviMeteo, tipoCielo, avvisiMeteo, perTe, varieta, segnaVisti, ordinaNovita, novitaInEvidenza, sorriso, prossimaUscita, cercaGare, cercaEstero, circuitiDi, benvenutoTop, introEstera, nelMirino, statoScarpa, leggiTempo, tempoDaParti, candidatiPersonali, corsaDellaGara, SEZIONI_GARA, sezioneSwipe, PASSI_PREPARA, passiPrepara, leggiDocumento, contestoBuddy, sessoCategoria, conPosizioni, classificaGareCorse, pbEventi, classificaPBStagione, alboDoro, recordCategorie, primiETu, recuperoAperto, recuperoInEvidenza, daRecuperare, fontiNuove, fonteAperta, nuoveFontiInEvidenza, PASSI_ENTRA, passiEntra, prossimoEntra, SC_TIPI, SC_TK, SC_DA_APP, SC_A_APP, SC_PREZZO, SC_RUOLI, SC_RIGHE, SC_DOMANDE, SC_PROFILI, SC_KM_MIN, SC_KM_MAX, SC_KM_PASSO, scDistDa, scComanda, scCorsa, SC_BUDGET, scDurata, scInizio, scSettimana, scData, scOrizzonte, scWeekend, scUscite, scSimula, scPiano, scFineScarpa, scCoperture, scVita, scKmSettimana, scCosto, scValuta, scModelli, scProtezione };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.RBLogic = api;
 })(typeof self !== "undefined" ? self : this);

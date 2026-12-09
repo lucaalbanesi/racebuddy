@@ -94,6 +94,25 @@ assert.strictEqual(L.ciclo(roma, "2026-10-19", { tempo: "1:45:00" }), "archiviat
 assert.strictEqual(L.ciclo({ ...roma, esito: "dnf", esitoData: "2026-10-19" }, "2026-10-19"), "postgara");
 assert.strictEqual(L.ciclo({ ...roma, esito: "dnf", esitoData: "2026-10-19" }, "2026-10-20"), "archiviata");
 assert.strictEqual(L.ciclo({ ...roma, archiviata: "2026-10-19" }, "2026-10-19"), "archiviata");
+// gare senza risultato (dicembre 2026): ultimi 30 giorni, né tempo né esito, oggi solo se finita; dalla più recente
+{
+  const g = (id, data, extra = {}) => ({ id, nome: id, data, distanza: "10", ...extra });
+  const gare = [g("A", "2026-12-07"), g("B", "2026-11-22"), g("C", "2026-11-08"), g("D", "2026-12-06", { esito: "dnf" }), g("E", "2026-12-05"), g("F", "2026-12-09"), g("G", "2026-12-20")];
+  const ris = { E: { tempo: "44:05", salvato: "2026-12-05" } };
+  assert.deepStrictEqual(L.senzaRisultato(gare, "2026-12-09", ris).map((x) => x.id), ["A", "B"]);
+  assert.deepStrictEqual(L.senzaRisultato(gare, "2026-12-09", ris, (x) => x.id === "F").map((x) => x.id), ["F", "A", "B"]);
+  assert.deepStrictEqual(L.senzaRisultato(gare, "2026-12-22", ris).map((x) => x.id), ["G", "F", "A", "B"]); // B al 30° giorno c'è ancora
+  assert.deepStrictEqual(L.senzaRisultato(gare, "2026-12-23", ris).map((x) => x.id), ["G", "F", "A"]);
+  assert.deepStrictEqual(L.senzaRisultato(null, "2026-12-09"), []);
+  // gare trovate nelle classifiche da aggiungere: ultimi 30 giorni, non nell'app, mai FIDAL
+  const r = (id, data, distanza, fonte) => ({ id, data, distanza, fonte, tempo: "42:18", secondi: 2538 });
+  const uniti = [r("x1", "2026-12-08", "10", "endu"), r("x2", "2026-12-07", "10", "gpl"), r("x3", "2026-12-07", "21", "fidal"), r("x4", "2026-10-01", "21", "endu"), r("x5", "2026-12-10", "10", "endu")];
+  assert.deepStrictEqual(L.gareDaAggiungere(uniti, gare, "2026-12-09").map((x) => x.id), ["x1"]);
+  // il tempo proposto in "Com'è andata?": il primo che non è FIDAL
+  assert.strictEqual(L.tempoProposto([r("f", "2026-12-07", "10", "fidal"), r("e", "2026-12-07", "10", "endu")]).id, "e");
+  assert.strictEqual(L.tempoProposto([r("f", "2026-12-07", "10", "fidal")]), null);
+  assert.strictEqual(L.tempoProposto([]), null);
+}
 // le gare divise: la maratona resta attiva, la mezza passa da appena corsa ad archivio
 const dv = L.dividiGare([firenze, roma], "2026-10-19");
 assert.deepStrictEqual([dv.attive.map((g) => g.id), dv.postgara.map((g) => g.id), dv.archivio.map((g) => g.id)], [["FI-42"], ["RM-21"], []]);
