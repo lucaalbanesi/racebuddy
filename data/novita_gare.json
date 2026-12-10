@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-09T08:50Z",
+ "aggiornato": "2026-12-10T04:50Z",
  "novita": [
+  {
+   "id": "nea4406f8c24",
+   "gara": "P95e43dd906-21",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Yeman Crippa torna alla mezza di Napoli: caccia al muro dei 59'",
+   "link": "https://www.runnersworld.com/it/news/a74653247/yeman-crippa-torna-mezza-napoli/",
+   "data": "2026-12-09",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/13db5b98-b07e-4aed-9810-a0dc70659185.jpg",
+   "trovato": "2026-12-10T04:50Z"
+  },
   {
    "id": "n27a2661a4db",
    "gara": "H90a44ed91b-10",
