@@ -1,6 +1,41 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "contenuti": [
+  {
+   "id": "1a83bcfa94c4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "È il momento della Ciao Giulio, il cross più sentito del Monte Stella",
+   "estratto": "Appuntamento venerdì 11 dicembre per la corsa campestre aperta a tutti che ricorda il maratoneta Giulio Cannarella",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74652369/ciao-giulio-la-corsa-cross-del-monte-stella-milano/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/14a66978-f613-4721-a5d7-e1ed44381cf3.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "799168753041",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Yeman Crippa torna alla mezza di Napoli: caccia al muro dei 59'",
+   "estratto": "Il primatista azzurro sarà l'uomo da battere il 21 febbraio 2027 sulle strade partenopee, dopo due record siglati, scenderà sotto i 59'?",
+   "link": "https://www.runnersworld.com/it/news/a74653247/yeman-crippa-torna-mezza-napoli/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/13db5b98-b07e-4aed-9810-a0dc70659185.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
   {
    "id": "79d4eec886c4",
    "tipo": "articolo",
@@ -73,26 +108,6 @@
    ]
   },
   {
-   "id": "4dd2c51c9a46",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Protetto: ASICS presenta GEL-NIMBUS™ 29, più morbidezza per correre col massimo comfort",
-   "estratto": "Questo contenuto è protetto da password. Per visualizzarlo inserisci la password qui sotto. Password: L'articolo Protetto: ASICS presenta GEL-NIMBUS™ 29, più morbidezza per…",
-   "link": "https://correre.it/asics-gel-nimbus-29/",
-   "data": "2026-12-09",
-   "immagine": "https://correre.it/wp-content/uploads/2026/12/asics_gel_nimbus_29.png",
-   "argomenti": [
-    "rifornimento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
    "id": "5470c1f9838a",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -114,6 +129,25 @@
    ]
   },
   {
+   "id": "811b89a90d4c",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Nije e Chepkemoi Cheroben firmano la terza alla mezza di San Miniato",
+   "estratto": "8 dicembre Città di San Miniato (PI) – Torna al successo Nfamara Nije alla Mezza Maratona Giuseppe Cerone-Città di San Miniato. La maratonina pisana, tappa del circuito Criteroium…",
+   "link": "https://podisti.net/nije-e-chepkemoi-cheroben-firmano-la-terza-alla-mezza-di-san-miniato/",
+   "data": "2026-12-09",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Vincitore.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
    "id": "24bcd773a94f",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -132,6 +166,49 @@
    ]
   },
   {
+   "id": "8761e50f304c",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "New Balance SuperComp Elite v6, la scarpa da gara per l’ultimo chilometro",
+   "estratto": "La nuova scarpa da gara di New Balance è costruita per tenere insieme il passo quando la fatica comincia a pesare. Nei nostri test a ritmo gara ha mostrato una corsa rotonda e…",
+   "link": "https://runlovers.it/2026/new-balance-sc-elite-v6-prova-scarpa-gara/",
+   "data": "2026-12-09",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/NB-SC-ELITE-REBEL-35.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "8a350f3135a2",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare da correre nel weekend del 13 dicembre",
+   "estratto": "Fine settimana che si tinge di rosso con tante Babbo Run in giro per l’Italia ma anche ricco di mezze maratone. Trova la gara che fa per te!",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74651226/gare-weekend-13-dicembre-2026/",
+   "data": "2026-12-09",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5ee637a1-60c4-4bbf-9032-23f39c884e76.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
    "id": "664a2deef2bf",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -146,6 +223,27 @@
    ],
    "distanze": [],
    "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "ba1dd3f68fda",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il vogatore allena gambe, schiena e fiato in un solo gesto",
+   "estratto": "Il vogatore resta spesso libero in palestra perché quasi tutti tirano con le braccia: la sequenza di gambe, busto e braccia cambia tutto. Una remata ben eseguita lavora senza…",
+   "link": "https://runlovers.it/2026/vogatore-cross-training-gambe-schiena-fiato/",
+   "data": "2026-12-09",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/04-202612091730-Vogatore-T-Unsplash-Victor-Freitas.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
     "costruzione",
     "scarico"
    ]
@@ -285,6 +383,31 @@
    "fasi": [
     "si_parte",
     "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "4dd2c51c9a46",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "ASICS presenta GEL-NIMBUS™ 29, più morbidezza per correre col massimo comfort",
+   "estratto": "ASICS lancia la GEL-NIMBUS 29 , un’evoluzione che riporta il comfort al centro dell’esperienza. La novità? Una schiuma, FF LUXE PLUS, che rende la scarpa sensibilmente più morbida…",
+   "link": "https://correre.it/asics-gel-nimbus-29/",
+   "data": "2026-12-09",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/scarpe_da_corsa_asics_gel_nimbus_29.png",
+   "argomenti": [
+    "rifornimento",
+    "scarpe",
+    "recupero",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
     "scarico",
     "dopo"
    ]
@@ -18823,189 +18946,6 @@
    ],
    "distanze": [],
    "fasi": []
-  },
-  {
-   "id": "83711c58a8ed",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Rome Half Marathon al via: 40mila runner corrono nella storia della Capitale",
-   "estratto": "Sold out già a luglio, la mezza maratona del 18 ottobre porterà 40mila runner tra i luoghi più iconici di Roma. Il 78% degli iscritti arriva dall’estero",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74070821/rome-half-marathon-2026/",
-   "data": "2026-10-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d7808c54-8f21-4a41-83fb-e9d58cb27a7f.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "ad30873916ea",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Per una settimana la città appartiene alla maratona",
-   "estratto": "La maratona supera il rito della domenica mattina, trasformando i quartieri urbani in un palcoscenico occupato per un’intera settimana. La maratona supera il confine temporale…",
-   "link": "https://runlovers.it/2026/maratona-settimana-citta-eventi-londra-berlino/",
-   "data": "2026-10-10",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/09-20261010-1235-Citta-maratona-C-Unsplah-Nikita-Pishchugin.jpeg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "gara",
-    "abbigliamento"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "e58e5af993cd",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona, non contano solo i carboidrati: il ruolo delle proteine",
-   "estratto": "Come assicurarti di avere abbastanza energia in vista del giorno della gara",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74088736/maratona-carboidrati-proteine/",
-   "data": "2026-10-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e4cee7d3-f6f7-4129-9889-94293f9040fb.jpg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "3bb3c80fdef9",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il metodo norvegese della soglia per chi corre tre volte a settimana",
-   "estratto": "Dal metodo norvegese, chi corre tre volte a settimana può prendere in prestito un’idea sola: lavorare appena sotto la soglia, a frazioni, senza mai andare oltre. Da dove viene il…",
-   "link": "https://runlovers.it/2026/metodo-norvegese-soglia-tre-uscite-settimana/",
-   "data": "2026-10-10",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/metodo-norvegese-amatori-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "97d4ec0f5312",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Il calcetto tra amici come cross training per cuore e gambe",
-   "estratto": "Un’ora di calcio a cinque spinge il cuore oltre l’ottanta per cento del massimale, trasformando una partita tra amici in una sessione anaerobica molto impegnativa. La frequenza…",
-   "link": "https://runlovers.it/2026/calcetto-cross-training-cuore-gambe/",
-   "data": "2026-10-10",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/08-20261010-0930-Calcetto-T-Depositphotos_sociopat_mpat.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "e57cc1c189fc",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Fitta al fianco durante la corsa: perché viene e come farla passare",
-   "estratto": "La fitta sotto le costole è generalmente innocua e non dipende dalla disidratazione o dalla scarsa forma fisica. Gli esperti spiegano cause, prevenzione e rimedi",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74081961/fitta-fianco-corsa/",
-   "data": "2026-10-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/90dc49f0-cd02-49b9-9956-6c36994dbda4.jpeg",
-   "argomenti": [
-    "rifornimento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "cd7beb8b74a8",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Dentro il metodo norvegese: perché la Norvegia domina negli sport di endurance",
-   "estratto": "Scienza, cultura sportiva e allenamento: ecco cosa c’è davvero dietro il metodo norvegese e i successi della Norvegia negli sport di endurance",
-   "link": "https://www.runnersworld.com/it/allenamento/a74079562/metodo-norvegese-sport-endurance/",
-   "data": "2026-10-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a02a125b-95f8-4bec-b54c-6d17ec3e103f.jpeg",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "8548179c10e7",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Dalla marcia alla corsa, la nuova vita di Vittoria Di Dato: \"Mi sento libera\"",
-   "estratto": "Dalla maglia azzurra nella marcia alla corsa, Vittoria Di Dato ha ritrovato la libertà di correre senza pressioni",
-   "link": "https://www.runnersworld.com/it/vip/a74029605/vittoria-di-dato-corsa-marcia/",
-   "data": "2026-10-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ec98ac97-62ae-4447-9b6a-98d0e45f27be.jpg",
-   "argomenti": [
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "d38cb8b275e2",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Corsa 100km nelle Dolomiti: buio, lupi e pericoli!",
-   "estratto": "Affrontare una 100km tra le vette spettacolari delle Dolomiti non è una semplice corsa, è una sfida estrema contro i propri limiti. In…",
-   "link": "https://www.youtube.com/shorts/sGA0gmSKlno",
-   "data": "2026-10-10",
-   "immagine": "https://i4.ytimg.com/vi/sGA0gmSKlno/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
   }
  ]
 }
