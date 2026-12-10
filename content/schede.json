@@ -350,7 +350,7 @@
    "https://www.romaurbsmundi.it/wp-content/uploads/2026/11/GUIDA-RUM-2026.pdf",
    "https://www.romaurbsmundi.it/"
   ],
-  "verificato": "2026-12-07",
+  "verificato": "2026-12-10",
   "edizione": "2026",
   "pettorale": "Ritiro pacco gara e maglia al Villaggio RUM nel Luneur Park (ingresso Viale dell'Industria 47, Cancello 11), sabato 12 dicembre 9-18. Società: ritiro cumulativo su appuntamento via email entro mercoledì 9 dicembre.",
   "griglia": "3 griglie: top runner (pettorale verde), competitiva (giallo), non competitiva (rosa).",
@@ -359,7 +359,7 @@
   "percorsoLink": "https://www.romaurbsmundi.it/wp-content/uploads/2026/11/GUIDA-RUM-2026.pdf"
  },
  "L12edf35333-10": {
-  "partenza": "9:10",
+  "partenza": "8:50",
   "luogoPartenza": "Ritrovo dalle 7:00 allo Stadio dei Marmi Pietro Mennea; partenza in Lungotevere Maresciallo Diaz, arrivo allo Stadio Olimpico.",
   "griglia": "Griglie per il miglior tempo sui 10 km dichiarato all'iscrizione; senza tempo si va nell'ultima griglia competitiva.",
   "mappa": "Lungotevere Maresciallo Diaz, Roma",
@@ -373,13 +373,16 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Iscrizioni su ENDU fino all'8/1/2027 (17 € fino al 31/10, poi 20 €). Ritiro pettorali, deposito, ristori e percorso dell'edizione 2027 non ancora pubblicati.",
+  "note": "28ª edizione, 9,9 km. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1. Percorso dell'edizione 2027 non ancora pubblicato.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-11-25",
-  "edizione": "2027"
+  "verificato": "2026-12-10",
+  "edizione": "2027",
+  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-16 (da confermare). Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1.",
+  "deposito": "Nelle aree di partenza e arrivo, custodito.",
+  "ristori": "Un ristoro intermedio e uno finale."
  },
  "L950d7c45f5-10": {
   "partenza": "9:30",
@@ -516,7 +519,7 @@
   "edizione": "2027"
  },
  "Mmwu9z3sn": {
-  "partenza": "9:10",
+  "partenza": "8:50",
   "luogoPartenza": "Ritrovo dalle 7:00 allo Stadio dei Marmi Pietro Mennea; partenza in Lungotevere Maresciallo Diaz, arrivo allo Stadio Olimpico.",
   "griglia": "Griglie per il miglior tempo sui 10 km dichiarato all'iscrizione; senza tempo si va nell'ultima griglia competitiva.",
   "mappa": "Lungotevere Maresciallo Diaz, Roma",
@@ -530,13 +533,16 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Iscrizioni su ENDU fino all'8/1/2027 (17 € fino al 31/10, poi 20 €). Ritiro pettorali, deposito, ristori e percorso dell'edizione 2027 non ancora pubblicati.",
+  "note": "28ª edizione, 9,9 km. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1. Percorso dell'edizione 2027 non ancora pubblicato.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-11-25",
-  "edizione": "2027"
+  "verificato": "2026-12-10",
+  "edizione": "2027",
+  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-16 (da confermare). Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1.",
+  "deposito": "Nelle aree di partenza e arrivo, custodito.",
+  "ristori": "Un ristoro intermedio e uno finale."
  },
  "P3b1e99ee8f-42": {
   "partenza": "8:15",
