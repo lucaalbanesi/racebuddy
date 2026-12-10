@@ -2,6 +2,234 @@
  "aggiornato": "2026-12-10",
  "contenuti": [
   {
+   "id": "3da1d819953e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Yaseen Abdalla, il nuovo Rocky Balboa della maratona: tra tapis roulant, Sudan e USA",
+   "estratto": "Nessun coach, allenamenti sul tapis roulant e oltre 240 km a settimana: così l'americano Yaseen Abdalla è passato dall’anonimato a correre la maratona in 2h03’30” per il Sudan",
+   "link": "https://www.runnersworld.com/it/vip/a74653969/yasen-abdalla-maratona-sudan-usa/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7c735cb2-a2d2-49ea-9116-0bee79cc433a.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "6912cdc4eed9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Skechers AERO Elite, ecco com’è fatta la prima super scarpa da gara del brand",
+   "estratto": "Leggera e dotata di una piastra con carbonio, Skechers AERO Elite è la nuova super scarpa da gara pensata per correre forte dai 5 km alla maratona.",
+   "link": "https://www.runnersworld.com/it/scarpe/a74611952/skechers-aero-elite-super-scarpa-gara/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d370b5e9-c1fb-4c3f-8d94-b86b0f03ce11.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "e9de417f95da",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Siviglia chiama l'Italia: Riva, Palmero e Lonedo pronti a stupire nella mezza",
+   "estratto": "Domenica mattina gli azzurri tornano sul veloce tracciato andaluso: Riva unico iscritto sotto l'ora, Palmero e Lonedo a caccia dei propri limiti (e del record italiano?)",
+   "link": "https://www.runnersworld.com/it/news/a74653145/siviglia-chiama-litalia-riva-palmero-e-lonedo-pronti-a-stupire-nella-mezza/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/pietro-riva-2-674438af58f41.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "22081c57a0d6",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Road to 42K: integrazione e routine nella preparazione della prima maratona",
+   "estratto": "Routine, recupero e attenzione al corpo: i runner di Road to 42K raccontano la loro esperienza con Artron Collagen Extreme",
+   "link": "https://www.runnersworld.com/it/alimentazione/integratori/a74661835/road-to-42k-integrazione-prima-maratona/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6d085142-5657-46b4-aee9-5ce230f62f3c.jpg",
+   "argomenti": [
+    "recupero",
+    "gara",
+    "racconti"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "dopo"
+   ]
+  },
+  {
+   "id": "791923e30aad",
+   "tipo": "video",
+   "fonte": "Andrea Vignone",
+   "fonteId": "yt_crazyvigno",
+   "titolo": "NAVIGAZIONE ROADBOOK NEL DESERTO! 🏜️ BOTTU TRAINING ON BOARD POV A MERZOUGA 🇲🇦",
+   "estratto": "NAVIGAZIONE ROADBOOK NEL DESERTO! 🏜️ BOTTU TRAINING ON BOARD POV A MERZOUGA 🇲🇦 🏜️ **MAROCCO, DESERTO DI MERZOUGA: SI NAVIGA CON IL…",
+   "link": "https://www.youtube.com/watch?v=bGi0lU_QuUE",
+   "data": "2026-12-10",
+   "immagine": "https://i3.ytimg.com/vi/bGi0lU_QuUE/hqdefault.jpg",
+   "argomenti": [
+    "gara",
+    "mente",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "25753da1a3ea",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "La MARATONA più dura della mia Vita - FIRENZE 2026",
+   "estratto": "Torno alla Maratona di Firenze dopo quattro anni, e ci arrivo non proprio al 100%: un infortunio che è durato parecchio, tre mesi fa non…",
+   "link": "https://www.youtube.com/watch?v=5Mx4dT9bP5Q",
+   "data": "2026-12-10",
+   "immagine": "https://i2.ytimg.com/vi/5Mx4dT9bP5Q/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "83d52041062d",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Gut training nella corsa: come allenare l’intestino",
+   "estratto": "Allenare l’intestino per correre meglio: come ridurre i disturbi gastrointestinali durante la corsa NUTRIZIONE SPORTIVA • EVIDENZA SCIENTIFICA: 3/5 Sommario Le gambe sono pronte…",
+   "link": "https://podisti.net/gut-training-nella-corsa-come-allenare-lintestino/",
+   "data": "2026-12-10",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Allena-lintestino-corri-meglio.jpg",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "791816a02ed8",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Fatica decisionale, perché alla sera pesa anche scegliere la cena",
+   "estratto": "Alle sette e mezza, davanti al frigo aperto, anche scegliere la cena può sembrare un ostacolo: ecco come alleggerire la sera decidendo prima. Dopo ore di mail, riunioni e piccoli…",
+   "link": "https://runlovers.it/2026/fatica-decisionale-scelte-sera/",
+   "data": "2026-12-10",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/05-202612101235-Fatica-decisionale-W-Unsplash-Andrey-Novik.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "recupero",
+    "gara",
+    "racconti"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "0dfea9f9c3cc",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Europei di cross 2026: il programma completo",
+   "estratto": "Battocletti a caccia dell tripletta e un'Italia giovane pronta a stupire, a Belgrado vanno in scena gli europei di cross 2026",
+   "link": "https://www.runnersworld.com/it/news/a74647042/europei-cross-2026-programma/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8b0187c0-e058-4565-affe-e766140c7fff.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "83f4c8b2c6b5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Carte truccate: dai course cutter alle bugie sui social, come cambiano i bari della corsa",
+   "estratto": "Sui social media alcuni runner barano per vanità e per dimostrarsi più forti di quanto sono in realtà: l'inchiesta",
+   "link": "https://www.runnersworld.com/it/news/a74660403/course-cutter-social-bari-corsa/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c608ae16-e3d5-4db9-b4ea-6f9036cabe56.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "c2ec99f2fb37",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Basta spille da balia? Come il diluvio di Valencia ha riaperto il dibattito sul pettorale",
+   "estratto": "A Valencia il diluvio ha messo a dura prova i pettorali. Spille, calamite, fasce e l'opzione di Berlino: quali alternative ci sono?",
+   "link": "https://www.runnersworld.com/it/news/a74660446/pettorale-maratona-valencia-pioggia/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/59d9afa9-f812-49e7-bf88-2b483d017aeb.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico"
+   ]
+  },
+  {
    "id": "1a83bcfa94c4",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -4222,7 +4450,7 @@
    "tipo": "video",
    "fonte": "ricsvlog",
    "fonteId": "yt_ricsvlog",
-   "titolo": "Cosa mangio per preparare un ULTRA TRAIL? Alimentazione e integratori | UTMB Chiang Mai EP. 1",
+   "titolo": "Cosa mangio in una giornata tipo per preparare una gara internazionale | UTMB Chiang Mai EP. 1",
    "estratto": "#UltraTrail #TrailRunning #UTMBChiangMai Come si prepara il proprio corpo ad affrontare una gara ULTRA TRAIL? Cosa mangio durante una…",
    "link": "https://www.youtube.com/watch?v=JP6t7Dk2Ogo",
    "data": "2026-11-26",
