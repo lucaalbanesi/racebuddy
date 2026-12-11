@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-11",
  "contenuti": [
   {
    "id": "3da1d819953e",
@@ -88,6 +88,31 @@
    ]
   },
   {
+   "id": "94e1788a5114",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Preparare la mezza maratona di primavera iniziando a metà dicembre",
+   "estratto": "Dodici settimane da lunedì 14 dicembre per arrivare alla mezza maratona di fine inverno, con le feste dentro il programma e non contro. Un programma di dodici settimane per chi…",
+   "link": "https://runlovers.it/2026/mezza-maratona-primavera-programma-dicembre/",
+   "data": "2026-12-10",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/mezza-primavera-preparazione-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "21",
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
    "id": "791923e30aad",
    "tipo": "video",
    "fonte": "Andrea Vignone",
@@ -106,6 +131,26 @@
    "fasi": [
     "scarico",
     "gara"
+   ]
+  },
+  {
+   "id": "18c3c7ccffad",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Reggio Emilia, arriva la 30ª edizione: percorso, iscrizioni e gnocco fritto",
+   "estratto": "La maratona emiliana festeggia la 30esima edizione. Ci si può ancora iscrivere e non mancano le novità all'arrivo",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74660376/maratona-reggio-emilia-2026/",
+   "data": "2026-12-10",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a6d61338-4d76-4284-ab42-97c00fd585a1.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte"
    ]
   },
   {
@@ -1236,6 +1281,20 @@
    "fasi": []
   },
   {
+   "id": "1f81313a2a90",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Shokz OpenDots 2 e OpenDots Air, gli auricolari a clip per l’ascolto quotidiano",
+   "estratto": "Dopo i modelli OpenRun , OpenRun PRO 2 , OpenFit Pro e OpenFit Air 2 , Shokz porta la sua tecnologia anche in un formato compatto e versatile: OpenDots 2 e OpenDots Air , due…",
+   "link": "https://correre.it/shokz-opendots-2-opendots-air-auricolari-a-clip/",
+   "data": "2026-12-06",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/auricolari_shokz_opendots_2_opendots_air.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "1efc76a852bc",
    "tipo": "articolo",
    "fonte": "Correre",
@@ -1295,20 +1354,6 @@
    "fasi": [
     "dopo"
    ]
-  },
-  {
-   "id": "1f81313a2a90",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Protetto: Shokz OpenDots 2 e OpenDots Air, i nuovi auricolari a clip per l’ascolto quotidiano",
-   "estratto": "Questo contenuto è protetto da password. Per visualizzarlo inserisci la password qui sotto. Password: L'articolo Protetto: Shokz OpenDots 2 e OpenDots Air, i nuovi auricolari a…",
-   "link": "https://correre.it/shokz-opendots-2-opendots-air-auricolari-a-clip/",
-   "data": "2026-12-06",
-   "immagine": "https://correre.it/wp-content/uploads/2026/12/colorazioni_auricolari_shokz_opendots_2.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
   },
   {
    "id": "2efe2557d926",
@@ -18873,304 +18918,6 @@
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/39901eea-0169-4f18-91fa-89d89adf5c50.jpg",
    "argomenti": [
     "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "e0e6a000d2a7",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Val Bregaglia Trail, si corre tra Svizzera e Italia per il titolo tricolore",
-   "estratto": "Il Val Bregaglia Trail festeggia la decima edizione con i Campionati italiani di corsa in montagna a staffetta: un weekend di gare tra Svizzera e Italia, sullo stesso percorso dei…",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74089459/val-bregaglia-trail-2026/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6d8b52be-2cf3-42b5-8cc0-aaca60794784.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "c1efffc85589",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Trani (BT) – 16^ Tranincorsa Half marathon, vincono Selvarolo e Martinelli",
-   "estratto": "11 ottobre – La solita festa sportiva, forse ancor più bella, più forte delle avverse condizioni climatiche di questo fine settimana in Puglia. Stamattina Trani ha ospitato la…",
-   "link": "https://podisti.net/trani-bt-16-tranincorsa-half-marathon-vincono-selvarolo-e-marinelli/",
-   "data": "2026-10-11",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/0001b-1-1.jpg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "1a2a23d0dcee",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "San Pancrazio (RA) – Trofeo dell’Uva, Bianco e Ferretti vincono la 21km",
-   "estratto": "11 ottobre – Appuntamento storico quello vissuto a San Pancrazio (RA) dove il locale Trofeo dell’Uva ha vissuto il suo cinquantenario, richiamando tantissimi appassionati per una…",
-   "link": "https://podisti.net/san-pancrazio-ra-trofeo-delluva-bianco-e-ferretti-vincono-la-21km/",
-   "data": "2026-10-11",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/21_Km_1_uomo_arrivo_Poli_DSC0925.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "c804dd7cd70e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Metodo corsa-camminata: le 2 abilità da padroneggiare per migliorare i tuoi tempi",
-   "estratto": "Esegui questo semplice esercizio ogni settimana per risparmiare energia, ritardare l'affaticamento muscolare e concludere al meglio ogni sessione di corsa/camminata.",
-   "link": "https://www.runnersworld.com/it/allenamento/corsa-principianti/a74087118/corsa-camminata-abilita-migliorare-tempi/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7c4e74e0-03b6-4a35-b967-848522eae5c8.jpeg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "2777aa50bac8",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Chicago, Kipruto sorprende Kiplimo e diventa il quinto uomo di sempre",
-   "estratto": "Gara clamorosa per il keniano che pareggia il tempo di Kipchoge, crolla Kiplimo che finisce fuori dal podio",
-   "link": "https://www.runnersworld.com/it/news/a74102117/maratona-chicago-kipruto-kiplimo-risultati/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/88a6bc24-cf2f-490a-a995-31a1e4112bfe.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "scarico"
-   ]
-  },
-  {
-   "id": "dbc6a90337db",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Chicago 2026: i risultati degli italiani",
-   "estratto": "Tantissimi gli italiani in gara alla Maratona di Chicago ed ecco come sono andati",
-   "link": "https://www.runnersworld.com/it/news/a74102212/maratona-chicago-2026-risultati-italiani/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8be7d53b-d54f-42fd-8cb2-9b2a65353392.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "dff35a09e185",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le scarpe che hanno dominato la Maratona di Chicago 2026",
-   "estratto": "Dopo il dominio di adidas a Berlino, a Chicago quali sono state le calzature usate dagli atleti più veloci?",
-   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a74102966/scarpe-maratona-chicago-2026/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/76a57572-9fd3-46f1-b9b4-5b23fef610e3.jpeg",
-   "argomenti": [
-    "scarpe",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "d255b220a0a8",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Kipchoge torna a vincere. A 41 anni conquista Melbourne e rilancia la sfida ai giovani",
-   "estratto": "Dopo tre anni Eliud Kipchoge torna a vincere una maratona. Domina a Melbourne e fa il record del percorso. Un messaggio alla gen Z: \"Il mio corpo è ancora al massimo\"",
-   "link": "https://www.runnersworld.com/it/news/a74101086/kipchoge-vittoria-maratona-41-anni-melbourne-corsa/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/dd3bd5d4-b30d-483b-b3d9-371fc9210c61.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "c6c011fdfbcc",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Gorizia – Doppietta keniana alla 1^ Go & Go Half Marathon",
-   "estratto": "11 ottobre – Gorizia ha ritrovato il suo meritato spazio fra le grandi classiche della mezza maratona. Raccogliendo l’eredità della Maratonina Transfrontaliera, la Go & Go Half…",
-   "link": "https://podisti.net/gorizia-doppietta-keniana-alla-1-go-go-half-marathon/",
-   "data": "2026-10-11",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Vincitore.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "0b41c0b3baff",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Dopo la maratona non c’è più niente da preparare",
-   "estratto": "La gara finisce in una mattina e lascia una casa silenziosa, dove la vera fatica comincia quando non devi più allacciarti le scarpe. La sveglia delle sei suona a vuoto, lasciando…",
-   "link": "https://runlovers.it/2026/dopo-la-maratona-non-ce-piu-niente-da-preparare/",
-   "data": "2026-10-11",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/10-20261011-1235-Dopo-maratona-L-Unsplash-Adela-Dvorakova.jpeg?fit=1920%2C1279&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "gara",
-    "racconti"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "dopo"
-   ]
-  },
-  {
-   "id": "d3ebc4ab7ca2",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "David Nikolli e Ilaria Bergaglio vincono la CorriPavia Half Marathon",
-   "estratto": "Pavia 11 ottobre – Una tradizionale giornata di ottobre si è svegliata su una Pavia in festa, pacificamente invasa da migliaia tra atleti, famiglie e bambini, un allegro fiume…",
-   "link": "https://podisti.net/david-nikolli-e-ilaria-bergaglio-vincono-la-corripavia-half-marathon/",
-   "data": "2026-10-11",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Corripavia-partenza.jpg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [
-    "21",
-    "10"
-   ],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "d9018ad68a31",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Cosa succede se lavori un mese sulla tecnica di corsa e poi misuri tutto con Stryd?",
-   "estratto": "Cosa succede se lavori un mese sulla tecnica di corsa e poi misuri tutto con Stryd? Stessa potenza (244 watt medi), stessi battiti, ma il…",
-   "link": "https://www.youtube.com/shorts/IfsApW6Z9ks",
-   "data": "2026-10-11",
-   "immagine": "https://i2.ytimg.com/vi/IfsApW6Z9ks/hqdefault.jpg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "97dbd51ee5fe",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Corsa e stretching: quanto dura la flessibilità del runner",
-   "estratto": "Quanto dura la flessibilità se un runner smette di fare stretching? Gli studi indicano dopo quanto tempo la mobilità inizia a diminuire",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74081324/stretching-flessibilita-runner/",
-   "data": "2026-10-11",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/124fce4f-21c1-4007-bb94-69918158a5d1.jpeg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "02a681ee9858",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Corsa 100km tra i lupi! Test luci notturne!",
-   "estratto": "Cosa succede quando decidi di correre 100km nel cuore della notte, circondato dalla natura selvaggia e dal rischio di incontrare i lupi? In…",
-   "link": "https://www.youtube.com/shorts/r1vVba7lFBQ",
-   "data": "2026-10-11",
-   "immagine": "https://i3.ytimg.com/vi/r1vVba7lFBQ/hqdefault.jpg",
-   "argomenti": [
-    "mente",
-    "racconti"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "7f0d841644c0",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Al Circuito dell’Acciaio terza vittoria per Diomandé e prima per Tamburi",
-   "estratto": "11 ottobre – Ancora una volta Terni ha vissuto una domenica dedicata alla corsa, mettendo per qualche ora da parte il traffico e lo stress quotidiano. Non è certamente un caso se…",
-   "link": "https://podisti.net/al-circuito-dellacciaio-terza-vittoria-per-diomande-e-prima-per-tamburi/",
-   "data": "2026-10-11",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/CIRCUITO-DELLACCIAIO.jpg",
-   "argomenti": [
-    "gara"
    ],
    "distanze": [],
    "fasi": []
