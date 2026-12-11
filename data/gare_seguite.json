@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-11",
  "gare": [
   {
    "id": "H90a44ed91b-10",
@@ -88,6 +88,17 @@
    "prima_aggiunta": "2026-10-22",
    "aggiunte": 1,
    "ultima_aggiunta": "2026-10-22"
+  },
+  {
+   "id": "E-vienna-42-2027",
+   "nome": "Vienna City Marathon",
+   "data": "2027-04-18",
+   "luogo": "Vienna",
+   "distanza": "42",
+   "fonte": "FIDAL",
+   "prima_aggiunta": "2026-12-10",
+   "aggiunte": 1,
+   "ultima_aggiunta": "2026-12-10"
   },
   {
    "id": "E-copenaghen-mezza-21-2027",
