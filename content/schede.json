@@ -590,5 +590,25 @@
   ],
   "verificato": "2026-12-04",
   "edizione": "2027"
+ },
+ "E-vienna-42-2027": {
+  "sito": "https://www.vienna-marathon.com/",
+  "canali": {
+   "youtube": "https://www.youtube.com/feeds/videos.xml?channel_id=UCceU4F1W2qQGdcKaMe-FyCA",
+   "instagram": "https://www.instagram.com/vienna_city_marathon",
+   "facebook": "https://www.facebook.com/vienna.city.marathon"
+  },
+  "nomi": [
+   "Vienna City Marathon",
+   "Maratona di Vienna"
+  ],
+  "note": "Informazioni dell'edizione 2027 non ancora pubblicate: orari, partenza, ritiro pettorale e percorso sul sito sono ancora quelli del 2026.",
+  "fonti": [
+   "https://www.vienna-marathon.com/",
+   "https://www.vienna-marathon.com/?go=timetable",
+   "https://www.vienna-marathon.com/?go=course"
+  ],
+  "verificato": "2026-12-11",
+  "edizione": "2027"
  }
 }
