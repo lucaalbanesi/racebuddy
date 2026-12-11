@@ -2,6 +2,249 @@
  "aggiornato": "2026-12-11",
  "contenuti": [
   {
+   "id": "9a2a1e9fe23a",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Smartwatch per bambini: 4 vantaggi di Garmin Bounce™ 2 per tutta la famiglia",
+   "estratto": "Al parco giochi, in cortile, in piscina o nel tragitto verso l’allenamento: i bambini sono sempre in movimento, e per i genitori sapere dove si trovano e poterli raggiungere con…",
+   "link": "https://www.garmin.com/it-IT/blog/smartwatch/smartwatch-per-bambini/",
+   "data": "2026-12-11",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/localizzazione-bambini.jpg",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "88e2d064ec2f",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Running Club: con i Maratonabili il traguardo ha un sapore speciale",
+   "estratto": "Dalle 10 km alle maratone, i Maratonabili trasformano il running in un gioco di squadra senza barriere. E tagliare il traguardo è ancora più bello quando è condiviso",
+   "link": "https://www.runnersworld.com/it/vip/a74664629/maratonabili-corsa/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/68f9dbf3-8107-473c-bcad-67e32c477dc4.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "63d54c2439dc",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Road to 42K: i modelli ASICS che hanno accompagnato i runner verso la prima maratona",
+   "estratto": "Comfort, ammortizzazione e performance. Il commento dei runner, dalle prime corse al traguardo di Firenze, racconta come sono cambiati modelli e sensazioni durante il percorso…",
+   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a74649173/road-to-42k-modelli-asics-runner-prima-maratona/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f68b4e9d-d41a-469c-b71b-3b805cddeb64.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "792845da4264",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Quanti giorni di riposo servono a un runner (e quante volte correre a settimana)",
+   "estratto": "Alternare giorni di allenamento a giorni di riposo è fondamentale per il recupero, la crescita muscolare, la prevenzione degli infortuni e la salute mentale",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a62079008/quanti-giorni-riposo-runner/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/95cc2b8e-5019-4d48-81a7-c3a7521ddc8e.jpeg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "4647599e5e6c",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Natale e Capodanno senza perdere la forma, il programma di corsa",
+   "estratto": "Quattro settimane di uscite brevi, con i giorni di festa già dentro il calendario, per arrivare a gennaio con le gambe pronte a ripartire. Quattro settimane, da lunedì 14 dicembre…",
+   "link": "https://runlovers.it/2026/programma-corsa-feste-natale-capodanno/",
+   "data": "2026-12-11",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/corsa-vacanze-natale-foto.jpg?fit=1920%2C1282&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "387bc859728e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le Nike da record vanno all'asta a 250.000 dollari",
+   "estratto": "All'asta le prime Nike chiodate usate in una gara interzionale. Si tratta di un prototipo realizzato a mano dal co-fondatore di Nike Bill Bowerman e indosasato da",
+   "link": "https://www.runnersworld.com/it/scarpe/a74673130/nike-record-scarpe-corsa-chiodate-asta-bowerman/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/094d1dd1-2310-4574-bb56-eda35aa558d1.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "43beaf11c779",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "La maratona più dura della mia vita",
+   "estratto": "Fino al 25° km stavo bene, poi è cambiato tutto. A Firenze sono arrivato senza essere al 100%, e dal 25 in poi ho dovuto solo tenere duro…",
+   "link": "https://www.youtube.com/shorts/kgfnyYomsrc",
+   "data": "2026-12-11",
+   "immagine": "https://i4.ytimg.com/vi/kgfnyYomsrc/hqdefault.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "86c3c10d5a14",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il report Garmin 2026: i dati di un anno di sport",
+   "estratto": "Curiosità, dati e analisi: le attività caricate sull'app Garmin Connect raccontano le tendenze sportive degli ultimi 12 mesi",
+   "link": "https://www.runnersworld.com/it/news/a74673870/report-garmin-2026-sport/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a9164bbc-6b88-4ed7-9f98-807d4575a634.jpg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "956be603aea8",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Europei di cross 2026: Battocletti per il tris, le speranze azzurre e i favoriti",
+   "estratto": "Nadia Battocletti insegue il terzo titolo europeo consecutivo. A Belgrado l’Italia punta in alto anche nella gara femminile a squadre, mentre tra gli uomini la sfida per l’oro è…",
+   "link": "https://www.runnersworld.com/it/news/a74672650/europei-cross-2026-battocletti-favoriti/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0435021e-2a94-4eb2-a613-55feac1ffc66.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "42342a7a1d6d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Conclude la maratona trainando un’auto di 1.200kg lungo tutto il tragitto",
+   "estratto": "L’australiana Jess Hill l’ha fatto per raccogliere fondi e sostenere gli atleti con disabilità",
+   "link": "https://www.runnersworld.com/it/news/a74664469/jess-hill-maratona-auto/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/da461efc-b33a-4a9d-baa6-7fd6f837913f.jpeg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "799ba6c4c39c",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Come allenare i quadricipiti: I migliori esercizi",
+   "estratto": "Inserire nella propria routine di allenamento gli esercizi per i quadricipiti è un aspetto fondamentale sia per chi ama mantenersi attivo e sentirsi in forma sia per gli sportivi…",
+   "link": "https://www.garmin.com/it-IT/blog/fitness/esercizi-quadricipiti/",
+   "data": "2026-12-11",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/allenamento-per-quadricipiti.jpg",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "217020a610c8",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Colin Farrell non è un attore, è un maratoneta",
+   "estratto": "Colin Farrell corre a Dublino con l’amica Emma Fogarty e parla di maratona come chiunque abbia mai messo il pettorale. Nel documentario The Slightest Touch , diretto da Rachel…",
+   "link": "https://runlovers.it/2026/colin-farrell-maratoneta-slightest-touch/",
+   "data": "2026-12-11",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/06-202612111235-Farrell-C-Courtesy-HBO-The-Slightest-Touch.jpeg?fit=1920%2C1080&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
    "id": "3da1d819953e",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -965,6 +1208,25 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "c9ba0c20c93c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Settimana di scarico nella corsa: cos’è, ogni quanto farla e come",
+   "estratto": "Ridurre il carico di allenamento per una settimana al mese consente al corpo di adattarsi all'allenamento. Ecco come ottimizzare al meglio questo tempo",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a62183951/settimane-recupero/",
+   "data": "2026-12-07",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e5aeeefb-635d-4784-9410-af96f4216873.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
   },
   {
    "id": "5f6be3960d46",
