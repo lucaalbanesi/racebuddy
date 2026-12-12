@@ -1,20 +1,6 @@
 {
- "aggiornato": "2026-12-12T04:50Z",
+ "aggiornato": "2026-12-12T05:50Z",
  "novita": [
-  {
-   "id": "n2b46202575c",
-   "gara": "E-vienna-42-2027",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Learn. Move. Connect. VCM CONNECTED #15",
-   "link": "https://www.youtube.com/watch?v=QKv4llHwP40",
-   "data": "2026-12-10",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i2.ytimg.com/vi/QKv4llHwP40/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
-  },
   {
    "id": "nea4406f8c24",
    "gara": "P95e43dd906-21",
@@ -86,20 +72,6 @@
    "trovato": "2026-11-25T10:50Z"
   },
   {
-   "id": "n7d4ab9f037f",
-   "gara": "E-vienna-42-2027",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Konzert zum Marathon geht in die 2. Runde | VCM Connected #14",
-   "link": "https://www.youtube.com/watch?v=wY2bBSSqP0w",
-   "data": "2026-11-10",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i4.ytimg.com/vi/wY2bBSSqP0w/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
-  },
-  {
    "id": "nd4c2878a94b",
    "gara": "P3b1e99ee8f-42",
    "tema": "notizia",
@@ -168,20 +140,6 @@
    "tipo": "articolo",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1639674174-65eacc7dc044d.jpg",
    "trovato": "2026-10-18T15:50Z"
-  },
-  {
-   "id": "n10f069b27fa",
-   "gara": "E-vienna-42-2027",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Wörthersee Marathon Premiere | VCM Connected #13",
-   "link": "https://www.youtube.com/watch?v=iahY8cf2dsA",
-   "data": "2026-10-13",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i2.ytimg.com/vi/iahY8cf2dsA/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
   },
   {
    "id": "nfaa31d43d1e",
@@ -518,48 +476,6 @@
    "tipo": "articolo",
    "immagine": "https://www.lacorsadimiguel.it/miguel-newsite/wp-content/uploads/IMG_7602-scaled.jpg",
    "trovato": "2026-10-22T04:50Z"
-  },
-  {
-   "id": "n16763fdf475",
-   "gara": "E-vienna-42-2027",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "VCM 2026 | Hospitality am Rathausplatz",
-   "link": "https://www.youtube.com/watch?v=lnpU9IK5H9c",
-   "data": "2026-09-18",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i1.ytimg.com/vi/lnpU9IK5H9c/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
-  },
-  {
-   "id": "n7fa20b7cf59",
-   "gara": "E-vienna-42-2027",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Wie fit ist die Mahü | VCM Connected #12",
-   "link": "https://www.youtube.com/watch?v=0FZ9zSSBGMg",
-   "data": "2026-09-11",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i1.ytimg.com/vi/0FZ9zSSBGMg/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
-  },
-  {
-   "id": "n6c6afac0596",
-   "gara": "E-vienna-42-2027",
-   "tema": "allenamento",
-   "urgenza": "mattino",
-   "titolo": "VCM Sommer Training | VCM Connected #11",
-   "link": "https://www.youtube.com/watch?v=NN6_rS46FpI",
-   "data": "2026-07-10",
-   "fonte": "YouTube della gara",
-   "ufficiale": true,
-   "tipo": "video",
-   "immagine": "https://i3.ytimg.com/vi/NN6_rS46FpI/hqdefault.jpg",
-   "trovato": "2026-12-11T08:50Z"
   },
   {
    "id": "n9cd36496b34",
