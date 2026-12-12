@@ -2,6 +2,125 @@
  "aggiornato": "2026-12-12",
  "contenuti": [
   {
+   "id": "63b8e49776c2",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Sai qual è il tempo più comune in maratona? Non è quello che ti aspetti e ti diciamo perché",
+   "estratto": "Se per i professionisti della maratona il muro delle 2 ore è il nuovo standard da battere, per i runner amatoriali esistono due barriere altrettanto impegnative",
+   "link": "https://www.runnersworld.com/it/news/a74674545/tempo-piu-comune-maratona-non-e-quello-che-aspetti/",
+   "data": "2026-12-12",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3e10d5a9-a956-4db7-a098-e52c45b6de72.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "e2a4d88f1cbb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Regali di Natale in chiave benessere per far felice qualsiasi runner",
+   "estratto": "Da far trovare sotto l'albero del tuo runner del cuore",
+   "link": "https://www.runnersworld.com/it/equipment/a74649024/regali-natale-benessere-runner/",
+   "data": "2026-12-12",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/46f9e599-9cf9-45a4-ab29-e50dc97671a7.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "ab06caf2de96",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "L’ingegnere che smaschera i bari delle maratone: \"Segnalo i casi sospetti agli organizzatori\"",
+   "estratto": "Roberto Abrahão analizza i dati delle grandi maratone, individua anomalie e segnala i casi sospetti agli organizzatori. Il suo Race Auditor studia anche il \"muro\" dei runner",
+   "link": "https://www.runnersworld.com/it/vip/a74662591/ingegnere-smaschera-bari-maratone/",
+   "data": "2026-12-12",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/69704759-ab88-4868-850d-efb9fcde1e76.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "c9238e7edbd8",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La maratona corsa in sei, passandosi una fascia di stoffa",
+   "estratto": "La maratona divisa in frazioni, con una fascia di stoffa a tracolla, cambia il senso della fatica: non corri più solo per te. L’ ekiden è la staffetta giapponese di lunga…",
+   "link": "https://runlovers.it/2026/ekiden-maratona-staffetta-europa/",
+   "data": "2026-12-12",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/07-202612121235-Maratona-in-6-L-Wikimedia-Hakone_Ekiden_2023_Dick-Thomas-Johnson.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "35857a6c42a1",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Dopo la maratona: fermi del tutto o subito ripetute?",
+   "estratto": "Dopo la maratona, fermi del tutto o subito ripetute? Secondo noi nessuna delle due. Uno o due giorni di riposo, poi corsette lente da 6-8…",
+   "link": "https://www.youtube.com/shorts/HeLi6IL2mMQ",
+   "data": "2026-12-12",
+   "immagine": "https://i1.ytimg.com/vi/HeLi6IL2mMQ/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "b081ba729514",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Come organizzare d’inverno il primo cammino di primavera",
+   "estratto": "Il primo cammino si sceglie e si prenota a dicembre, mentre le gambe si abituano allo zaino nei fine settimana d’inverno. Tre criteri per scegliere un cammino adatto ai giorni e…",
+   "link": "https://runlovers.it/2026/organizzare-primo-cammino-primavera/",
+   "data": "2026-12-12",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/organizzare-cammino-primavera-foto.jpg?fit=1920%2C1281&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "scarpe",
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
    "id": "9a2a1e9fe23a",
    "tipo": "articolo",
    "fonte": "Garmin Blog Italia",
