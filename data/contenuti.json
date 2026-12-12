@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-12",
  "contenuti": [
   {
    "id": "9a2a1e9fe23a",
@@ -87,6 +87,33 @@
    ]
   },
   {
+   "id": "5683bc9ec5f5",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "New Balance SC Elite v6 e Rebel: due strumenti, una preparazione",
+   "estratto": "Le due nuove New Balance hanno ruoli diversi dentro lo stesso percorso: la SuperComp Rebel v1 costruisce il ritmo nelle sedute di qualità della settimana, la SuperComp Elite v6 lo…",
+   "link": "https://runlovers.it/2026/new-balance-sc-rebel-v1-sc-elite-v6-preparazione/",
+   "data": "2026-12-11",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/NB-SC-ELITE-REBEL-01.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21",
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
    "id": "4647599e5e6c",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -103,6 +130,26 @@
    "distanze": [],
    "fasi": [
     "costruzione"
+   ]
+  },
+  {
+   "id": "30a455329399",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Valencia 2027, iscrizioni già aperte: sorteggi, prezzi e informazioni utili",
+   "estratto": "La Maratona di Valencia 2027 mette in palio 37.000 pettorali. Ecco come iscriversi alla lotteria, le date da segnare e quanto costa partecipare alla gara",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74673323/maratona-valencia-2027-iscrizioni/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8412a388-996a-459a-ae54-8254ca070532.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte"
    ]
   },
   {
@@ -141,6 +188,24 @@
    "fasi": []
   },
   {
+   "id": "4502c09fa028",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "LOSA EXPERIENCE 21K e 10K 2027: ultimi pettorali",
+   "estratto": "LOSA EXPERIENCE 21K e 10K: Arconate corre verso il sold out. Ultimi pettorali disponibili! Straordinaria risposta del mondo del running alla prima edizione della manifestazione in…",
+   "link": "https://podisti.net/losa-experience-21k-e-10k-2027-ultimi-pettorali/",
+   "data": "2026-12-11",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Corsa-allalba-verso-Arconate.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
    "id": "86c3c10d5a14",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -171,6 +236,46 @@
    ],
    "distanze": [],
    "fasi": []
+  },
+  {
+   "id": "684c6fc5538c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Europei di cross 2026, dove vederli in tv e streaming",
+   "estratto": "L'Italia sogna nella gara femminile a squadre e con la regina dell'atletica azzurra che punta al terzo oro continentale consecutivo. Ecco dove potrai seguire in diretta l'evento",
+   "link": "https://www.runnersworld.com/it/news/a74673500/europei-cross-2026-dove-vederli-tv-streaming/",
+   "data": "2026-12-11",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c4e538e2-6d63-4c89-8323-accd54b76489.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "f1a7b182e515",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Dieci minuti di mobilità ogni mattina, il programma di un mese",
+   "estratto": "Sei movimenti da fare appena svegli, nello spazio accanto al letto, per quattro settimane: il modo più breve per far entrare aria in un corpo rimasto chiuso tutta la notte. Sei…",
+   "link": "https://runlovers.it/2026/programma-mensile-mobilita-dieci-minuti-mattina/",
+   "data": "2026-12-11",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/mobilita-mattutina-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "scarpe",
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
   },
   {
    "id": "42342a7a1d6d",
@@ -18871,318 +18976,6 @@
     "picco",
     "scarico"
    ]
-  },
-  {
-   "id": "7d8c41a808ef",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Tempesta colpisce gara di trail, settanta runner portati in salvo",
-   "estratto": "In passato un episodio simile, con conseguenze tragiche, era avvenuto in Cina",
-   "link": "https://www.runnersworld.com/it/news/a74105204/moab-240-tempesta/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/96d84dd4-544c-4ceb-a93b-e030e795d0b1.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "77f400b14bdb",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Sicurezza in montagna: l'importanza dell'attrezzatura!",
-   "estratto": "La sicurezza in montagna inizia da una preparazione accurata e dalla scelta dell'attrezzatura giusta. In questo video, esploriamo…",
-   "link": "https://www.youtube.com/shorts/EOfEDQrVsoQ",
-   "data": "2026-10-12",
-   "immagine": "https://i2.ytimg.com/vi/EOfEDQrVsoQ/hqdefault.jpg",
-   "argomenti": [
-    "mente",
-    "racconti"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "f4f569f47f98",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Premio Fair-Play della settimana a Gaspard Cothias-Faure",
-   "estratto": "Settimana scorsa ci eravamo concentrati su due furbetti, o meglio sui loro censurabili comportamenti: una influencer che saliva in bicicletta durante una maratona ed un…",
-   "link": "https://podisti.net/premio-fair-play-della-settimana-a-gaspard-cothias-faure/",
-   "data": "2026-10-12",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Foto-da-profilo-Facebook-Stadion.jpg",
-   "argomenti": [
-    "rifornimento",
-    "gara"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "b651bfc43654",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Milano e il DNA sempre più runningcentrico: i segreti del boom",
-   "estratto": "Lo dicono i numeri e lo confermano il calendario di eventi annuali sempre più fitto e la crescente partecipazione di runner provenienti dall’estero",
-   "link": "https://www.runnersworld.com/it/news/a74104840/milano-eventi-corsa/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/23350e1d-8342-4d85-9b27-b92dcd64c91a.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "3b1d513befae",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La sindrome dell’impostore e come ridimensionarla al lavoro",
-   "estratto": "Credere che i tuoi risultati siano casuali impoverisce il lavoro: identificare questa distorsione permette di sostituire l’ansia con verifiche oggettive. L’esperienza…",
-   "link": "https://runlovers.it/2026/sindrome-impostore-lavoro-riconoscerla/",
-   "data": "2026-10-12",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/01-20261012-0715-Sindrome-dellimpostore-W-Unsplash-Mark-Farias.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "mente",
-    "racconti",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "d7c21e491e0a",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La regola dei dieci gradi per vestirsi a correre quando fa freddo",
-   "estratto": "Se sul marciapiede non senti un principio di freddo, hai addosso troppi strati e finirai l’uscita zuppo di sudore. Il corpo sotto sforzo produce calore equivalente a un’aria…",
-   "link": "https://runlovers.it/2026/regola-dieci-gradi-vestirsi-correre-freddo/",
-   "data": "2026-10-12",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/02-20261012-1730-10-Gradi-T-Unsplash-Ryan-Fleischer.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "mente",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "3e78fc704f63",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Joma dedica una RS-9000 Special Edition alla Wizz Air Venicemarathon",
-   "estratto": "Dopo il tributo all’ Acea Run Rome The Marathon , Joma porta la sua leggerissima RS-9000 anche alla Wizz Air Venicemarathon 2026 , tra le maratone più veloci e storiche in Italia…",
-   "link": "https://correre.it/joma_rs9000-venicemarathon-2026/",
-   "data": "2026-10-12",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/joma_rs_9000_venicemarathon_2026_cover.jpg",
-   "argomenti": [
-    "scarpe",
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "83f37046acd5",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Gli esercizi per avere addominali e core più forti, utili anche ai runner",
-   "estratto": "Non servono centinaia di crunch per allenare gli addominali. Un personal trainer indica gli esercizi per rafforzare il core, migliorare equilibrio e postura",
-   "link": "https://www.runnersworld.com/it/allenamento/indoor/g74022681/esercizi-addominali-core-runner/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/53b525e5-7e89-4f4c-ad5b-d23317524c08.jpeg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "2e08691286d9",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Garmin presenta il nuovo Enduro 4",
-   "estratto": "Il nuovo Garmin Enduro 4, è lo smartwatch ideale per le ultra-performance. Grazie a una maggiore durata della batteria, a un design leggero e funzioni di allenamento ancora più…",
-   "link": "https://correre.it/garmin-enduro-4/",
-   "data": "2026-10-12",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/Garmin_Enduro_4_smartwatch-1.jpg",
-   "argomenti": [
-    "rifornimento",
-    "allenamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "6b55d77ab8d3",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Functional training: allenare i gesti di ogni giorno",
-   "estratto": "Il functional training parte dai movimenti della giornata e li allena uno per uno: sei esercizi, dalla versione a corpo libero a quella con carico, per comporre due sedute da…",
-   "link": "https://runlovers.it/2026/functional-training-esercizi-gesti-quotidiani/",
-   "data": "2026-10-12",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/funtional-training-6-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "alimentazione",
-    "allenamento",
-    "forza",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "61210e2bd299",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Francesca Bertoni è tornata: dalle siepi alla vittoria nell’Hyrox con record italiano",
-   "estratto": "Dai titoli italiani nei 3000 siepi agli infortuni, fino alla vittoria nell’Hyrox di Roma con Christine Santi e al record italiano: Francesca Bertoni racconta il suo ritorno alle…",
-   "link": "https://www.runnersworld.com/it/vip/a74108596/francesca-bertoni-hyrox-record-italiano/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/938d0fbd-4fdb-4a9f-aaa7-0e585410bfa5.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "b8876f70ec9f",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Foliage nel Lazio: faggete, laghi e sentieri dove vivere l'autunno a due passi da Roma",
-   "estratto": "Passeggiate tra boschi variopinti, borghi storici e panorami unici per vivere l’autunno nel cuore della regione",
-   "link": "https://www.runnersworld.com/it/travel/a65979212/foliage-lazio-cammini-autunno/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cac78d30-27b4-4951-84f9-ddc62bd51691.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "5106278b3c6b",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Foliage in Campania: boschi, borghi e sentieri per un autunno diverso dal solito",
-   "estratto": "Non solo mare, sole e pizza… la regione di Napoli incanta anche quando l’estate termina e le foglie iniziano a cadere",
-   "link": "https://www.runnersworld.com/it/travel/a66021605/foliage-campania-cammini-autunno/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b832f4ab-dd8b-4c3a-a9e9-32da22d7ac91.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "c82087270876",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Cosa non fare la settimana prima della maratona: 8 errori comuni",
-   "estratto": "Proteggi i frutti di mesi di allenamento con i consigli degli esperti, per una settimana di gara più agevole e ricca di successi",
-   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74043564/cosa-non-fare-settimana-prima-maratona/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2c23fb65-5ccf-4e9a-884b-800a8a25abf8.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "042e7a57c96c",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Come allenarsi per una maratona pianeggiante: 5 modi per correre forte fino al traguardo",
-   "estratto": "Sviluppa la disciplina nel gestire il ritmo, la resistenza muscolare e la sicurezza specifica per il percorso, in modo da mantenere un andamento costante per 42 chilometri",
-   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74102952/maratona-pianeggiante-come-allenarsi/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0b1e0062-3df8-47b7-818a-460be0e7e379.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "09b5c2d391f2",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Abbiamo provato il PACE 4 Pro: com’è il nuovo sportwatch COROS per runner",
-   "estratto": "Display AMOLED da 1,47 pollici, ghiera in titanio, vetro zaffiro e 60 ore di autonomia GPS: abbiamo provato il nuovo sportwatch premium di COROS",
-   "link": "https://www.runnersworld.com/it/equipment/tech/a74087445/coros-pace-4-pro-recensione-sportwatch/",
-   "data": "2026-10-12",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/39901eea-0169-4f18-91fa-89d89adf5c50.jpg",
-   "argomenti": [
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
