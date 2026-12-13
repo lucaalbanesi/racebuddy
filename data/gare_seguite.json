@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-13",
  "gare": [
   {
    "id": "H90a44ed91b-10",
@@ -108,8 +108,8 @@
    "distanza": "21",
    "fonte": "FIDAL",
    "prima_aggiunta": "2026-10-18",
-   "aggiunte": 1,
-   "ultima_aggiunta": "2026-10-18"
+   "aggiunte": 2,
+   "ultima_aggiunta": "2026-12-12"
   },
   {
    "id": "P98018bd51b-42",
