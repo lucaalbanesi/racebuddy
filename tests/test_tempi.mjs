@@ -311,6 +311,13 @@ assert.strictEqual(T.scegliPercorsoEndu(set, { ...FIRENZE, distanza: "10", km: 9
 assert.strictEqual(T.scegliPercorsoEndu(ej("endu_settings_unico.json"), { ...FIRENZE, distanza: "10" }).optionId, 2, "un solo percorso senza km: vale");
 assert.strictEqual(T.scegliPercorsoEndu({ races: [{ id: 1, name: "10 km non competitiva", categories: [{ id: 0, name: "general", options: [{ id: 5, type: "general" }] }] }, { id: 2, name: "10 km", categories: [{ id: 0, name: "general", options: [{ id: 6, type: "general" }] }] }] }, { ...FIRENZE, distanza: "10" }).raceId, 2, "la competitiva prima");
 // righe: tutte le parole del nome; SEMPRE il tempo effettivo, mai quello allo sparo; chi non ha il real time (ritirato) fuori
+{ // Roma Urbs Mundi 2026: percorsi senza km nel nome → l'unica competitiva; due competitive senza km → nessuna
+  const r = (id, name) => ({ id, name, categories: [{ id: 0, name: "general", options: [{ id: id * 10, type: "general" }] }] });
+  const urbs = { races: [r(63937, "Competitiva"), r(63938, "Non Competitiva")] };
+  assert.deepStrictEqual(T.scegliPercorsoEndu(urbs, { ...FIRENZE, distanza: "10" }), { raceId: 63937, categoryId: 0, optionId: 639370, km: 10, colonne: [] }, "senza km: l'unica competitiva");
+  assert.strictEqual(T.scegliPercorsoEndu({ races: [r(1, "Competitiva A"), r(2, "Competitiva B")] }, { ...FIRENZE, distanza: "10" }), null, "due competitive senza km: non si indovina");
+  assert.strictEqual(T.scegliPercorsoEndu({ races: [r(1, "Competitiva"), r(2, "5 km")] }, { ...FIRENZE, distanza: "21" }), null, "se un percorso ha i km non si ripiega");
+}
 const per = T.scegliPercorsoEndu(set, FIRENZE), ed = ej("endu_eventi.json").items[0];
 const righe = T.leggiEndu(ej("endu_risultati.json").items, "Luigi Verdi", ed, per, FIRENZE);
 assert.deepStrictEqual(righe.map((x) => `${x.nato} ${x.tempo}`), ["1991 3:28:41", "1984 4:00:58"], "Luigino e Mario fuori, il ritirato fuori");

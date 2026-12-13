@@ -292,6 +292,11 @@ export function scegliPercorsoEndu(settings, gara) {
     .sort((a, b) => a.nc - b.nc || Math.abs(a.km - voglio) - Math.abs(b.km - voglio));
   let scelto = cand[0];
   if (!scelto && races.length === 1 && kmPercorsoEndu(races[0].name) == null) scelto = { r: races[0], km: voglio };
+  // Nessun percorso ha i km nel nome (es. Roma Urbs Mundi: "Competitiva" e "Non Competitiva"): vale l'unica competitiva.
+  if (!scelto && races.length > 1 && races.every((r) => kmPercorsoEndu(r.name) == null)) {
+    const comp = races.filter((r) => !NON_COMP.test(chiave(r.name)));
+    if (comp.length === 1) scelto = { r: comp[0], km: voglio };
+  }
   if (!scelto) return null;
   const cat = (scelto.r.categories || []).find((c) => c.name === "general") || (scelto.r.categories || [])[0];
   const opz = cat && ((cat.options || []).find((o) => o.type === "general") || (cat.options || [])[0]);
