@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-13",
  "contenuti": [
+  {
+   "id": "e8d7fe26b856",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tuscany Skytrail Tour 2027: la montagna va di corsa",
+   "estratto": "Torna il circuito toscano con 8 eventi per amanti del trail, dello sky running e della corsa in montagna",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74653668/tuscany-skytrail-tour-2027-circuito-corse-in-montagna/",
+   "data": "2026-12-12",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5919e198-f273-4994-83bb-9ff989bb6497.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
   {
    "id": "63b8e49776c2",
    "tipo": "articolo",
@@ -50,6 +64,31 @@
     "42"
    ],
    "fasi": []
+  },
+  {
+   "id": "d59b69b4af65",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La respirazione 4-7-8 da provare a letto quando il sonno non arriva",
+   "estratto": "Contare il respiro con la 4-7-8 a letto sposta l’attenzione dai pensieri al ritmo, senza promettere scorciatoie per dormire. La respirazione 4-7-8 prevede di inspirare dal naso…",
+   "link": "https://runlovers.it/2026/respirazione-4-7-8-prendere-sonno/",
+   "data": "2026-12-12",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/08-202612121730-Respirazione-W-Unsplash-Erinada-Valpurgieva.jpeg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
   },
   {
    "id": "c9238e7edbd8",
@@ -18811,289 +18850,6 @@
    "fasi": [
     "si_parte",
     "costruzione"
-   ]
-  },
-  {
-   "id": "48f6e0b57a46",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Salire le scale ogni giorno protegge il cuore negli anni",
-   "estratto": "Salire regolarmente le scale attiva una risposta emodinamica immediata, associata a una significativa riduzione del rischio cardiovascolare sul lungo periodo. Cinque rampe al…",
-   "link": "https://runlovers.it/2026/salire-scale-ogni-giorno-cuore-longevita/",
-   "data": "2026-10-13",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/03-20261013-0715-Scale-W-Unsplash-Lindsay-Henwood.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "alimentazione",
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "8c822139dcff",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Nessuno ci ha mai insegnato a correre",
-   "estratto": "La bicicletta, il mare e la corsa che nessuno spiega Mio padre correva curvo, una mano sul sellino e l’altra a mezz’aria, pronta a riprendermi. Il cortile dietro casa era di…",
-   "link": "https://runlovers.it/2026/nessuno-insegnato-correre-adulti/",
-   "data": "2026-10-13",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/imparare-correre-adulti-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "c23ebc1288c2",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Neapolis Marathon, a Napoli i runner di 95 nazioni",
-   "estratto": "Sono oltre 8.000 i partecipanti alla Neapolis Marathon in programma domenica 18 ottobre. Per tutti una maglia che porta un messaggio speciale",
-   "link": "https://www.runnersworld.com/it/eventi/a74124560/neapolis-marathon-corsa-maratona-napoli-runner/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2ed9f170-cc59-4f71-9cb2-255fff03e3d6.jpeg",
-   "argomenti": [
-    "abbigliamento"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "f517b8b8adc2",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Navigare di notte in montagna: il mio orologio!",
-   "estratto": "Navigare di notte in montagna può essere una sfida, ma con l'attrezzatura giusta tutto diventa più semplice e sicuro. In questo video, ti…",
-   "link": "https://www.youtube.com/shorts/NGW2HH97p5w",
-   "data": "2026-10-13",
-   "immagine": "https://i3.ytimg.com/vi/NGW2HH97p5w/hqdefault.jpg",
-   "argomenti": [
-    "mente",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "6a2d2ce564d8",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Mondiali Master di maratona, l'Italia vola con 5 medaglie: i risultati",
-   "estratto": "Nella rassegna iridata Master, gli atleti italiani fanno razzia di medaglie, conquistando anche due ori",
-   "link": "https://www.runnersworld.com/it/news/a74119078/mondiali-master-maratona-risultati/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1631e7bd-058a-493f-88e6-ad2cc56f653c.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "541684bb9809",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Chicago in pillole: 7 spunti da ricordare",
-   "estratto": "Chicago non ha regalato il record del mondo, ma la 48ª edizione è stata ricca di spunti: dal successo di Amos Kipruto ai numeri da primato dei finisher, fino alla sfida tra adidas…",
-   "link": "https://www.runnersworld.com/it/news/a74050288/maratona-chicago-spunti-ricordare/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cce87b31-19bc-4648-951d-af67c6a2ba89.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "f6d93b54c7a4",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Luca Parmitano: l'astronauta italiano che ha concluso un Mondiale Ironman",
-   "estratto": "Alle Hawaii, l'astronauta scrive un pezzo di storia chiudendo i Mondiali di Ironman in 10h27', due ore in meno del suo precedente record. \"Una giornata perfetta\"",
-   "link": "https://www.runnersworld.com/it/news/a74118950/luca-parmitano-astronauta-ironman/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/03b453fa-2558-4db4-8d7e-9fcb74ef268a.jpeg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "39d3337bd341",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Lessona (BI) – 1° Ecotrail, vincono Gazzetto e Giovando",
-   "estratto": "13 ottobre – Per la seconda domenica consecutiva di ottobre, il bellissimo borgo biellese di Lessona (BI) è stato protagonista assoluto nello sport offroad con l’Ecotrail del…",
-   "link": "https://podisti.net/lessona-bi-1-ecotrail-vincono-gazzetto-e-giovando/",
-   "data": "2026-10-13",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Podio-M-lungo.jpg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "f8325e2ba7dc",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le gare da correre nel weekend del 18 ottobre",
-   "estratto": "Nel fine settimana dominato dalla Rome Half Marathon, il calendario è fittissimo di appuntament, con corse e distanze veramente per tutti",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74118986/gare-correre-nel-weekend-18-ottobre-2026/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e6c3eb0f-6e60-4489-9e1a-65dfbcc6197a.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "e65d73e61084",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "I-Marziani sono buoni",
-   "estratto": "Quando si parla degli abitanti di Marte e delle loro intenzioni, esistono due opposte correnti di pensiero. Dal romanzo “La Guerra dei Mondi”, e la successiva lettura in diretta…",
-   "link": "https://podisti.net/i-marziani-sono-buoni/",
-   "data": "2026-10-13",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/I-Marziani-Foto-dal-loro-profilo-Facebook.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "ab793d8e82a0",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "I migliori esercizi di stretching per runner per svegliarsi con energia al mattino",
-   "estratto": "I movimenti delicati favoriscono la circolazione, dando una spinta alla tua giornata",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74115072/esercizi-stretching-energia/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5ce73c4c-169a-4cfa-9fdd-729cb9faf810.jpeg",
-   "argomenti": [
-    "alimentazione",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "70e80cef45a9",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Gli effetti del caffè su forza, resistenza e concentrazione",
-   "estratto": "La caffeina aiuta soprattutto negli sforzi lunghi e nell’attenzione, a patto di dosarla sul proprio peso, prenderla con il giusto anticipo e conoscere la propria soglia. Cosa fa…",
-   "link": "https://runlovers.it/2026/caffe-effetti-forza-resistenza-concentrazione/",
-   "data": "2026-10-13",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/effetti-caffe-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "forza",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "f8a269249b52",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Dolore al ginocchio quando alleni la forza? 5 errori da evitare",
-   "estratto": "Gli esperti sostengono che il punto numero cinque sia più importante",
-   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a74104792/dolore-ginocchio-allenamento-forza-runner/",
-   "data": "2026-10-13",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/88b51ae6-7ea0-4a76-82be-cf187fdf8881.jpg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "a4cb603a5ce9",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Chicago Marathon 2026 senza record: vincono Amos Kipruto e Hawi Feysa",
-   "estratto": "Due maratoneti velocissimi, Amos Kipruto (Kenya) e Jacob Kiplimo (Uganda), domenica 11 ottobre, a Chicago, hanno provato a migliorare il record del mondo della maratona (1:59’30”…",
-   "link": "https://correre.it/chicago-marathon-2026-2/",
-   "data": "2026-10-13",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/Chigago_Marathon_2026_Kipruto_Amos.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "mente",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "0ab001123bcf",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Carboidrati durante la corsa: quanti grammi all’ora?",
-   "estratto": "Carboidrati durante la corsa: quanti grammi all’ora servono davvero? Dal gel alla borraccia: cosa dicono una meta-analisi di 50 studi e le ricerche sulla dose-risposta. E perché…",
-   "link": "https://podisti.net/carboidrati-durante-la-corsa-quanti-grammi-allora/",
-   "data": "2026-10-13",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/ART.12-Scienza-dei-carboidrati-nella-corsa.png",
-   "argomenti": [
-    "rifornimento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
    ]
   }
  ]
