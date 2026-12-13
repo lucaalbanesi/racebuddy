@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-13T08:50Z",
+ "aggiornato": "2026-12-13T15:50Z",
  "novita": [
+  {
+   "id": "n79efdabcbbc",
+   "gara": "H90a44ed91b-10",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "XXIV Roma Urbs Mundi: vincono Lorenzo Brunier e Sara Pontani",
+   "link": "https://podisti.net/xxiv-roma-urbs-mundi-vincono-lorenzo-brunier-e-sara-pontani/",
+   "data": "2026-12-13",
+   "fonte": "Podisti.net",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC00327.jpg",
+   "trovato": "2026-12-13T15:50Z"
+  },
   {
    "id": "n2b46202575c",
    "gara": "E-vienna-42-2027",
