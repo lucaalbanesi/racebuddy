@@ -2,6 +2,230 @@
  "aggiornato": "2026-12-13",
  "contenuti": [
   {
+   "id": "f5987da0c884",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "XXIV Roma Urbs Mundi: vincono Lorenzo Brunier e Sara Pontani",
+   "estratto": "13 dicembre – Oltre 3.400 partecipanti hanno animato questa mattina le strade della Capitale in occasione della XXIV edizione della Roma Urbs Mundi. La manifestazione, una 10…",
+   "link": "https://podisti.net/xxiv-roma-urbs-mundi-vincono-lorenzo-brunier-e-sara-pontani/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC00327.jpg",
+   "argomenti": [
+    "allenamento",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "a16a176008dc",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Si migliora facendo solo corsa lenta? Un aneddoto dei tempi del basket",
+   "estratto": "Si migliora facendo solo corsa lenta per settimane? Ve lo raccontiamo con un aneddoto dei tempi del basket. La corsa lenta serve, ma da…",
+   "link": "https://www.youtube.com/shorts/_lnqKFoS7zo",
+   "data": "2026-12-13",
+   "immagine": "https://i4.ytimg.com/vi/_lnqKFoS7zo/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "51a7957a3572",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Reggio Emilia, Lolkurraru e Mukandanga firmano il trentennale",
+   "estratto": "Il keniano precede Ademe Cuneo al termine di un confronto serrato, mentre la ruandese conquista la quarta vittoria sulle strade emiliane. Nella mezza maratona successi per il…",
+   "link": "https://podisti.net/reggio-emilia-lolkurraru-e-mukandanga-firmano-il-trentennale/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/PodioMaratonaMaschileReggioEmilia2026FotoOrganizzatori.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "0fe702290915",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Mezza Maratona di Siviglia, dominio di Brian Kibet e Rebecca Chelangat. Record italiano per Palmero",
+   "estratto": "Nella gara andalusa, disputata per la prima volta a dicembre dminio africano, ma ottimi risultati per gli atleti azzurri",
+   "link": "https://www.runnersworld.com/it/news/a74686657/mezza-maratona-siviglia-corsa-risultati-italiani/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/img-20250223-115548-67bda259857d6.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "3d6c201ed8ef",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La forza della presa e cosa dice della salute negli anni",
+   "estratto": "La stretta di mano non allunga la vita da sola, ma racconta come sta il sistema muscolare: ecco come allenarla nella routine di ogni giorno. Lo studio PURE , pubblicato su The…",
+   "link": "https://runlovers.it/2026/forza-presa-mani-salute-longevita/",
+   "data": "2026-12-13",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/10-202612131235-Forza-della-presa-W-Unsplash-Lay-Banks.jpg?fit=1920%2C1244&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "12d9c8dab0e0",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Invernalissima, sprint da un secondo: Massimi brucia Dell’Orefice",
+   "estratto": "A Bastia Umbra 1.043 atleti al traguardo: 818 uomini e 225 donne. L’alfiere dell’ASD Atletica Vomano vince in 1h09’20”, precedendo di un secondo il compagno di squadra Lorenzo…",
+   "link": "https://podisti.net/invernalissima-sprint-da-un-secondo-massimi-brucia-dellorefice/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/ArrivoVincitorreInvernalissima2026FotoIcronCam.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "6bfaa6ff3471",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "I ventenni si allenano già per il corpo che avranno a ottant’anni",
+   "estratto": "I ventenni caricano i pesi pensando alla salute futura e migliorano i tempi sui 5 e sui 10 km: durare e spingere non si escludono. Nel report Year in Sport diffuso da Strava il 1…",
+   "link": "https://runlovers.it/2026/gen-z-allenamento-forza-lungo-termine-strava/",
+   "data": "2026-12-13",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/09-202612130930-Ventenni-L-Unsplash-Logan-Weaver.jpeg?fit=1920%2C1285&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "tecnologia"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "a584c57a4b72",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Elisa Palmero record italiano nella mezza maratona di Siviglia",
+   "estratto": "L'azzurra Elisa Palmero ha corso a un ritmo incredibile, conquistando il terzo posto a Siviglia e diventando la nuova primatista italiana della mezza maratona. Un altro passo…",
+   "link": "https://www.runnersworld.com/it/news/a74686613/elisa-palmero-record-italiano-corsa-mezza-maratona-siviglia/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/63531600-ace4-4109-b13b-65696f1398ca.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "18eff1ba9254",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Corsa e camminata: 3 segnali che sei pronto a correre più a lungo",
+   "estratto": "Talk test, percezione dello sforzo e frequenza cardiaca possono indicare quando è il momento di allungare gli intervalli di corsa e ridurre quelli camminati",
+   "link": "https://www.runnersworld.com/it/allenamento/corsa-principianti/a74660930/corsa-camminata-quando-aumentare-intervalli/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fbe387bb-47a9-4157-912d-04dd294f7994.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "74a20e183fd4",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Corsa della Dea, Pascarella non tradisce le attese: vittoria in casa a Bellona",
+   "estratto": "Il portacolori dell’ASD ASI Polisportiva Bellona conquista la settima edizione in 31’26”, precedendo Benrkia Abdelmajid di appena cinque secondi. Tra le donne successo per Angela…",
+   "link": "https://podisti.net/corsa-della-dea-pascarella-non-tradisce-le-attese-vittoria-in-casa-a-bellona/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/IMG_20261213_140501.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "cb99b9556a88",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Campionati Europei di cross: Nadia Battocletti al terzo oro",
+   "estratto": "Inarrestabile Battocletti, terzo oro per lei agli europei di corsa campestre. Bronzo a squadre della formazione femminile Under 20",
+   "link": "https://www.runnersworld.com/it/news/a74687086/campionati-europei-di-cross-nadia-battocletti-al-terzo-oro/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/21336fbf-010d-45de-a327-6fdd23599d76.jpeg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "2ebd054acefb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "5 modi in cui barano i runner nelle maratone e come scoprirli",
+   "estratto": "Tagli di percorso, mezzi di trasporto e molto altro: le scorrettezze più diffuse nelle gare e i controlli usati per individuarle",
+   "link": "https://www.runnersworld.com/it/news/a74662435/come-barano-runner-maratone/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4afbb8ae-64de-47cf-b92b-f4207f1379de.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
    "id": "e8d7fe26b856",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
