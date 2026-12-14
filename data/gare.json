@@ -1,328 +1,7 @@
 {
-  "aggiornato": "2026-12-07T04:18:25Z",
+  "aggiornato": "2026-12-14T04:18:32Z",
   "fonte": "Calendario FIDAL (https://www.fidal.it/calendario.php), calendario FIDAL di maratone e mezze dell'anno successivo e calendario di Gare Podistiche Lazio (https://www.garepodistichelazio.it/gare-lazio.php)",
   "gare": [
-    {
-      "id": "Hae40c6e934-k5.5",
-      "nome": "Candelo (BI) - 11a Corsa degli Elfi - Km. 5,5",
-      "data": "2026-12-08",
-      "luogo": "CANDELO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 5.5
-    },
-    {
-      "id": "He80025b920-k5",
-      "nome": "Cuneo (CN) - 6a Babbo Run - Km. 5",
-      "data": "2026-12-08",
-      "luogo": "CUNEO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 5.0
-    },
-    {
-      "id": "H5e34172db0-k9.9",
-      "nome": "IV CORRI PER AMORE - KM 9,900",
-      "data": "2026-12-08",
-      "luogo": "CARDITO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "Le6e3c3529f-k9.9",
-      "nome": "LA NATALINA",
-      "data": "2026-12-08",
-      "luogo": "MONTEROTONDO",
-      "provincia": "RM",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-La-Natalina",
-      "km": 9.9,
-      "ora": "09:15",
-      "quota": "Iscrizioni Chiuse"
-    },
-    {
-      "id": "L600a7fc214-k6.5",
-      "nome": "La Scalata delle Costarelle",
-      "data": "2026-12-08",
-      "luogo": "ARCE",
-      "provincia": "FR",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-La-Scalata-delle-Costarelle",
-      "km": 6.5,
-      "ora": "10:00"
-    },
-    {
-      "id": "L40395753f2-k10.5",
-      "nome": "Memorial Bucci Giuseppe",
-      "data": "2026-12-08",
-      "luogo": "ARTENA",
-      "provincia": "RM",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Memorial-Bucci-Giuseppe",
-      "km": 10.5,
-      "ora": "09:30",
-      "quota": "Termine Iscrizione: 07/12/2026 Ultimo Giorno"
-    },
-    {
-      "id": "Hde11adfe65-k15",
-      "nome": "PANORAMICA CAPRI - ANACAPRI 15 KM - V MEMORIAL G. VESPOLI",
-      "data": "2026-12-08",
-      "luogo": "CAPRI",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 15.0
-    },
-    {
-      "id": "Ld64a1eb85b-k5",
-      "nome": "Penta Run (Non Competitiva)",
-      "data": "2026-12-08",
-      "luogo": "ROMA",
-      "provincia": "RM",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Penta-Run-(Non-Competitiva)",
-      "km": 5.0,
-      "ora": "08:00"
-    },
-    {
-      "id": "H31527128db-21",
-      "nome": "XV^ Mezza Maratona 'Giuseppe Cerone' Citta' di San Miniato",
-      "data": "2026-12-08",
-      "luogo": "SAN MINIATO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Hbf79bfb00d-k6",
-      "nome": "Carrù (CN) - 1a Bue d'Cursa - Km. 6",
-      "data": "2026-12-11",
-      "luogo": "CARRù",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 6.0
-    },
-    {
-      "id": "Heb1f9abbdd-k5",
-      "nome": "Borgo San Dalmazzo (CN) - 3a Lumache da Corsa - Km. 5",
-      "data": "2026-12-12",
-      "luogo": "BORGO SAN DALMAZZO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 5.0
-    },
-    {
-      "id": "L43fe79c8af-k7",
-      "nome": "Corsa di Natale (Non Competitiva)",
-      "data": "2026-12-12",
-      "luogo": "LADISPOLI",
-      "provincia": "RM",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Corsa-di-Natale-(Non-Competitiva)",
-      "km": 7.0,
-      "ora": "09:30",
-      "quota": "Termine Iscrizione: 12/12/2026"
-    },
-    {
-      "id": "H7e54ba4e8c-k6",
-      "nome": "Pianfei (CN) - 3a Crusà Run Pianfei - Km. 6",
-      "data": "2026-12-12",
-      "luogo": "PIANFEI",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 6.0
-    },
-    {
-      "id": "H4603a81dfd-10",
-      "nome": "4^ Tropea in Corsa corsa su strada All/Ass/Master 10 km circa",
-      "data": "2026-12-13",
-      "luogo": "TROPEA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "L2360dda95a-k11",
-      "nome": "Corsa di ValleluC'e'",
-      "data": "2026-12-13",
-      "luogo": "VALLELUCE (SANT'ELIA FIUMERAPIDO)",
-      "provincia": "FR",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Corsa-di--ValleluC'e'",
-      "km": 11.0,
-      "ora": "10:00",
-      "quota": "Termine Iscrizione: 11/12/2026"
-    },
-    {
-      "id": "Hd3e6d7e98f-21",
-      "nome": "Fatiche di Ercole Half Marathon",
-      "data": "2026-12-13",
-      "luogo": "POLICORO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "L8c1538ddfa-k9.7",
-      "nome": "Genus Solis Invicti",
-      "data": "2026-12-13",
-      "luogo": "OLEVANO ROMANO",
-      "provincia": "RM",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Genus-Solis-Invicti",
-      "km": 9.7,
-      "ora": "10:00",
-      "quota": "Termine Iscrizione: 10/12/2026"
-    },
-    {
-      "id": "H8bf9c917cf-21",
-      "nome": "III^ Mezza Maratona del Tricolore",
-      "data": "2026-12-13",
-      "luogo": "REGGIO NELL'EMILIA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Ha5570f355c-k9.5",
-      "nome": "Torino (TO) - 6a Miglia di Natale - Km. 9,5",
-      "data": "2026-12-13",
-      "luogo": "TORINO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.5
-    },
-    {
-      "id": "H25ab7f4606-k9.9",
-      "nome": "VI AVELLINO RUN - TROFEO AGATON CITTA' DI AVELLINO - KM 9,900",
-      "data": "2026-12-13",
-      "luogo": "AVELLINO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "H6499ae76d0-k9.9",
-      "nome": "VII LA CORSA DELLA DEA - KM 9,900",
-      "data": "2026-12-13",
-      "luogo": "BELLONA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "H1ca2fac114-42",
-      "nome": "VIII^ Naturosa Catania Marathon",
-      "data": "2026-12-13",
-      "luogo": "CATANIA",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Hf87bbcd056-21",
-      "nome": "VIII^ Naturosa Half Marathon",
-      "data": "2026-12-13",
-      "luogo": "CATANIA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H90cfe48275-k9.9",
-      "nome": "XI VIVI SAN VITALIANO - KM 9,900",
-      "data": "2026-12-13",
-      "luogo": "SAN VITALIANO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "Hf87a9559ff-21",
-      "nome": "XLVIII^ Invernalissima",
-      "data": "2026-12-13",
-      "luogo": "BASTIA UMBRA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H864d35f9e9-21",
-      "nome": "XL^ Salento Half Marathon 2026",
-      "data": "2026-12-13",
-      "luogo": "COLLEPASSO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H90a44ed91b-10",
-      "nome": "XXIV^ Roma Urbs Mundi",
-      "data": "2026-12-13",
-      "luogo": "ROMA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "ora": "08:30",
-      "quota": "Termine Iscrizione: 07/12/2027",
-      "provincia": "RM",
-      "scheda_lazio": "https://www.garepodistichelazio.it/info-gara-Roma-Urbs-Mundi"
-    },
-    {
-      "id": "H466b8254ce-42",
-      "nome": "XXX^ Maratona di Reggio Emilia Citta' del Tricolore",
-      "data": "2026-12-13",
-      "luogo": "REGGIO NELL'EMILIA",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
     {
       "id": "H1648e4a8fe-k11.5",
       "nome": "Bra (CN) - 7a 3 Colli di Bra - Km. 11,5",
@@ -423,6 +102,17 @@
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php",
       "km": 5.0
+    },
+    {
+      "id": "H47154b0b21-k9.9",
+      "nome": "XI LA CLASSICA D'INVERNO - KM 9,900",
+      "data": "2026-12-20",
+      "luogo": "CASTELPAGANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.9
     },
     {
       "id": "Ha6b6be26fb-k9.9",
@@ -1609,6 +1299,17 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "Hd8ff6d6fca-k9",
+      "nome": "FVG27 - 4^ Alberoni 9K",
+      "data": "2027-03-06",
+      "luogo": "STARANZANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.0
+    },
+    {
       "id": "Hc157e21ca5-10",
       "nome": "III^ Pu.Ma Ten",
       "data": "2027-03-07",
@@ -2742,16 +2443,6 @@
       "nome": "IV^ Trofeo Citta' di Aidone",
       "data": "2027-04-18",
       "luogo": "AIDONE",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H1cc1ca9101-10",
-      "nome": "I^ Correre Donna",
-      "data": "2027-04-18",
-      "luogo": "FOGGIA",
       "distanza": "10",
       "annullata": false,
       "fonte": "FIDAL",
@@ -3924,6 +3615,16 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "Heb6c935349-10",
+      "nome": "I^ Correre Donna",
+      "data": "2027-06-06",
+      "luogo": "FOGGIA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "Lf1afac6bcc-k11",
       "nome": "Panoramica Pian della Faggeta",
       "data": "2027-06-06",
@@ -4103,7 +3804,7 @@
       "data": "2027-06-20",
       "luogo": "MONREALE",
       "distanza": "10",
-      "annullata": false,
+      "annullata": true,
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php"
     },
@@ -5802,6 +5503,16 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "Hf090607d9f-10",
+      "nome": "VI^ XI Trofeo Equilibra - V Trofeo Nunzio Ganci Uno di Noi",
+      "data": "2027-11-07",
+      "luogo": "PALERMO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "Hf8d82cc66c-21",
       "nome": "V^ Co.Ro. Half Marathon",
       "data": "2027-11-07",
@@ -6125,16 +5836,6 @@
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php",
       "km": 10.5
-    },
-    {
-      "id": "H1a1462c495-10",
-      "nome": "VI^ XI Trofeo Equilibra - V Trofeo Nunzio Ganci Uno di Noi",
-      "data": "2027-11-21",
-      "luogo": "PALERMO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "H972b1bf589-21",
