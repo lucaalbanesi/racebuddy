@@ -2,6 +2,290 @@
  "aggiornato": "2026-12-14",
  "contenuti": [
   {
+   "id": "2a0f9689898a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Sfida il freddo: 5 superpoteri che la corsa invernale regala a corpo e mente",
+   "estratto": "Che tu non veda l’ora di correre in inverno o che aspetti con ansia la primavera, correre qualche km al freddo può rivelarsi un vantaggio",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74687535/scorrere-freddo-benefici-corpo-mente/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/15135112-17ff-49ca-a3cc-8709241cafb2.jpg",
+   "argomenti": [
+    "mente",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "c004ea67fbd2",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Road to 42K: la pasta nella preparazione della prima maratona",
+   "estratto": "Dai pasti prima dei lunghi alle ricette preferite: come Strapasta Garofalo ha accompagnato i runner di Road to 42K verso Firenze",
+   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74695639/road-42k-pasta-preparazione-prima-maratona/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/44ae2c4f-68b3-4bfc-a196-45c14bbd5162.jpg",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "c8272df015f1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Off-season, 2 abitudini di allenamento da ridurre dopo una gara",
+   "estratto": "Gli allenatori spiegano cosa non vale la pena fare tra un blocco di allenamento e l'altro",
+   "link": "https://www.runnersworld.com/it/allenamento/a74687528/off-season-corsa-cosa-ridurre/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/21a1cc4a-0f13-442b-9866-2911ac418940.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9a598f9ad93d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "L’Eldorado del running è in Spagna: Palmero e non solo, perché le gare iberiche sono perfette per correre forte",
+   "estratto": "Il primato italiano di Elisa Palmero siglato a Siviglia è solo l'ultimo caso: Valencia, Barcellona, ma anche Laredo e Castellon, cosa rende queste gare il paradiso dei runner",
+   "link": "https://www.runnersworld.com/it/news/a74690990/perche-gare-spagnole-veloci/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a89d0da7-9e52-4feb-811d-7ba4026a1901.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "703715d32f1d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le scarpe da corsa più attese del 2027. Dalle super scarpe spesse 59 mm ai modelli da gara",
+   "estratto": "Le nuove mescole A-TPU, le scarpe da gara super ammortizzate e quelle senza piastra, saranno le protagoniste della corsa nel nuovo anno. Scopriamo le novità in arrivo",
+   "link": "https://www.runnersworld.com/it/scarpe/a74690768/2027-scarpe-corsa-novita-running-gare/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5b58f5e8-af60-4841-9f58-56beab35ca14.png",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "bc854df0a6f6",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le regole della pista e le prime ripetute, il programma di un mese",
+   "estratto": "Quattro sedute, una a settimana, per entrare in un campo di atletica sapendo come muoversi e scoprire cosa sanno fare le gambe su un anello misurato. Le usanze che regolano una…",
+   "link": "https://runlovers.it/2026/programma-mese-regole-pista-prime-ripetute/",
+   "data": "2026-12-14",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ripetute-pista-principianti-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "920dacf5bfb8",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Il record di Elisa Palmero, il tris di Nadia Battocletti: tutti i risultati del weekend",
+   "estratto": "Due magnifiche top runner azzurre conquistano la copertina nella domenica 13 dicembre: Elisa Palmero , che stabilisce il record italiano di mezza maratona, e Nadia Battocletti…",
+   "link": "https://correre.it/il-record-di-elisa-palmero-il-tris-di-nadia-battocletti-tutti-i-risultati-del-weekend/",
+   "data": "2026-12-14",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/eurocross-2026-sara-ferrari.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "mente",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "fe23bf9aa37d",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Il calendario delle maratone del 2027",
+   "estratto": "Il calendario delle maratone del 2027 , in continuo aggiornamento, per programmare al meglio la tua stagione, diviso mese per mese. L’occasione perfetta per visitare un nuovo…",
+   "link": "https://correre.it/il-calendario-delle-maratone-del-2027/",
+   "data": "2026-12-14",
+   "immagine": "https://correre.it/wp-content/uploads/2024/10/image72.jpg",
+   "argomenti": [
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "6b6b9b291639",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Hara hachi bu: l’abitudine di alzarsi da tavola prima di essere sazi",
+   "estratto": "Il senso di sazietà impiega circa venti minuti a raggiungere il cervello: appoggiare la forchetta prima di sentirti pieno cambia il tuo pomeriggio. Hara hachi bu è un insegnamento…",
+   "link": "https://runlovers.it/2026/hara-hachi-bu-alzarsi-tavola-prima-sazi/",
+   "data": "2026-12-14",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/01-202612141235-Hara-hachi-bu-W-Unspalsh-An-Vision.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "286c8eaab6f7",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Fascite plantare: esercizi per prevenirla e rinforzare il piede",
+   "estratto": "Gli esercizi di forza e mobilità per prevenire la fascite plantare e proteggere il piede durante la corsa",
+   "link": "https://www.runnersworld.com/it/salute/infortuni/a74688959/fascite-plantare-esercizi-prevenzione-runner/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/20b9e902-4de9-4dc7-bccc-fc09ecb00ff1.jpg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "8a189fb0b430",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Corsa lenta: benefici, a che ritmo correre e quanto farla",
+   "estratto": "Gli esperti spiegano cosa significa correre lentamente e quali sono i vantaggi mentali e fisici di questo allenamento",
+   "link": "https://www.runnersworld.com/it/allenamento/a46451126/benefits-of-slow-running/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/90c7e6fd-5695-4dad-9f77-a6120bfb5258.jpeg",
+   "argomenti": [
+    "allenamento",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "60d019aac83c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Correre con raffreddore, influenza o febbre: quando puoi allenarti e quando devi fermarti",
+   "estratto": "Hai il naso chiuso, la tosse o il mal di gola e non sai se uscire a correre? Non sempre un raffreddore impone uno stop, ma con sintomi più importanti è necessario fermarsi. Ecco…",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a40500539/corsa-influenza-febbre-raffreddore-tosse-quando-correre-fermarsi/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/52bfb95e-8759-4955-ac53-08e2a9a35fc7.jpeg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "1ef7f5e00a15",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come ritrovare la motivazione per correre (anche d’inverno)",
+   "estratto": "Se la voglia di uscire a correre è sempre meno, prova a seguire questi suggerimenti per ridare ritmo ai tuoi allenamenti",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a43572831/6-consigli-ritrovare-motivazione-corsa/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/146f72d8-a7a2-468e-94c7-fdb2055fff35.jpeg",
+   "argomenti": [
+    "allenamento",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "6e9b4466d04d",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Attività fisica per bambini: non serve un piano di allenamento, basta un parco giochi",
+   "estratto": "Arrampicarsi sullo scivolo del parco, pedalare fino a scuola, trasformare il divano in una parete da scalare o seguire mamma e papà in un’escursione del fine settimana: per i più…",
+   "link": "https://www.garmin.com/it-IT/blog/smartwatch/attivita-fisica-bambini/",
+   "data": "2026-12-14",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/allenamento-per-bambini.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "f5987da0c884",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -7497,25 +7781,6 @@
     "costruzione",
     "scarico",
     "gara"
-   ]
-  },
-  {
-   "id": "60d019aac83c",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Correre con il raffreddore (o mal di gola): quando è sicuro e quando no",
-   "estratto": "Capire i segnali dell’organismo aiuta a scegliere se proseguire con l’attività oppure concedersi riposo",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a40500539/corsa-influenza-febbre-raffreddore-tosse-quando-correre-fermarsi/",
-   "data": "2026-11-20",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/52bfb95e-8759-4955-ac53-08e2a9a35fc7.jpeg",
-   "argomenti": [
-    "recupero",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "dopo"
    ]
   },
   {
