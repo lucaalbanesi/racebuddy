@@ -1,17 +1,6 @@
 {
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "gare": [
-  {
-   "id": "H90a44ed91b-10",
-   "nome": "XXIV^ Roma Urbs Mundi",
-   "data": "2026-12-13",
-   "luogo": "ROMA",
-   "distanza": "10",
-   "fonte": "FIDAL",
-   "prima_aggiunta": "2026-10-14",
-   "aggiunte": 11,
-   "ultima_aggiunta": "2026-11-30"
-  },
   {
    "id": "L12edf35333-10",
    "nome": "La Corsa di Miguel",
