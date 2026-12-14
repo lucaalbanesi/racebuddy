@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "contenuti": [
   {
    "id": "f5987da0c884",
@@ -40,6 +40,22 @@
    ]
   },
   {
+   "id": "dbda0965cb0f",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Sammichele (BA) – 1° Trofeo CAB, s’impongono El Yaagoubi e Cafagna",
+   "estratto": "13 dicembre – La prima edizione del Trofeo CAB Sammichele ha chiuso il Trofeo Terra di Bari 2026, al termine di quindici prove avvincenti e combattute. Sammichele di Bari, “uno…",
+   "link": "https://podisti.net/sammichele-ba-1-trofeo-cab-simpongono-el-yaagoubi-e-cafagna/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/0234.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "51a7957a3572",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -59,6 +75,58 @@
    "fasi": []
   },
   {
+   "id": "66a93bb06c55",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Padova – Breakfast Run: The Warm-Up, una festa di sorrisi in corsa",
+   "estratto": "13 dicembre – Una festa di sorrisi, spirito natalizio e voglia di stare insieme ha scaldato la domenica mattina padovana. La “Breakfast Run: The Warm-Up” ha fatto centro…",
+   "link": "https://podisti.net/padova-breakfast-run-the-warm-up-una-festa-di-sorrisi-in-corsa/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/BR-13-12_partenza_drone-Videoe2.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "613aba961243",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Natale Rasino, sport e spirito natalizio nei boschi della Rasa",
+   "estratto": "13 dicembre – Rasa (VA) – Una giornata all’insegna dello sport, della condivisione e dello spirito natalizio ha animato i boschi della Rasa in occasione del sesto Natale Rasino…",
+   "link": "https://podisti.net/natale-rasino-sport-e-spirito-natalizio-nei-boschi-della-rasa/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC_4452-podisti-net.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0b4021f7d7dc",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "NADIA BATTOCLETTI VINCE GLI EUROPEI DI CROSS E CALA IL TRIS",
+   "estratto": "La regina è sempre lei. Con una prova di forza che non ammette repliche, Nadia Battocletti vince in solitaria gli Europei di cross 2026 , firmando uno storico “triplete”. Dopo…",
+   "link": "https://correre.it/nadia-battocletti-vince-gli-europei-di-cross-e-cala-il-tris/",
+   "data": "2026-12-13",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/battocletti-europei-cross-2026-zig-zag.jpg",
+   "argomenti": [
+    "forza",
+    "gara",
+    "mente",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
    "id": "0fe702290915",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -73,6 +141,27 @@
     "notizie"
    ],
    "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "7bb49b9014ff",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Reggio Emilia: 30esimo tra freddo e festa. Tutti i risultati",
+   "estratto": "Oltre 3.300 runner hanno sfidato il freddo emiliano: podi internazionali nella maratona, dominio azzurro nella mezza femminile",
+   "link": "https://www.runnersworld.com/it/news/a74687896/maratona-reggio-emilia-2026-risultati/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/27456533-1b36-4e3c-9a8b-8d78b180f05d.jpg",
+   "argomenti": [
+    "gara",
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
     "21"
    ],
    "fasi": []
@@ -117,6 +206,20 @@
    ]
   },
   {
+   "id": "16d71fbf7c3b",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Il Trofeo Monga resiste indomito nel fortino di Pioltello",
+   "estratto": "Domenica mattina 13 dicembre. Siamo a Pioltello (MI), nel fortino dell’Athletic Team che ha preso in mano questo storico circuito di corsa campestre per difenderlo…",
+   "link": "https://podisti.net/il-trofeo-monga-resiste-indomito-nel-fortino-di-pioltello/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2025/12/MongaPioltello2025FotoRLollini.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "6bfaa6ff3471",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -138,6 +241,74 @@
     "si_parte",
     "costruzione"
    ]
+  },
+  {
+   "id": "f22ef8ad302e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I passaggi di Elisa Palmero per il nuovo record italiano in mezza maratona",
+   "estratto": "Una gara chirurgica, un passaggio al decimo chilometro che varrebbe anche come prestazione assoluta: il capolavoro di Elisa Palmero in numeri",
+   "link": "https://www.runnersworld.com/it/news/a74687544/passaggi-elisa-palmero-record-italiano-mezza-maratona/",
+   "data": "2026-12-13",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/10af90b9-07d5-4296-96f6-30acd4b55a33.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "865e389df456",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "GTT XmasTrail dominata dai veneti Bertoldo, Carcano, Roccon e dalla trentina Tesolin",
+   "estratto": "Torbole (Garda Trentino), 12 dicembre 2026 – Pronostici confermati alla nona edizione di GTT XmasTrail a Torbole sul Garda, con una sola eccezione: nessun atleta altoatesino ha…",
+   "link": "https://podisti.net/gtt-xmastrail-dominata-dai-veneti-bertoldo-carcano-roccon-e-dalla-trentina-tesolin/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/I-vincitori-della-30-km.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "786149e0644e",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Europei corsa campestre a Belgrado: altro giro, altro oro per Nadia Battocletti",
+   "estratto": "Belgrado, 13 dicembre 2026. Impossibile ignorare la tragedia capitata alle porte di Belgrado, diversi morti e quasi 2.000 feriti, quindi è stato un gesto doveroso da parte del…",
+   "link": "https://podisti.net/europei-corsa-campestre-a-belgrado-altro-giro-altro-oro-per-nadia-battocletti/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Battocletti3_Belgrado2026.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "78dbc89a71eb",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Elisa Palmero: nuovo record italiano sulla mezza maratona",
+   "estratto": "Siviglia , 13 dicembre 2026. L’azzurra supera di quaranta secondi il primato sui 21,097 km di Ejjafini e Yaremchuk, migliora di oltre un minuto il personale e arriva terza a…",
+   "link": "https://podisti.net/elisa-palmero-nuovo-record-italiano-sulla-mezza-maratona/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/palmero_lo.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
   },
   {
    "id": "a584c57a4b72",
@@ -189,6 +360,25 @@
    "immagine": "https://podisti.net/wp-content/uploads/2026/12/IMG_20261213_140501.jpg",
    "argomenti": [],
    "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "dda5d854c21c",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Collepasso (LE) – 40^ Salento Half Marathon, vincono Riso e De Luca",
+   "estratto": "13 dicembre – Edizione storica per la Salento Half Marathon, che ha raggiunto la quarantesima volta di questa mezza maratona, orgoglio del podismo salentino e pugliese. Unitamente…",
+   "link": "https://podisti.net/collepasso-le-40-salento-half-marathon-vincono-riso-e-de-luca/",
+   "data": "2026-12-13",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/938250693_10217257502347318_2634.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
    "fasi": []
   },
   {
@@ -750,6 +940,28 @@
    ],
    "fasi": [
     "costruzione"
+   ]
+  },
+  {
+   "id": "1acc7abc9d0f",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Superset: abbinare due esercizi per allenarsi in meno tempo",
+   "estratto": "Due esercizi in fila e la pausa solo alla fine della coppia: la seduta si accorcia e il lavoro resta, se si sceglie bene quale esercizio va con quale. Cos’è un superset e da dove…",
+   "link": "https://runlovers.it/2026/superset-allenarsi-meno-tempo/",
+   "data": "2026-12-10",
+   "immagine": "https://runlovers.it/wp-content/uploads/2026/12/superset-esercizi-foto.jpg",
+   "argomenti": [
+    "forza",
+    "recupero",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
    ]
   },
   {
@@ -18847,234 +19059,6 @@
    ],
    "distanze": [],
    "fasi": []
-  },
-  {
-   "id": "54ce6a6660c0",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Una partita a tennis allena gambe, cuore e prontezza di riflessi",
-   "estratto": "Una partita a tennis rompe la traiettoria lineare della corsa, costringendo il tuo corpo a gestire decelerazioni violente e reazioni visive istantanee. Struttura metabolica…",
-   "link": "https://runlovers.it/2026/tennis-cross-training-gambe-cuore-riflessi/",
-   "data": "2026-10-14",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/05-20261014-1235-Tennis-T-Unsplash-Moises-Alex.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "dopo"
-   ]
-  },
-  {
-   "id": "1ff4c5107e28",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Sono un nutrizionista: ecco cosa mangio prima di una mezza maratona",
-   "estratto": "Le mie 24 ore prima di una mezza maratona: tanti carboidrati, ma non necessariamente tante calorie. Il mio protocollo, dalla colazione alla linea di partenza.",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74127281/cosa-mangio-prima-mezza-maratona/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/48f9d8a6-0362-4877-8339-8a4d425ce149.jpeg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "30feb7779424",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Leonardo Trulli Race, 10 km nel cuore della Valle d’Itria",
-   "estratto": "Trulli, vigneti e masserie, domenica 18 ottobre Locorotondo ospita la Leonardo Trulli Race, gara che unisce corsa, tradizioni pugliesi e scoperta del territorio",
-   "link": "https://www.runnersworld.com/it/eventi/a74124804/leonardo-trulli-race-corsa-gara-10-km-valle-itria/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/valle-d-itria-trulli-half-marathon-1661348069.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "10"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "9511e9d62c23",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La prima generazione che invecchia correndo",
-   "estratto": "Al ritiro pettorali di una mezza maratona di provincia, la fila si blocca davanti a un uomo sulla sessantina. Porta la canotta di una stracittadina del 1991, lavata così tante…",
-   "link": "https://runlovers.it/2026/prima-generazione-invecchia-correndo-over-60/",
-   "data": "2026-10-14",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/correre-60-anni-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "gara"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "gara"
-   ]
-  },
-  {
-   "id": "461e18701e7e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "La corsa, da sport a spot. Quando l’immagine corre più veloce dei runner",
-   "estratto": "Si moltiplicano i casi di influencer sorpresi a imbrogliare nelle gare pur di riuscire a comunicare una \"super prestazione\". Riflessione sui valori dell'etica sportiva nell'epoca…",
-   "link": "https://www.runnersworld.com/it/news/a74127695/imbroglio-corsa-squalifica-runner-maratona-social-influencer/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1f16cf2c-00c2-45f9-bdc1-512a2ca602af.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "72f2884d2b2e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Il giusto abbigliamento per correre in inverno",
-   "estratto": "Scopri cosa indossare per non dover rinunciare alla passione della corsa neanche con le temperature più rigide",
-   "link": "https://www.runnersworld.com/it/equipment/abbigliamento/a45626490/abbigliamento-per-correre-inverno/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/women-running-on-snow-in-winter-royalty-free-image-1698156572.jpg",
-   "argomenti": [
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "ada4b68ba1d6",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Esercizi di reattività per runner: il circuito per migliorare appoggio e coordinazione",
-   "estratto": "Per correre meglio non basta avere forza: bisogna imparare a usarla. Questo circuito migliora coordinazione, qualità dell'appoggio e rapidità del gesto di corsa",
-   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/g74116860/esercizi-reattivita-runner-appoggio-coordinazione/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/vidthumb/a716a0b6-ce95-4a1d-85d2-2c461b51ed7f/6e5852c0-0c9a-4bf4-931e-8e2d6110607a.png",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "883b975956c7",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Diagonale des Fous: Tom Evans e Ruth Croft guidano l’assalto alla Réunion",
-   "estratto": "I vincitori dell'UTMB 2025 saranno al via di una delle 100 miglia più dure al mondo, che quest'anno si correrà su un percorso ancora più duro",
-   "link": "https://www.runnersworld.com/it/news/a74121699/diagonale-des-fous-tom-evans-ruth-croft-reunion/",
-   "data": "2026-10-14",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/49a8be2f-5072-4d33-b46f-9c71288127bd.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "2e14abe38d83",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Come capisci se stai correndo in modo poco economico?",
-   "estratto": "Come capisci se stai correndo in modo poco economico? Guarda la cadenza (sotto i 165 passi al minuto è un campanello d'allarme), quanto…",
-   "link": "https://www.youtube.com/shorts/QYvTLPdqw1E",
-   "data": "2026-10-14",
-   "immagine": "https://i2.ytimg.com/vi/QYvTLPdqw1E/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "48fdd58ac256",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Cento passi al minuto per una camminata che allena il cuore",
-   "estratto": "Camminare a cento passi al minuto trasforma lo spostamento quotidiano in uno stimolo cardiovascolare misurabile, accessibile senza cardiofrequenzimetro. La durata della camminata…",
-   "link": "https://runlovers.it/2026/cento-passi-minuto-camminata-veloce-cuore/",
-   "data": "2026-10-14",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/04-20261014-0715-100-Passi-W-Unsplash-Ritual-Visuals.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "recupero",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "ef2c8aef17d8",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Brian Reynolds, due protesi al traguardo della Leadville 100 Mile",
-   "estratto": "Nel 2023 si era fermato dopo 50 miglia. Tre anni dopo ha completato l’ultramaratona del Colorado in 28h55’43”, affrontando anche i crampi nel finale. Leadville (USA) – Nel trail…",
-   "link": "https://podisti.net/brian-reynolds-due-protesi-al-traguardo-della-leadville-100-mile/",
-   "data": "2026-10-14",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Brian-Reynolds-2026-Leadville-100-Mile-finish.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "3f30f2dce7be",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Allenamento lungo con il nuovo gear Fuga #running #marathon #fuga",
-   "estratto": "Siete pronti a scoprire il progetto che mi ha fatto letteralmente impazzire? In questo video vi mostro Gear Fuga, una novità incredibile…",
-   "link": "https://www.youtube.com/shorts/Rxv-ZQr0WNw",
-   "data": "2026-10-14",
-   "immagine": "https://i3.ytimg.com/vi/Rxv-ZQr0WNw/hqdefault.jpg",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
   }
  ]
 }
