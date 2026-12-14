@@ -1,20 +1,6 @@
 {
- "aggiornato": "2026-12-13T15:50Z",
+ "aggiornato": "2026-12-14T03:50Z",
  "novita": [
-  {
-   "id": "n79efdabcbbc",
-   "gara": "H90a44ed91b-10",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "XXIV Roma Urbs Mundi: vincono Lorenzo Brunier e Sara Pontani",
-   "link": "https://podisti.net/xxiv-roma-urbs-mundi-vincono-lorenzo-brunier-e-sara-pontani/",
-   "data": "2026-12-13",
-   "fonte": "Podisti.net",
-   "ufficiale": false,
-   "tipo": "articolo",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC00327.jpg",
-   "trovato": "2026-12-13T15:50Z"
-  },
   {
    "id": "n2b46202575c",
    "gara": "E-vienna-42-2027",
@@ -44,20 +30,6 @@
    "trovato": "2026-12-10T04:50Z"
   },
   {
-   "id": "n27a2661a4db",
-   "gara": "H90a44ed91b-10",
-   "tema": "iscrizioni",
-   "urgenza": "app",
-   "titolo": "XXIV Roma Urbs Mundi: superata quota 3.200 iscritti verso la gara del 13 dicembre all’Eur",
-   "link": "https://www.romaurbsmundi.it/2026/12/03/xxiv-roma-urbs-mundi-superata-quota-3-200-iscritti-verso-la-gara-del-13-dicembre-alleur/",
-   "data": "2026-12-03",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://i0.wp.com/www.romaurbsmundi.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-13.26.02.jpeg?resize=760%2C1013&ssl=1",
-   "trovato": "2026-12-03T13:50Z"
-  },
-  {
    "id": "n5dded6164b7",
    "gara": "E-copenaghen-mezza-21-2027",
    "tema": "promo",
@@ -70,34 +42,6 @@
    "tipo": "articolo",
    "immagine": "https://cphhalf.dk/wp-content/uploads/2026/11/54796513647_65f22a9766_c-1.jpg",
    "trovato": "2026-12-02T08:50Z"
-  },
-  {
-   "id": "neffcdb852a7",
-   "gara": "H90a44ed91b-10",
-   "tema": "maglia",
-   "urgenza": "subito",
-   "titolo": "XXIV Roma Urbs Mundi: a un mese dal via svelata la nuova maglia tecnica firmata Mizuno",
-   "link": "https://www.romaurbsmundi.it/2026/11/25/xxiv-roma-urbs-mundi-a-un-mese-dal-via-svelata-la-nuova-maglia-tecnica-firmata-mizuno/",
-   "data": "2026-11-25",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://i0.wp.com/www.romaurbsmundi.it/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-14.05.45.jpeg?resize=760%2C1013&ssl=1",
-   "trovato": "2026-11-25T10:50Z"
-  },
-  {
-   "id": "n19bc989248e",
-   "gara": "H90a44ed91b-10",
-   "tema": "medaglia",
-   "urgenza": "subito",
-   "titolo": "XXIV Roma Urbs Mundi: svelata la medaglia ufficiale per tutti i finisher della gara",
-   "link": "https://www.romaurbsmundi.it/2026/11/25/xxiv-roma-urbs-mundi-svelata-la-medaglia-ufficiale-per-tutti-i-finisher-della-gara/",
-   "data": "2026-11-25",
-   "fonte": "Sito ufficiale",
-   "ufficiale": true,
-   "tipo": "articolo",
-   "immagine": "https://i0.wp.com/www.romaurbsmundi.it/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-23-at-20.39.50.jpeg?resize=687%2C1024&ssl=1",
-   "trovato": "2026-11-25T10:50Z"
   },
   {
    "id": "n7d4ab9f037f",
