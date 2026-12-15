@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-15",
  "contenuti": [
   {
    "id": "2a0f9689898a",
@@ -43,6 +43,25 @@
     "si_parte",
     "costruzione",
     "scarico"
+   ]
+  },
+  {
+   "id": "801798f3cd98",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Più muscoli con pesi leggeri, il trucco delle ripetizioni lente",
+   "estratto": "Rallentare ogni ripetizione, soprattutto in discesa, rende di nuovo impegnativo un manubrio diventato facile e porta la serie vicino alla fatica che serve al muscolo per crescere…",
+   "link": "https://runlovers.it/2026/muscoli-pesi-leggeri-ripetizioni-lente/",
+   "data": "2026-12-14",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/muscoli-pesi-leggeri-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
    ]
   },
   {
@@ -123,6 +142,32 @@
     "picco",
     "gara",
     "dopo"
+   ]
+  },
+  {
+   "id": "aded7613b574",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "L'era delle extraterrestri: così la maratona femminile ha riscritto i suoi limiti",
+   "estratto": "Dai record ai cambiamenti nell’allenamento, nelle scarpe e nell’alimentazione: Renato Canova e Gianni Demadonna raccontano come si è evoluta la maratona femminile",
+   "link": "https://www.runnersworld.com/it/news/a74695469/maratona-femminile-miglioramenti/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/031df34e-592b-4aec-9c58-0ea556a5ebc4.jpeg",
+   "argomenti": [
+    "alimentazione",
+    "scarpe",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
    ]
   },
   {
@@ -268,6 +313,22 @@
    ]
   },
   {
+   "id": "b11289adab2d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come cambia il calendario delle gare nel 2027",
+   "estratto": "Nuovi gare e appuntamenti collaudati, in Italia e all'estero: ecco tutte le novità e le conferme degli eventi nel prossimo anno",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74673135/come-cambia-calendario-gare-2027/",
+   "data": "2026-12-14",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/01929dbf-c32a-4bda-b64d-13a0563a9d71.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "6e9b4466d04d",
    "tipo": "articolo",
    "fonte": "Garmin Blog Italia",
@@ -391,7 +452,7 @@
    "tipo": "articolo",
    "fonte": "Correre",
    "fonteId": "correre",
-   "titolo": "NADIA BATTOCLETTI VINCE GLI EUROPEI DI CROSS E CALA IL TRIS",
+   "titolo": "Nadia Battocletti vince gli Europei di cross 2026 e cala il tris",
    "estratto": "La regina è sempre lei. Con una prova di forza che non ammette repliche, Nadia Battocletti vince in solitaria gli Europei di cross 2026 , firmando uno storico “triplete”. Dopo…",
    "link": "https://correre.it/nadia-battocletti-vince-gli-europei-di-cross-e-cala-il-tris/",
    "data": "2026-12-13",
@@ -19010,320 +19071,6 @@
     "costruzione",
     "scarico"
    ]
-  },
-  {
-   "id": "f3cf9fc33e0c",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Wellness gap: quando la vita da runner crea tensioni nella coppia",
-   "estratto": "Quando uno dei due nella coppia è super salutista e l'altro molto meno",
-   "link": "https://www.runnersworld.com/it/news/a74145699/wellness-gap-benessere-coppia-runner/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/816acaec-7a48-4723-81e1-11467cb57163.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "7d1f2aaa677a",
-   "tipo": "video",
-   "fonte": "Andrea Vignone",
-   "fonteId": "yt_crazyvigno",
-   "titolo": "QUESTO CRASH IN ONBOARD NON ME L'ASPETTAVO! 😱 | Enduro Estremo PROPARK + TALENT 700%",
-   "estratto": "QUESTO CRASH IN ONBOARD NON ME L'ASPETTAVO! 😱 | Enduro Estremo PROPARK + TALENT 700% Cosa ho vinto? 💥 QUESTO CRASH IN ONBOARD NON ME…",
-   "link": "https://www.youtube.com/watch?v=yaJ_0H9c9bI",
-   "data": "2026-10-15",
-   "immagine": "https://i2.ytimg.com/vi/yaJ_0H9c9bI/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "1413d652e0bb",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Preparazione epica per i 100km: svelerò tutto!",
-   "estratto": "Vuoi correre una ultramaratona e non sai da dove iniziare? In questo video ti svelo tutto sulla mia preparazione epica per affrontare i…",
-   "link": "https://www.youtube.com/shorts/aUWpEz3AzZU",
-   "data": "2026-10-15",
-   "immagine": "https://i2.ytimg.com/vi/aUWpEz3AzZU/hqdefault.jpg",
-   "argomenti": [
-    "alimentazione",
-    "allenamento",
-    "recupero",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "cea835d92dae",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Mantenere impermeabile il guscio da trail senza PFAS",
-   "estratto": "Il guscio che si bagna dopo poche uscite quasi sempre chiede un lavaggio e un po’ di calore: i trattamenti idrorepellenti senza PFAS funzionano, ma bisogna tenerli puliti. Cosa…",
-   "link": "https://runlovers.it/2026/guscio-trail-senza-pfas-impermeabilita-manutenzione/",
-   "data": "2026-10-15",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/guscio-impermeabile-trail-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "a5ea1987bb0d",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le cinque posizioni yoga da conoscere prima del primo corso",
-   "estratto": "Entrare in sala yoga senza conoscere la mappa del corpo genera frustrazione; queste cinque geometrie eliminano l’imbarazzo e proteggono le articolazioni. Tadasana definisce…",
-   "link": "https://runlovers.it/2026/posizioni-yoga-base-primo-corso/",
-   "data": "2026-10-15",
-   "immagine": "https://runlovers.it/wp-content/uploads/2026/10/06-20261015-0715-Yoga-W-Unsplash-Content-Pixie.jpeg",
-   "argomenti": [
-    "alimentazione",
-    "scarpe",
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "772082d22f5e",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La lana merino rientra nell’abbigliamento da corsa e costa sempre di più",
-   "estratto": "La fibra animale sostituisce i derivati fossili sul corpo di chi corre, trasformando la maglietta tecnica in una complessa questione di classe e durata. Il dominio trentennale di…",
-   "link": "https://runlovers.it/2026/lana-merino-abbigliamento-corsa-prezzi/",
-   "data": "2026-10-15",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/07-20261015-1235-Merino-C-Unsplash-Martin-Bisof.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "d78e39da16a1",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Kailas FUGA DU MONSTER, la recensione della scarpa mostruosamente stabile",
-   "estratto": "Kailas FUGA ha creato un modello senza precedenti in grado di non perdere mai aderenza e stabilità anche nelle condizione più estreme",
-   "link": "https://www.runnersworld.com/it/scarpe/scarpe-trail/a74092315/kailas-fuga-du-monster-recensione-della-scarpa-mostruosamente-stabile/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ee1b6745-b6cd-43f1-9d7c-06b29123b7d2.png",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "144974ed054a",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Intervista a Davide Cheraz, atleta, papà e lavoratore: \"Non avere solo lo sport è una cosa positiva\"",
-   "estratto": "Atleta, papà e lavoratore, Davide Cheraz racconta come ha trovato il suo equilibrio tra famiglia, lavoro e ultratrail. E ripercorre una stagione positiva, culminata con la CCC, la…",
-   "link": "https://www.runnersworld.com/it/vip/a74128089/intervista-davide-cheraz-atleta-papa-architetto/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/294df4c3-8aef-4079-819f-e2d05f0843be.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "eb975fa67ef9",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Influencer di running muore a pochi metri dal traguardo di una mezza maratona",
-   "estratto": "La tragedia ha colpito una ragazza che vantava un pb in maratona inferiore alle 3 ore aveva",
-   "link": "https://www.runnersworld.com/it/news/a74141631/influencer-running-muore-mezza-maratona/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2d3d4af5-16a6-4d4a-a8ae-edbedc71535e.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "cd44e7fa89ee",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Due allenamenti di velocità a settimana per scendere sotto 1h30 nella mezza maratona",
-   "estratto": "Aggiungere una seconda seduta di qualità può migliorare la preparazione per la mezza maratona, ma solo se il runner è pronto a gestire un carico maggiore",
-   "link": "https://www.runnersworld.com/it/allenamento/mezza-maratona/a74127290/secondo-allenamento-velocita-mezza-maratona/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c774c936-c6db-4cda-a024-9d349e3d3c4c.jpeg",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "3ac9a0b8582f",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Corsa dei Castelli, torna Nadia Battocletti: è la stella della decima edizione",
-   "estratto": "Nadia torna alla Corsa dei Castelli dopo il successo dello scorso anno. A Trieste presente un cast di alto livello anche nella gara maschile",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74130923/corsa-dei-castelli-nadia-battocletti/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ac5cea17-7dd2-4fc9-9554-720a98e2585f.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "6d1d3f48b5fe",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Carbo loading prima della maratona: quando iniziare e cosa mangiare",
-   "estratto": "Quando iniziare il carico di carboidrati per la maratona, quali alimenti scegliere e perché un chilo in più sulla bilancia non deve preoccupare. I consigli di Giorgio Tassone",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74131201/carbo-loading-prima-della-maratona-quando-iniziare-e-cosa-mangiare/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4ec1f820-e8ea-433b-9dba-b44700a24ff6.jpg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "60260e0ef754",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Cadenza di corsa: più passi, meno infortuni e più velocità?",
-   "estratto": "Cadenza di corsa: aumentare i passi al minuto rende davvero più veloci e riduce gli infortuni? Il mito dei 180 passi, le modifiche ai carichi articolari e ciò che gli studi…",
-   "link": "https://podisti.net/cadenza-di-corsa-piu-passi-meno-infortuni-e-piu-velocita/",
-   "data": "2026-10-15",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/ART.13-Cadenza-di-corsa_-la-scienza-dei-passi.png",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "4cbecd3336fe",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Backyard Ultra, i Campionati mondiali della gara di corsa senza limiti",
-   "estratto": "I Campionati mondiali di Backyard Ultra si disputano sabato 17 ottobre, in contemporanea 74 nazioni. Italiani impegnati nella gara di Monselice, in provincia di Padova",
-   "link": "https://www.runnersworld.com/it/eventi/a74140701/backyard-ultra-corsa-campionati-mondiali-gara-senza-limiti/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/310d19e0-3f16-49c8-9c65-310882e0c19c.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "99e18a6512b5",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "ALIMENTAZIONE in GARA - Maratona - IronMan - UltraTrail",
-   "estratto": "In questo video scopriamo perché il famoso muro del trentesimo chilometro in maratona non è una fatalità, ma spesso il risultato di…",
-   "link": "https://www.youtube.com/watch?v=wsFTP0CZW8s",
-   "data": "2026-10-15",
-   "immagine": "https://i4.ytimg.com/vi/wsFTP0CZW8s/hqdefault.jpg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "b798ab6b4265",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "10 giacche per correre con la pioggia da acquistare online",
-   "estratto": "«Non esistono condizioni meteo sfavorevoli ma solo uomini arrendevoli», aveva detto Bill Bowerman. E se non vuoi fermarti mai, ecco una selezione di capi per correre anche quando…",
-   "link": "https://www.runnersworld.com/it/equipment/abbigliamento/g42747481/10-giacche-corsa-pioggia/",
-   "data": "2026-10-15",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/man-and-woman-jogging-in-city-royalty-free-image-1675856041.jpg",
-   "argomenti": [
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
