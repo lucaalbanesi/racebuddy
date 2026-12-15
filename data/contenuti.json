@@ -2,6 +2,294 @@
  "aggiornato": "2026-12-15",
  "contenuti": [
   {
+   "id": "a008feeabc48",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Velocità di soglia: come calcolarla e allenarsi",
+   "estratto": "Velocità di soglia anaerobica: come calcolarla e a quale ritmo allenarsi? Fisiologia e allenamento | Dal test sul campo alla prescrizione del ritmo Sommario Conoscere il proprio…",
+   "link": "https://podisti.net/velocita-di-soglia-come-calcolarla-e-allenarsi/",
+   "data": "2026-12-15",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Guida-visiva-alla-soglia-anaerobica-nel-running.png",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "2a1a1e0ce3c9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tutto quello che c'è da sapere sul passaggio dalla mezza alla maratona",
+   "estratto": "Sei pronto a raddoppiare la distanza della tua prossima gara? Ecco come affrontare una transizione efficace e senza intoppi e conquistare la maratona",
+   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74690937/come-passare-mezza-alla-maratona/",
+   "data": "2026-12-15",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2f515223-0089-44b2-ab20-a2132d1f4fdc.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "bb932db50856",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Se pubblichi sui social i numeri di Strava sei cringe? La polemica che racconta il nuovo mondo dei runner",
+   "estratto": "Una battuta su un podcast ha acceso la discussione tra i runner sull'uso di Strava. In tanti hanno reagito rivendicando di essere cringe. Ma dietro l'ironia c'è una questione più…",
+   "link": "https://www.runnersworld.com/it/news/a74698994/social-corsa-strava-cringe-polemica-runner/",
+   "data": "2026-12-15",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/00b90bcc-5fc7-4cc4-ad1c-8fedb3407e33.jpg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "3ca35a35847f",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Rinite da freddo: perché il naso cola appena inizi a correre",
+   "estratto": "Il naso cola appena esci al gelo: non è un raffreddore, ma un condizionatore interno che lavora alla massima potenza. Il naso funziona come un condizionatore interno : scalda e…",
+   "link": "https://runlovers.it/2026/rinite-freddo-naso-cola-correre/",
+   "data": "2026-12-15",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/02-202612150715-FREDDO-T-Unsplash-Jonas-Degener.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "cd0aa92e9f82",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Quale Smartwatch Scegliere per il Monitoraggio Quotidiano della Salute e del Movimento",
+   "estratto": "Che la giornata inizi con una camminata a passo svelto, con una lezione di yoga o con i primi chilometri di corsa dopo anni di pausa, un wearable Garmin per la salute e il fitness…",
+   "link": "https://www.garmin.com/it-IT/blog/smartwatch/quale-smartwatch-salute-e-fitness/",
+   "data": "2026-12-15",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/quale-smartwatch-per-la-salute.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "dopo"
+   ]
+  },
+  {
+   "id": "247e1d46461a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Qual è il miglior tempo mondiale in mezza maratona per un 55enne?",
+   "estratto": "Quando la corsa non ha età: dal \"caso\" di Kiptoo che riscrive primati master a Cuadrillero che domenica a Siviglia ha corso la mezza sotto l'ora e 9 minuti",
+   "link": "https://www.runnersworld.com/it/news/a74704510/mezza-maratona-record-master-55-anni/",
+   "data": "2026-12-15",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b6e46568-2111-47a5-9fb1-03331f4e3909.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "4a3b1e8ce824",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Non siamo sempre al 100%",
+   "estratto": "Non sono soddisfatto, per niente. Però va bene così. Una giornata no può capitare, non possiamo essere sempre al 100%. Ho cercato di tenere…",
+   "link": "https://www.youtube.com/shorts/io_hTx5UTng",
+   "data": "2026-12-15",
+   "immagine": "https://i2.ytimg.com/vi/io_hTx5UTng/hqdefault.jpg",
+   "argomenti": [
+    "gara",
+    "mente"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "72d70730b287",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Nadia Battocletti e i giganti del cross: chi ha vinto di più nella storia europea",
+   "estratto": "Sette vittorie individuali, nove ori contando le gare a squadre: Nadia Battocletti è già tra i giganti degli Europei di cross. Ma chi sono gli altri campionissimi?",
+   "link": "https://www.runnersworld.com/it/news/a74698950/nadia-battocletti-vittorie-europei-cross/",
+   "data": "2026-12-15",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5428bc57-661c-4fb8-8a43-3f9f48ad2564.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "ce379167b6bb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratone più veloci: una ricerca svela quanto conta il percorso e quanto il meteo?",
+   "estratto": "Se sei a caccia del personal best in maratona, leggi cosa dice questa ricerca: Berlino, Chicago, Londra e le altre Major: una ricerca rivela quanto altimetria, temperatura, vento…",
+   "link": "https://www.runnersworld.com/it/news/a74704858/maratone-piu-veloci-quanto-conta-meteo/",
+   "data": "2026-12-15",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a4c9df76-f02b-4c42-9173-9c2c3fb6a57d.jpeg",
+   "argomenti": [
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "07174482e288",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Maratona all’IKEA, ma non per accompagnare la moglie",
+   "estratto": "Non so voi, ma tra gli allenamenti più duri a cui mi sottopongo, ci sono sicuramente le temutissime ripetute. Tuttavia le energie richieste sono sempre inferiori a quelle…",
+   "link": "https://podisti.net/maratona-allikea-ma-non-per-accompagnare-la-moglie/",
+   "data": "2026-12-15",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/IKEA-MARATHON-LONDRA2026-MEDAGLIA-FOTO-DA-PROFILO-SOCIAL-DI-CHRIS-PRATT.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "86f2f9c5e756",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Maratona 2026: oltre il muro delle due ore, una stagione da record",
+   "estratto": "Qual è la frase che riassume meglio di ogni altra la stagione che va concludendosi nel mondo della corsa? Per il 2026 il gioco è fin troppo facile: “ caduta del muro delle due ore…",
+   "link": "https://correre.it/maratona-2026-una-stagione-da-record/",
+   "data": "2026-12-15",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/sawe_london_marathon_2026.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "a9e9c5e63ed2",
+   "tipo": "video",
+   "fonte": "Riccardo Bugari · Running Bug",
+   "fonteId": "yt_runningbug",
+   "titolo": "IL MIO 2H39'40\" ALLA MARATONA DI VALENCIA",
+   "estratto": "42,195 km. Un obiettivo. Un muro da abbattere. La Maratona di Valencia è stata molto più di una gara. È stato il momento in cui mesi di…",
+   "link": "https://www.youtube.com/watch?v=HpnQfq0q_0g",
+   "data": "2026-12-15",
+   "immagine": "https://i1.ytimg.com/vi/HpnQfq0q_0g/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "ad3f29c10430",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Finalmente un festival in cui il cane non ci aspetta a casa",
+   "estratto": "Allacci le scarpe nell’ingresso e la porta si chiude: Woofest ribalta il rito e porta il cane sulla linea di partenza. Le scarpe allacciate nell’ingresso segnano il confine…",
+   "link": "https://runlovers.it/2026/woofest-festival-cani-padroni/",
+   "data": "2026-12-15",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/03-202612151235-Cane-L-Unsplash-Anna-Dudkova.jpeg?fit=1919%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "5d786fdd429c",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Che cos’è l’overreaching e come riconoscerlo",
+   "estratto": "Nel fitness e negli sport di endurance è diffusa la convinzione che, per migliorare le performance, sia sufficiente aumentare il volume di allenamento. In realtà, il progresso…",
+   "link": "https://www.garmin.com/it-IT/blog/varie/overreaching/",
+   "data": "2026-12-15",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/overreaching-cosa-e.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
    "id": "2a0f9689898a",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
