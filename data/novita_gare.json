@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-16T08:50Z",
+ "aggiornato": "2026-12-16T15:50Z",
  "novita": [
+  {
+   "id": "nea446ddd11d",
+   "gara": "La92f52eec5-k19.5",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Aveva vinto la mezza di Roma e Napoli e ora è stato squalificato per doping",
+   "link": "https://www.runnersworld.com/it/news/a74717392/emmanuel-wafula-doping/",
+   "data": "2026-12-16",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/il-vincitore-della-wizz-air-rome-half-marathon-671508eded218.jpg",
+   "trovato": "2026-12-16T15:50Z"
+  },
   {
    "id": "n2b46202575c",
    "gara": "E-vienna-42-2027",
