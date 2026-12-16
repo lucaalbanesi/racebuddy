@@ -2,6 +2,347 @@
  "aggiornato": "2026-12-16",
  "contenuti": [
   {
+   "id": "710009516700",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Stretching sì o no? Quando farlo davvero e gli errori da evitare",
+   "estratto": "Quando e come fare stretching se corri? Dalla respirazione diaframmatica agli esercizi per polpacci e cosce, i consigli pratici del coach",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74709349/stretching-quando-farlo-evitare-errori/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/add1aada-d49b-468a-849d-78e4432a1e19.jpeg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "ac7a6ae41be2",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Smartwatch per Piloti da usare in Volo e a Terra",
+   "estratto": "Da sempre, in cabina di pilotaggio, l’orologio è uno strumento di lavoro prima ancora che un accessorio: deve essere preciso, leggibile in ogni condizione di luce e affidabile…",
+   "link": "https://www.garmin.com/it-IT/blog/smartwatch/smartwatch-per-piloti/",
+   "data": "2026-12-16",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/smartwatch-per-piloti-di-aerei.jpg",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "ab56ac2c5447",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Recupero dopo la mezza maratona: cosa fare giorno per giorno",
+   "estratto": "Il recupero fisico e mentale comincia un secondo dopo aver tagliato il traguardo",
+   "link": "https://www.runnersworld.com/it/allenamento/mezza-maratona/a40676609/recuperare-mezza-maratona/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f270248b-9cfc-43bf-99d2-ebcb383eb065.jpeg",
+   "argomenti": [
+    "recupero",
+    "gara",
+    "mente"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "b024702410ca",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Panettone o pandoro, qual è più leggero e quale scegliere",
+   "estratto": "Sul tagliere il pandoro sembra più leggero: la ricetta di legge e i valori per 100 grammi ribaltano l’impressione. Il decreto ministeriale del 22 luglio 2005 , aggiornato nel…",
+   "link": "https://runlovers.it/2026/panettone-pandoro-piu-leggero-quale-scegliere/",
+   "data": "2026-12-16",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/04-202612161235-Panettone-W-Unsplash-Blackieshoot.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "27f2261c1cda",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare da correre nel weekend del 20 dicembre",
+   "estratto": "Cappellino bianco e rosso in testa e scarpe da running ai piedi: tutte le corse e le camminate (ma anche una mezza) da non perdere in questo weekend pre-natalizio",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74708439/gare-correre-weekend-20-dicembre-2026/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/bf03bf42-5f1e-4cfd-b3b9-5e2740d31a58.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara",
+    "mente"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "0fa746679658",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La maratona Valencia è a caccia dei tempi di 600 runner che hanno corso senza pettorale",
+   "estratto": "La pioggia ha messo in crisi il sistema di cronometraggio della maratona di Valencia. Circa 600 atleti hanno perso il pettorale durante la gara. Ecco come l'organizzazione sta…",
+   "link": "https://www.runnersworld.com/it/news/a74719952/maratona-valencia-tempi-corsa-pettorale/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/27b4985f-aec0-4ad9-a234-0dee1e2969f9.jpg",
+   "argomenti": [
+    "recupero",
+    "gara",
+    "abbigliamento"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "cb9dc41864a9",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Jess Hill: la donna che non ha mai bisogno del carro attrezzi",
+   "estratto": "Restare a piedi, con l’auto in panne, è un’esperienza che capita almeno una volta nella vita di un automobilista. Quando si è giovani spesso si usano auto vecchie che si rompono…",
+   "link": "https://podisti.net/jess-hill-la-donna-che-non-ha-mai-bisogno-del-carro-attrezzi/",
+   "data": "2026-12-16",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/JessHillInstagramprofiletrainoauto2026.png",
+   "argomenti": [
+    "rifornimento",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "1155a7ae520c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Gli esercizi a corpo libero per migliorare forza e stabilità del core",
+   "estratto": "Se corri, non ti servono solo gambe forti. Ti serve anche un centro del corpo capace di controllare il movimento. Ecco tre esercizi a corpo libero per allenarlo",
+   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74708491/esercizi-core-forza-e-stabilita/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/vidthumb/7fab75ec-e04f-4bd6-bebb-c37c26688fca/391dbed2-866b-41d9-ac73-6cfc64ce1347.jpg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "710fca8e38dd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Generali Run The Sun, nuova maratona di primavera sul Lago Maggiore",
+   "estratto": "Dal 5 al 7 marzo 2027, Ascona e Locarno ospitano la prima edizione di Generali Run The Sun. L'occasione per correre una maratona o una mezza maratona all'estero, senza…",
+   "link": "https://www.runnersworld.com/it/eventi/a74720341/generali-run-the-sun-corsa-maratona-primavera-lago-maggiore-ticino-svizzera/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/caa0c755-c836-45cd-a64f-0871f7b1631a.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "e3dedf38dcb5",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Dopo la maratona si riparte dal ponte",
+   "estratto": "La prossima gara non si prepara da zero. Se dopo la maratona continuate a muovervi, poco e piano ma con costanza, tenete un filo tra la…",
+   "link": "https://www.youtube.com/shorts/2T6CPf7rNyo",
+   "data": "2026-12-16",
+   "immagine": "https://i3.ytimg.com/vi/2T6CPf7rNyo/hqdefault.jpg",
+   "argomenti": [
+    "recupero",
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "dopo"
+   ]
+  },
+  {
+   "id": "31de25fbcca4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dal trionfo in un trail di 100 km alla maratona in 2h09 in 2 settimane: preparazione e recupero di Sinclair",
+   "estratto": "David Sinclair è tra i migliori e più completi trail runner americani, ma tra fine novembre e inizio dicembre ha compiuto un'impresa davvero unica. Vediamo come ha fatto e cosa…",
+   "link": "https://www.runnersworld.com/it/trail/ultra-trail/a74717348/maratona-2h09-due-settimane-vinto-trail-100-possibile/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4be639c0-72fb-49a9-89a0-e1a207174e22.jpg",
+   "argomenti": [
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "dopo"
+   ]
+  },
+  {
+   "id": "d1e20cbf5d12",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Aveva vinto la mezza di Roma e Napoli e ora è stato squalificato per doping",
+   "estratto": "Aveva vinto RomaOstia, Rome Half Marathon e Napoli City Half Marathon: quei successi restano validi, ma Emmanuel Wafula dovrà scontare otto anni di squalifica per doping",
+   "link": "https://www.runnersworld.com/it/news/a74717392/emmanuel-wafula-doping/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/il-vincitore-della-wizz-air-rome-half-marathon-671508eded218.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "e6f53f72dcac",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Apple Fitness+ costruisce la tua forza, in palestra e a casa",
+   "estratto": "Il nuovo programma di Apple Fitness+ costruisce piani di forza su misura per i tuoi obiettivi e per gli attrezzi che hai, in palestra o nel soggiorno di casa, e li fa crescere una…",
+   "link": "https://runlovers.it/2026/apple-fitness-rafforzamento-in-palestra-forza-casa/",
+   "data": "2026-12-16",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/Apple-Fitness-Plus-02.jpg?resize=1160%2C773&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "1c090c7146cd",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "App CalendarioPodismo: gare, badge e sfide 2027",
+   "estratto": "CalendarioPodismo: la tua stagione podistica 2027 inizia da qui Tutte le gare in un’unica app, un calendario personale e tante sfide per vivere la propria passione per la corsa…",
+   "link": "https://podisti.net/ritmo-corsa-facile-come-calcolarlo-e-correre-sotto-lt1/",
+   "data": "2026-12-16",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/PodistiNet_articolo_01_immagine.jpg",
+   "argomenti": [
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "fbf0035d56ea",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Allenare la forza contro la tristezza, cosa dicono 80 studi",
+   "estratto": "Nei periodi di umore basso, poche sedute brevi con pesi leggeri, un elastico o il peso del corpo sono uno dei modi più studiati per alleggerire la tristezza, e si comincia da…",
+   "link": "https://runlovers.it/2026/allenamento-forza-tristezza-studi/",
+   "data": "2026-12-16",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/forza-contro-tristezza-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "mente"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "f50cdb6476f6",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "6 errori che sono costati una maratona a questi runner e le strategie per evitarli",
+   "estratto": "Un allenatore di corsa professionista analizza gli errori commessi in fase di allenamento o in gara che potrebbero costarti un record personale, o addirittura impedirti di…",
+   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74704360/errori-maratona-come-evitarli/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7eef1686-240d-4b49-bdfd-0204d36faf4c.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
    "id": "a008feeabc48",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -46,7 +387,7 @@
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
    "fonteId": "runnersworld",
-   "titolo": "UTMB “smonta la finalissima di Chamonix. Una delle gare del celebre trail avrà il traguardo in Italia",
+   "titolo": "UTMB “smonta\" la finalissima di Chamonix. Una delle gare del celebre trail avrà il traguardo in Italia",
    "estratto": "Tre delle otto gare UTMB Mont Blanc non passeranno da Chamonix per ridurre l'impatto sulla città e valorizzare gli altri comuni che circondano il Monte Bianco. Una gara avrà il…",
    "link": "https://www.runnersworld.com/it/news/a74712291/utmb-trail-running-chamonix-corsa-courmayeur-novita/",
    "data": "2026-12-15",
@@ -256,6 +597,25 @@
    "fasi": []
   },
   {
+   "id": "86f2f9c5e756",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Maratona, nel 2026 una stagione da record!",
+   "estratto": "Qual è la frase che riassume meglio di ogni altra la stagione che va concludendosi nel mondo della corsa? Per il 2026 il gioco è fin troppo facile: “ caduta del muro delle due ore…",
+   "link": "https://correre.it/maratona-2026-una-stagione-da-record/",
+   "data": "2026-12-15",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/sawe_london_marathon_2026.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
    "id": "07174482e288",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -275,25 +635,6 @@
    "fasi": [
     "costruzione"
    ]
-  },
-  {
-   "id": "86f2f9c5e756",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Maratona 2026: oltre il muro delle due ore, una stagione da record",
-   "estratto": "Qual è la frase che riassume meglio di ogni altra la stagione che va concludendosi nel mondo della corsa? Per il 2026 il gioco è fin troppo facile: “ caduta del muro delle due ore…",
-   "link": "https://correre.it/maratona-2026-una-stagione-da-record/",
-   "data": "2026-12-15",
-   "immagine": "https://correre.it/wp-content/uploads/2026/12/sawe_london_marathon_2026.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
   },
   {
    "id": "a9e9c5e63ed2",
@@ -352,6 +693,30 @@
    "titolo": "Che cos’è l’overreaching e come riconoscerlo",
    "estratto": "Nel fitness e negli sport di endurance è diffusa la convinzione che, per migliorare le performance, sia sufficiente aumentare il volume di allenamento. In realtà, il progresso…",
    "link": "https://www.garmin.com/it-IT/blog/varie/overreaching/",
+   "data": "2026-12-15",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/overreaching-cosa-e.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "059efe646f84",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Che cos’è l’overreaching e come riconoscerlo",
+   "estratto": "Nel fitness e negli sport di endurance è diffusa la convinzione che, per migliorare le performance, sia sufficiente aumentare il volume di allenamento. In realtà, il progresso…",
+   "link": "https://www.garmin.com/it-IT/blog/fitness/overreaching/",
    "data": "2026-12-15",
    "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/overreaching-cosa-e.jpg",
    "argomenti": [
@@ -572,31 +937,6 @@
    ]
   },
   {
-   "id": "920dacf5bfb8",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Il record di Elisa Palmero, il tris di Nadia Battocletti: tutti i risultati del weekend",
-   "estratto": "Due magnifiche top runner azzurre conquistano la copertina nella domenica 13 dicembre: Elisa Palmero , che stabilisce il record italiano di mezza maratona, e Nadia Battocletti…",
-   "link": "https://correre.it/il-record-di-elisa-palmero-il-tris-di-nadia-battocletti-tutti-i-risultati-del-weekend/",
-   "data": "2026-12-14",
-   "immagine": "https://correre.it/wp-content/uploads/2026/12/eurocross-2026-sara-ferrari.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "mente",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
    "id": "fe23bf9aa37d",
    "tipo": "articolo",
    "fonte": "Correre",
@@ -748,6 +1088,31 @@
    ]
   },
   {
+   "id": "920dacf5bfb8",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "A Siviglia record di Elisa Palmero, tris Cross per Nadia Battocletti",
+   "estratto": "Due magnifiche top runner azzurre conquistano la copertina nella domenica 13 dicembre: Elisa Palmero , che stabilisce il record italiano di mezza maratona , e Nadia Battocletti…",
+   "link": "https://correre.it/il-record-di-elisa-palmero-il-tris-di-nadia-battocletti-tutti-i-risultati-del-weekend/",
+   "data": "2026-12-14",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/eurocross-2026-sara-ferrari.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "mente",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
    "id": "f5987da0c884",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -853,7 +1218,7 @@
    "tipo": "articolo",
    "fonte": "Correre",
    "fonteId": "correre",
-   "titolo": "Nadia Battocletti vince gli Europei di cross 2026 e cala il tris",
+   "titolo": "Nadia Battocletti vince gli Europei di Cross 2026 e cala il tris",
    "estratto": "La regina è sempre lei. Con una prova di forza che non ammette repliche, Nadia Battocletti vince in solitaria gli Europei di cross 2026 , firmando uno storico “triplete”. Dopo…",
    "link": "https://correre.it/nadia-battocletti-vince-gli-europei-di-cross-e-cala-il-tris/",
    "data": "2026-12-13",
