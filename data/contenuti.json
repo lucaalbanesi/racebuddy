@@ -2,6 +2,102 @@
  "aggiornato": "2026-12-17",
  "contenuti": [
   {
+   "id": "2953a2cc66a6",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tutto il mondo corre a Roma: la Maratona fa sold out con 50mila iscritti",
+   "estratto": "Roma come le grandi maratone del mondo: a marzo nel percorso più scenografico del pianeta correranno 50mila runner",
+   "link": "https://www.runnersworld.com/it/news/a74729244/maratona-roma-50mila-iscritti/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3ce2ea4f-9fec-4fb7-b08e-6ced1fed17b2.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "6912cdc4eed9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Skechers AERO Elite, ecco com’è fatta la prima super scarpa da gara del brand",
+   "estratto": "Leggera e dotata di una piastra con carbonio, Skechers AERO Elite è la nuova super scarpa da gara pensata per correre forte dai 5 km alla maratona.",
+   "link": "https://www.runnersworld.com/it/scarpe/a74611952/skechers-aero-elite-super-scarpa-gara/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d370b5e9-c1fb-4c3f-8d94-b86b0f03ce11.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "2f2d84ae8e50",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Scarpe da running. Quali sono le tendenze future più interessanti?",
+   "estratto": "Schiume sempre più evolute, scarpe con intersuole da record.. prezzi che salgono. Il 2027 sarà un anno di cambiamenti per il mondo del running. Ecco cosa aspettarsi",
+   "link": "https://www.runnersworld.com/it/scarpe/a74729898/scarpe-corsa-running-tendenze-futuro/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/13f250a8-88a9-4b91-8628-0cd9325faab6.jpeg",
+   "argomenti": [
+    "scarpe",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "dbbefdf6f880",
+   "tipo": "video",
+   "fonte": "Andrea Vignone",
+   "fonteId": "yt_crazyvigno",
+   "titolo": "SMORZATORI INERZIALI PER MAXI ENDURO! 🤯 La versione OVER THE BAR di 4K Parti Speciali",
+   "estratto": "SMORZATORI INERZIALI PER MAXI ENDURO! 🤯 La versione OVER THE BAR di 4K Parti Speciali Gli **smorzatori inerziali arrivano anche sulle MAXI…",
+   "link": "https://www.youtube.com/watch?v=djAXVrAovYQ",
+   "data": "2026-12-17",
+   "immagine": "https://i1.ytimg.com/vi/djAXVrAovYQ/hqdefault.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "3c81b510a406",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Ritmo corsa facile: come calcolarlo e correre sotto LT1",
+   "estratto": "Corsa facile: come calcolare il ritmo giusto? Velocità, frequenza cardiaca e soglia aerobica: una guida per non trasformare il fondo lento in un lavoro di qualità. Sommario Due…",
+   "link": "https://podisti.net/ritmo-corsa-facile-come-calcolarlo-e-correre-sotto-lt1-2/",
+   "data": "2026-12-17",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Scienza-della-corsa-facile.png",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
    "id": "f996cc738b2c",
    "tipo": "video",
    "fonte": "Personal Running Coach",
@@ -24,6 +120,102 @@
     "costruzione",
     "scarico",
     "gara"
+   ]
+  },
+  {
+   "id": "b5b84cd60e78",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Idee regalo dell'ultimo minuto per il trail running",
+   "estratto": "Da 10 a più di 150 euro: mancano pochi giorni a Natale, e se le idee scarseggiano, ecco alcune proposte a seconda del proprio budget",
+   "link": "https://www.runnersworld.com/it/trail/abbigliamento-running/a74717838/idee-regalo-ultimo-minuto-trail-running/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/250dd26e-da93-4e19-8350-81a0823bc2f3.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "5c76f8000f1f",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Gli esercizi snack: un minuto di sforzo che allena cuore e gambe",
+   "estratto": "Pochi secondi di fatica intensa, ripetuti due o tre volte al giorno, allenano il fiato anche nelle giornate in cui un’ora libera non c’è. Cosa si intende per esercizio snack e…",
+   "link": "https://runlovers.it/2026/esercizi-snack-minuto-sforzo-cuore-gambe/",
+   "data": "2026-12-17",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/esercizi-snack-ufficio.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9881d8868b42",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Dinamiche di Corsa: Cosa Sono e Come Usarle per Migliorare",
+   "estratto": "Che si stia preparando la prima 10 km o una maratona, arriva sempre il momento in cui il passo al chilometro non basta più a spiegare come sta andando l’allenamento. Due uscite…",
+   "link": "https://www.garmin.com/it-IT/blog/running/cosa-sono-dinamiche-di-corsa/",
+   "data": "2026-12-17",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/dinamiche-di-corsa-garmin.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [
+    "42",
+    "10"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "fc2459285469",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come l’alcol può compromettere i risultati della corsa, dal recupero alle prestazioni in gara",
+   "estratto": "Se quest’anno punti a migliorare il tuo personale o a raggiungere nuovi obiettivi sportivi, potrebbe essere il momento di rivedere il tuo consumo di alcol",
+   "link": "https://www.runnersworld.com/it/alimentazione/a74695787/alcol-effetti-corsa-prestazioni-recupero/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/847ad738-7197-4722-b44a-ac359a8b6483.jpeg",
+   "argomenti": [
+    "recupero",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "be814246778a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come aumentare l’intensità degli allenamenti di corsa quando i tuoi tempi non migliorano più",
+   "estratto": "Per correre più veloce devi aumentare l’intensità degli allenamenti. Ecco come farlo senza rischiare infortuni",
+   "link": "https://www.runnersworld.com/it/allenamento/a74716258/aumentare-intensita-allenamenti-corsa/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/32e2f6a3-50ca-41b1-8bbb-d07a42d3f812.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
    ]
   },
   {
@@ -2140,29 +2332,6 @@
     "si_parte",
     "costruzione",
     "dopo"
-   ]
-  },
-  {
-   "id": "6912cdc4eed9",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Skechers AERO Elite, ecco com’è fatta la prima super scarpa da gara del brand",
-   "estratto": "Leggera e dotata di una piastra con carbonio, Skechers AERO Elite è la nuova super scarpa da gara pensata per correre forte dai 5 km alla maratona.",
-   "link": "https://www.runnersworld.com/it/scarpe/a74611952/skechers-aero-elite-super-scarpa-gara/",
-   "data": "2026-12-10",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d370b5e9-c1fb-4c3f-8d94-b86b0f03ce11.jpg",
-   "argomenti": [
-    "scarpe",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
    ]
   },
   {
