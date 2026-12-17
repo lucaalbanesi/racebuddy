@@ -1,6 +1,31 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-17",
  "contenuti": [
+  {
+   "id": "f996cc738b2c",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Metodo norvegese per amatori: più piano per correre più forte",
+   "estratto": "Il metodo norvegese è sulla bocca di tutti, ma quasi sempre viene raccontato male: non è correre forte più spesso, è fare tanta qualità…",
+   "link": "https://www.youtube.com/watch?v=BhY6rRtTsnY",
+   "data": "2026-12-17",
+   "immagine": "https://i3.ytimg.com/vi/BhY6rRtTsnY/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "mente",
+    "racconti"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
   {
    "id": "710009516700",
    "tipo": "articolo",
@@ -38,6 +63,27 @@
    "fasi": [
     "si_parte",
     "costruzione"
+   ]
+  },
+  {
+   "id": "0d72e76ea57e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Runner e integratori di collagene: i consigli del fisioterapista",
+   "estratto": "Matteo Riva, fisioterapista specializzato nella corsa, spiega il ruolo dell'integrazione con collagene in una strategia mirata al benessere delle articolazioni",
+   "link": "https://www.runnersworld.com/it/alimentazione/integratori/a74630957/artron-collagen-essentials-per-sportivi/",
+   "data": "2026-12-16",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/96dd8e7e-9455-4a76-a970-ef6800ae4281.png",
+   "argomenti": [
+    "rifornimento",
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
    ]
   },
   {
@@ -151,6 +197,27 @@
     "costruzione",
     "picco",
     "scarico"
+   ]
+  },
+  {
+   "id": "dc7ac4064d49",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "I regali di Natale a piedi, una camminata tra le luci della città",
+   "estratto": "Lascia l’auto e trasforma il giro dei regali in una passeggiata ad anello: mani libere, zaino leggero e strade illuminate al crepuscolo. Spostare il giro dei regali sulle vie…",
+   "link": "https://runlovers.it/2026/i-regali-di-natale-a-piedi-una-camminata-tra-le-luci-della-citta/",
+   "data": "2026-12-16",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/05-202612161730-Regali-W-Unsplash-Antoine-Pouligny.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
    ]
   },
   {
@@ -19335,203 +19402,6 @@
    ],
    "distanze": [],
    "fasi": []
-  },
-  {
-   "id": "8f781b91c7d1",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Presciistica: un mese per prepararsi alla neve",
-   "estratto": "Un mese di costruzione a terra condiziona quadricipiti, glutei e catena cinetica per sostenere le forze di taglio e le compressioni continue della discesa. Tensione isometrica…",
-   "link": "https://runlovers.it/2026/ginnastica-presciistica-programma-mensile-gambe/",
-   "data": "2026-10-17",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/10-20261017-1235-Presciistica-T-Unsplash-Greg-Rosenke.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "scarpe",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "59e7660d8243",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "PRIME IMPRESSIONI adidas Adios Pro 5 (80km percorsi davvero)",
-   "estratto": "PRIME IMPRESSIONI adidas Adios Pro 5 (80km percorsi davvero) Secondo me una scarpa da gara che ti fa sentire a casa. Comoda, leggera e…",
-   "link": "https://www.youtube.com/shorts/HmkDd4zsobY",
-   "data": "2026-10-17",
-   "immagine": "https://i1.ytimg.com/vi/HmkDd4zsobY/hqdefault.jpg",
-   "argomenti": [
-    "scarpe",
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "8fd8ff8308b7",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le mattine di ottobre si decidono sulla soglia di casa",
-   "estratto": "Lo scarto termico tra il corridoio e il marciapiede trasforma la disciplina in un gesto meccanico prima ancora del primo chilometro. La decisione di correre si esaurisce nello…",
-   "link": "https://runlovers.it/2026/le-mattine-di-ottobre-si-decidono-sulla-soglia-di-casa/",
-   "data": "2026-10-17",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/09-20261017-0930-Mattine-ottobre-L-Unsplash-Valentin.jpeg?fit=1920%2C1440&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "recupero",
-    "mente",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "b2e0ea501e99",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le gare di trail running da non perdere in Italia a novembre",
-   "estratto": "Non si dica che a novembre è finita la stagione del trail running",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74157898/gare-trail-running-italia-novembre/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/cinghiale-652ea0063e81d.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "ca2587fa6a82",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le Olimpiadi del futuro? Si disputeranno in più città contemporaneamente",
-   "estratto": "Dall'America si fa largo il pensiero che l’esempio di Milano Cortina seguito anche da altre nazioni",
-   "link": "https://www.runnersworld.com/it/news/a74158811/lolimpiadi-futuro-piu-citta-contemporaneamente/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1f2c49e3-0fdc-4401-b890-88bb076e28b2.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "e25cf61dcf16",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La gara diventa un festival e la corsa un momento del programma",
-   "estratto": "Sul programma di Run&Fest , a Mâcon, c’erano due orari che non riuscivo a tenere nella stessa testa. Sabato 23 maggio, alle undici di sera, il DJ set di Kavinsky, quello di…",
-   "link": "https://runlovers.it/2026/festival-ibridi-gara-musica-cultura/",
-   "data": "2026-10-17",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/LoveTrailsFestival-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "recupero",
-    "gara"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "f90f70c34869",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Infortunio nella corsa: cosa mangiare per recuperare meglio senza tagliare troppo le calorie",
-   "estratto": "Ridurre drasticamente calorie e carboidrati quando smetti di correre può rallentare il recupero. Tre dietiste sportive spiegano cosa serve davvero all’organismo dopo un infortunio",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74132008/infortunio-corsa-alimentazione-recupero-runner/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0cbe0d38-43b5-42e7-a354-7b56b3f80f64.jpeg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "825f4af1304a",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Il numero di passi da fare ogni giorno cambia con l'età: ecco cosa dice la ricerca",
-   "estratto": "Quanti passi fare al giorno in base all'età? I 10.000 non sono una regola: gli studi indicano obiettivi diversi prima e dopo i 60 anni",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74163392/passi-al-giorno-eta/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9bd2bf69-30b9-4206-9c47-bfd3145bd08f.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "533346b64559",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Furto e danni agli stand della Neapolis Marathon. Ma la manifestazione è salva",
-   "estratto": "Il blitz nella notte, rubate bevande e materiale promozionale dell'evento. L'ipotesi di un gruppo di ragazzini",
-   "link": "https://www.runnersworld.com/it/news/a74167064/neapolis-marathon-furto/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2ed9f170-cc59-4f71-9cb2-255fff03e3d6.jpeg",
-   "argomenti": [],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "b1053d99a115",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "5 modi per aggiungere chilometri di qualità al lunghissimo",
-   "estratto": "Il lunghissimo non deve essere sempre una corsa lenta. Ecco cinque varianti per inserire tratti a ritmo più sostenuto e rendere l’allenamento più specifico",
-   "link": "https://www.runnersworld.com/it/allenamento/a74163283/aggiungere-chilometri-qualita-lunghissimo/",
-   "data": "2026-10-17",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/69b89589-9921-4cdb-80c5-7d7946626ec9.jpeg",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco"
-   ]
   }
  ]
 }
