@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-17T08:50Z",
+ "aggiornato": "2026-12-17T14:50Z",
  "novita": [
+  {
+   "id": "nd117856d102",
+   "gara": "La92f52eec5-k19.5",
+   "tema": "notizia",
+   "urgenza": "mattino",
+   "titolo": "Valerio Piccioni",
+   "link": "https://www.youtube.com/watch?v=lovz7YUZ5GQ",
+   "data": "2026-12-17",
+   "fonte": "YouTube della gara",
+   "ufficiale": true,
+   "tipo": "video",
+   "immagine": "https://i1.ytimg.com/vi/lovz7YUZ5GQ/hqdefault.jpg",
+   "trovato": "2026-12-17T14:50Z"
+  },
   {
    "id": "nea446ddd11d",
    "gara": "La92f52eec5-k19.5",
