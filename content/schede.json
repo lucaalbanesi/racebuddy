@@ -97,6 +97,8 @@
  },
  "E-copenaghen-mezza-21-2027": {
   "partenza": "9:30",
+  "luogoPartenza": "Partenza in Jagtvej.",
+  "mappa": "Jagtvej, Copenaghen",
   "pettorale": "Ritiro all'Expo CPH Half alla Royal Arena (Ørestad, stazione Ørestad); giorni e orari non ancora pubblicati.",
   "sito": "https://cphhalf.dk/en/",
   "canali": {
@@ -110,13 +112,14 @@
    "CPH Half",
    "Mezza maratona di Copenaghen"
   ],
-  "note": "Luogo di partenza e percorso dell'edizione 2027 non ancora pubblicati. Iscrizione solo con ballottaggio (188.522 iscritti al sorteggio per 45.000 posti).",
+  "note": "Percorso dell'edizione 2027 non ancora pubblicato. Iscrizione solo con ballottaggio (188.522 iscritti al sorteggio per 45.000 posti); restano i posti charity.",
   "fonti": [
    "https://cphhalf.dk/en/",
+   "https://cphhalf.dk/en/loebet/",
    "https://cphhalf.dk/en/a-bigger-cph-half-expo-awaits-at-royal-arena-in-2027/",
    "https://cphhalf.dk/en/feed/"
   ],
-  "verificato": "2026-12-03",
+  "verificato": "2026-12-18",
   "edizione": "2027"
  },
  "Hd9df59d4b1-21": {
@@ -359,7 +362,7 @@
   "percorsoLink": "https://www.romaurbsmundi.it/wp-content/uploads/2026/11/GUIDA-RUM-2026.pdf"
  },
  "L12edf35333-10": {
-  "partenza": "8:50",
+  "partenza": "8:50 o 9:00 da confermare",
   "luogoPartenza": "Ritrovo dalle 7:00 allo Stadio dei Marmi Pietro Mennea; partenza in Lungotevere Maresciallo Diaz, arrivo allo Stadio Olimpico.",
   "griglia": "Griglie per il miglior tempo sui 10 km dichiarato all'iscrizione; senza tempo si va nell'ultima griglia competitiva.",
   "mappa": "Lungotevere Maresciallo Diaz, Roma",
@@ -373,14 +376,14 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1. Percorso dell'edizione 2027 non ancora pubblicato.",
+  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Percorso dell'edizione 2027 non ancora pubblicato.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-12-10",
+  "verificato": "2026-12-18",
   "edizione": "2027",
-  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-16 (da confermare). Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1.",
+  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-14. Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1. Servono documento, email di conferma e, per la competitiva, tessera con certificato valido.",
   "deposito": "Nelle aree di partenza e arrivo, custodito.",
   "ristori": "Un ristoro intermedio e uno finale."
  },
@@ -519,7 +522,7 @@
   "edizione": "2027"
  },
  "Mmwu9z3sn": {
-  "partenza": "8:50",
+  "partenza": "8:50 o 9:00 da confermare",
   "luogoPartenza": "Ritrovo dalle 7:00 allo Stadio dei Marmi Pietro Mennea; partenza in Lungotevere Maresciallo Diaz, arrivo allo Stadio Olimpico.",
   "griglia": "Griglie per il miglior tempo sui 10 km dichiarato all'iscrizione; senza tempo si va nell'ultima griglia competitiva.",
   "mappa": "Lungotevere Maresciallo Diaz, Roma",
@@ -533,14 +536,14 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1. Percorso dell'edizione 2027 non ancora pubblicato.",
+  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Percorso dell'edizione 2027 non ancora pubblicato.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-12-10",
+  "verificato": "2026-12-18",
   "edizione": "2027",
-  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-16 (da confermare). Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1.",
+  "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-14. Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1. Servono documento, email di conferma e, per la competitiva, tessera con certificato valido.",
   "deposito": "Nelle aree di partenza e arrivo, custodito.",
   "ristori": "Un ristoro intermedio e uno finale."
  },
