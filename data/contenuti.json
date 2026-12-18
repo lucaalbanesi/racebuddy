@@ -1,6 +1,22 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "contenuti": [
+  {
+   "id": "4e793b101c43",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Un plauso all’onestà intellettuale della Como Half Marathon",
+   "estratto": "Sono ormai vent’anni che scrivo sulle colonne di Podisti.net e quando faccio una cronaca cerco spesso di mettermi nei panni del runner-consumatore per raccontare cosa mi è…",
+   "link": "https://podisti.net/un-plauso-allonesta-intellettuale-della-como-half-marathon/",
+   "data": "2026-12-17",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Maria-Pinto-Presidente-AriesTeam-Como-Foto-da-sito-Aries-Como.png",
+   "argomenti": [],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
   {
    "id": "2953a2cc66a6",
    "tipo": "articolo",
@@ -123,6 +139,48 @@
    ]
   },
   {
+   "id": "9a1b4892ca1e",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Lo yoga degli animali, le posizioni da fare con i bambini a casa",
+   "estratto": "Trasforma il tappeto del soggiorno in una savana per un quarto d’ora, con sei posizioni dello yoga degli animali da fare insieme. Molte posizioni tradizionali dello yoga portano…",
+   "link": "https://runlovers.it/2026/yoga-animali-posizioni-bambini-casa/",
+   "data": "2026-12-17",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/07-202612171730-Yoga-animali-W-Unsplash-Vitaly-Gariev.jpeg?fit=1920%2C1080&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "mente",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "be566e76d5cd",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "KOSPET TANK T5: L'HO MESSO ALLA PROVA NEL CAOS DI BANGKOK 🇹🇭",
+   "estratto": "#KOSPET #KOSPETANKT5 #Smartwatch #RunningTest 🇹🇭 *CORRERE A BANGKOK: HO MESSO ALLA PROVA IL NUOVO KOSPET TANK T5!* Una corsa tra le strade…",
+   "link": "https://www.youtube.com/watch?v=tSgifryMDJw",
+   "data": "2026-12-17",
+   "immagine": "https://i1.ytimg.com/vi/tSgifryMDJw/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "b5b84cd60e78",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -180,6 +238,28 @@
    ]
   },
   {
+   "id": "733090a61e2e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dentro il record italiano di mezza maratona: i 2 allenamenti chiave per il successo di Elisa Palmero",
+   "estratto": "\"Davvero posso correre a questi ritmi?\". Gli allenamenti che hanno dato a Elisa Palmero la fiducia per battere di 40 secondi il record italiano di mezza",
+   "link": "https://www.runnersworld.com/it/allenamento/mezza-maratona/a74729992/allenamenti-elisa-palmero-record-italiano/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f38a0a9c-3024-42dc-9b54-89a2136ce9aa.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "fc2459285469",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -217,6 +297,55 @@
    "fasi": [
     "costruzione"
    ]
+  },
+  {
+   "id": "c1683c1f5b5d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Campaccio, il ritorno di Nadia Battocletti: la stella azzurra (e non solo) per il re dei cross",
+   "estratto": "Nadia Battocletti torna al Campaccio per la 70ª edizione: la campionessa azzurra punta al terzo successo consecutivo, ma dovrà fare i conti con la giovane keniana Caren…",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74731444/campaccio-2027-nadia-battocletti/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b1bb7c10-a538-4502-9964-2340d7a48603.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0ed6b3cacaf7",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Campaccio 2027: il 6 gennaio al via la 70ª edizione",
+   "estratto": "Mercoledì 6 gennaio 2027 torna sui prati di San Giorgio su Legnano (MI) il Campaccio Cross Country . La manifestazione, organizzata dall’Unione Sportiva Sangiorgese fin dal 1957…",
+   "link": "https://correre.it/campaccio-2027-il-6-gennaio-al-via-la-70a-edizione/",
+   "data": "2026-12-17",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/campaccio_battocletti.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "db05c1b80c32",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "9 semplici consigli per riuscire a fare 10.000 passi al giorno con un lavoro d'ufficio",
+   "estratto": "Alcuni modi semplici per muoversi quando si lavora da casa o in ufficio",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74728996/modo-semplice-10000-passi-ufficio/",
+   "data": "2026-12-17",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3675a910-5078-4c4d-9dc2-a798ca263c46.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "710009516700",
@@ -19134,443 +19263,6 @@
     "scarico",
     "dopo"
    ]
-  },
-  {
-   "id": "6aac9e318c7b",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Superblast 3: alta, morbida e leggera, una delle scarpe più comode sul mercato per macinare chilomet",
-   "estratto": "La scorsa settimana abbiamo deciso di far uscire un video dove raccontiamo tutti (o quasi) i modelli della linea ASICS BLAST, oggi tocca…",
-   "link": "https://www.youtube.com/shorts/E9kAnQRWLhE",
-   "data": "2026-10-18",
-   "immagine": "https://i2.ytimg.com/vi/E9kAnQRWLhE/hqdefault.jpg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "e3fa63efe9d2",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Scendere sotto i 50 minuti nei 10 km in sei settimane",
-   "estratto": "Un test sui 5 km per ricavare i ritmi, sei settimane in cui ogni uscita ha un compito preciso e un piano di gara per tenere 5:00 min/km fino al traguardo. Per chi oggi chiude i 10…",
-   "link": "https://runlovers.it/2026/programma-sei-settimane-10-km-sotto-50-minuti/",
-   "data": "2026-10-18",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/migliorare-10k-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "10"
-   ],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "7d169212f79f",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Rome Half Marathon, l'Africa detta legge nella festa dei 40mila runner",
-   "estratto": "Tra gli uomini vince il keniano Kibet con il nuovo record della gara. Tra le donne, trionfa l'etiope Desta",
-   "link": "https://www.runnersworld.com/it/eventi/a74169717/rome-half-marathon-risultati-2026/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2b0c7315-47aa-4c37-8196-347ce176b401.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "93a6e1ae7386",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Parma Marathon: per tutti i runner e su tutte le distanze",
-   "estratto": "Domenica 18 Ottobre: è il giorno della Parma Marathon, manifestazione che oltre alla prova sui 42195 metri, offriva ai runner un menù di gare per tutti i gusti. Si poteva…",
-   "link": "https://podisti.net/parma-marathon-per-tutti-i-runner-e-su-tutte-le-distanze/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Parma-Marathon2026-Medaglie.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42",
-    "10"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "1a76df019a6d",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Omegna (VB) – Minerva Energia Ultra Trail del Lago d’Orta: Minoggio e Boggio vincono la 58 km",
-   "estratto": "17-18 Ottobre – Sono Cristian Minoggio e Chiara Boggio, nella 58 km, e Filippo Maulini e Denise Zacco, nella 34 km, i vincitori delle due gare che hanno animato, sabato 17…",
-   "link": "https://podisti.net/omegna-vb-minerva-energia-ultra-trail-del-lago-dorta-minoggio-e-boggio-vincono-la-58-km/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Minoggio_FotoRavenna-1.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "fb07e5e4bfb1",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Non solo corsa, 5 esercizi di forza per rimettersi in forma dopo i 40 anni",
-   "estratto": "Dopo i 40 anni preservare la massa muscolare diventa ancora più importante. Una coach propone cinque esercizi per allenare forza, equilibrio e tutto il corpo",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74164242/esercizi-forza-dopo-40-anni-runner/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/af5bfc85-5388-4031-9d1b-2e3b44b3a5d3.jpeg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "71909fa1fa66",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Neapolis Marathon, Kositany e Omosa firmano una doppietta da record",
-   "estratto": "Il Kenya domina la gara sui 42,195 chilometri: Joel Kipsang Kositany vince in 2h12’32”, Teresiah Omosa in 2h34’05”. Nella mezza maratona successi di Yassine Zaki e Claudia…",
-   "link": "https://podisti.net/neapolis-marathon-kositany-e-omosa-firmano-una-doppietta-da-record/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/JoelKipsangKositanyVincitoreNeapolisMarathon2026FotoOrganizzatoriFb.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "e3680050bcfe",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Mezza Maratona di Roma, i risultati degli italiani",
-   "estratto": "Brilla Giovanna Epis con altre quattro tre azzurre nella top ten. Tra gli uomini Ouhda è undicesimo assoluto",
-   "link": "https://www.runnersworld.com/it/news/a74169776/mezza-maratona-roma-risultati-italiani/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1639674174-65eacc7dc044d.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "521f5d14542d",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Meda Urban Race Luca Rossetto e Flora Barlassina vincono la mezza maratona",
-   "estratto": "Nella 10 km i più veloci sono Luca Venier (Runners Legnano SSD) e Cristina Ballabio (Atletica Casone Noceto) Meda 18 ottobre – Un successo di partecipazione, entusiasmo e…",
-   "link": "https://podisti.net/meda-urban-race-luca-rossetto-e-flora-barlassina-vincono-la-mezza-maratona/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Larrivo-di-Rossetto.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21",
-    "10"
-   ],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "e3ce484c9848",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Amsterdam, tanti record battuti sotto la pioggia. Bene gli italiani",
-   "estratto": "L'etiope Diriba demolisce il primato del tracciato, ottime performance anche per gli italiani",
-   "link": "https://www.runnersworld.com/it/news/a74169902/maratona-amsterdam-risultati-italiani/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b2b58a99-ec18-4083-ace6-8539aa4ac540.jpeg",
-   "argomenti": [
-    "gara",
-    "abbigliamento",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "7cfb60e65517",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Manca poco per il Campionato Italiano Trail Lungo: ad Alba un percorso che fa discutere",
-   "estratto": "Si assegnano domenica 25 ottobre i titoli italiani di trail lungo, su un percorso che lascia un po' perplessi. La FIDAL non poteva fare di meglio?",
-   "link": "https://www.runnersworld.com/it/trail/ultra-trail/a74146103/campionato-italiano-trail-lungo-2026-alba/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8d3a178e-9db9-4764-9894-574f5d439159.jpeg",
-   "argomenti": [
-    "allenamento",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "663f5fb33e80",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "La CR10 RUN incorona Stephen Mwangi Njieri ed Elisa Palmero",
-   "estratto": "Cremona 18 ottobre – È proprio autunno. Lo dice il calendario, lo conferma il cielo grigio e lo sottolinea quella pioggerellina sottile, a tratti più insistente, che accompagna…",
-   "link": "https://podisti.net/la-cr10-run-incorona-stephen-mwangi-njieri-ed-elisa-palmero/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/CR10-RUN.jpg",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "03434cd01037",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Kibet e Desta vincono la Wizz Air Rome Half Marathon",
-   "estratto": "Il keniano chiude in 59’22” e stabilisce il nuovo record della gara. L’etiope vince in 1h07’26”. Giovanna Epis e Ahmed Ouhda migliori italiani al traguardo. 18 ottobre Roma –…",
-   "link": "https://podisti.net/kibet-e-desta-vincono-la-wizz-air-rome-half-marathon/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/PodioMaschileWizzAirRomeHalfMarathon2026FotoComitatoOrganizzatore.png",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "cc9a7f6ab61b",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Glutei addormentati e mal di schiena, il circuito per risvegliarli",
-   "estratto": "Sei esercizi a corpo libero per rimettere al lavoro anche e glutei dopo una giornata da seduti: un’aggiunta utile alla cura della schiena, da affiancare al resto del lavoro. Cosa…",
-   "link": "https://runlovers.it/2026/glutei-addormentati-schiena-circuito-wow/",
-   "data": "2026-10-18",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/glutei-schiena-routine-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "forza",
-    "recupero",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "8940a4ed47ae",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Gli allenamenti scientifici di Andreas Almgren per la Maratona di New York: soglia, lunghi, forza e volume",
-   "estratto": "Un approccio moderno basato sul monitoraggio continuo del lattato e su volumi elevati che sta riscrivendo le regole della corsa di fondo",
-   "link": "https://www.runnersworld.com/it/allenamento/a74144825/allenamenti-andreas-almgren-maratona-new-york/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0b5b0531-5b4a-496f-aa5b-09958109fafe.jpeg",
-   "argomenti": [
-    "allenamento",
-    "forza",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "b6c9fb6d7883",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Ellittica o vogatore: qual è il miglior cross training per runner?",
-   "estratto": "Ha davvero importanza quale opzione si scelga in palestra? Un personal trainer certificato ci dice la sua",
-   "link": "https://www.runnersworld.com/it/allenamento/a74127293/ellittica-vogatore-cross-training-runner/",
-   "data": "2026-10-18",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4b19f691-307a-4229-9ca8-94e0770a4310.jpeg",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "74f407c23dc5",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Drago Vaia Trail: la 20 km a Samuele Demetz e Giulia Marchesoni",
-   "estratto": "18 ottobre – Folla delle grandi occasioni alla quarta edizione del Drago Vaia Trail, manifestazione offroad allestita a Gionghi di Longarone (TN) che prevedeva due percorsi. La…",
-   "link": "https://podisti.net/drago-vaia-trail-la-20-km-a-samuele-demetz-e-giulia-marchesoni/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/DRAGO-VAIA-TRAIL.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "b9f8d1728d40",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Dodecarun: al Giro di Dino Valeria Straneo è ancora la più forte. Mouhssine Hafid vince fra gli uomini",
-   "estratto": "Alessandria, 16 ottobre – Sul percorso del Giro di Dino, nella frazione Giardinetto di Castelletto Monferrato, Valeria Straneo ha preparato le sue grandi gare internazionali. Le…",
-   "link": "https://podisti.net/dodecarun-al-giro-di-dino-valeria-straneo-e-ancora-la-piu-forte-mouhssine-hafid-vince-fra-gli-uomini/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/DODECARUN-PARTENZA.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "2d9693571fa2",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Castellana Grotte (BA) – 14° Trofeo Grotte, successi di Butoyi e Iania",
-   "estratto": "18 ottobre – Quattordicesima edizione del Trofeo Grotte a Castellana Grotte, in provincia di Bari: ad organizzare la locale Associazione Atletica, conosciuta anche come Free Dogs…",
-   "link": "https://podisti.net/castellana-grotte-ba-14-trofeo-grotte-successi-di-butoyi-e-iania/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/0189.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico"
-   ]
-  },
-  {
-   "id": "0d52c6321f54",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Ancona – 7^ La Dieci di Ancona, vincono Massimi e Calvauna",
-   "estratto": "18 ottobre – Si è corsa stamani la settima edizione de La Dieci di Ancona – 6° Memorial Lorenzo Farinelli, gara nazionale di 10 chilometri, con partenza e arrivo in Piazza Roma…",
-   "link": "https://podisti.net/ancona-7-la-dieci-di-ancona-vincono-massimi-e-calvauna/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/855436826_1745178867618456_64141.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "1c800db9bf7e",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Amsterdam (NED) – TCS Amsterdam Marathon",
-   "estratto": "PAGINA IN AGGIORNAMENTO 18 ottobre 2026. Una manifestazione in forte crescita, dall’ormai lontano 1975 quando è nata ne ha fatta di strada, se pensiamo che è passata dai 16.815…",
-   "link": "https://podisti.net/amsterdam-ned-tcs-amsterdam-marathon/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Amsterdam-2026-supporters.png",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "12f0dff3cb03",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Al Kilometro Verticale Chiavenna-Lagunc successi per Henry Aymonod e Andrea Mayr",
-   "estratto": "Chiavenna, 17 ottobre – In una mattinata splendente di sole con il numero di atleti partecipanti alla competizione tra i più alti di sempre e il borgo di Lagunc stracolmo di…",
-   "link": "https://podisti.net/al-kilometro-verticale-chiavenna-lagunc-successi-per-henry-aymonod-e-andrea-mayr/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/LAGUNC-PODIO-FEMMINILE.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "4ad07343ec6a",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "10^ Corsa dei Castelli, Godana da record, Mattagliano al bis",
-   "estratto": "4^ International Road Race Running u.23 sono d’oro la squadra italiana e la Svizzera al femminile Trieste 18 ottobre – E’ il solito stupendo viaggio, il decimo per l’esattezza…",
-   "link": "https://podisti.net/10-corsa-dei-castelli-godana-da-record-mattagliano-al-bis/",
-   "data": "2026-10-18",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Larrivo-di-Baneta.jpg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
