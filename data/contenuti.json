@@ -2,6 +2,228 @@
  "aggiornato": "2026-12-18",
  "contenuti": [
   {
+   "id": "04c6f39eb717",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "UTMB 2027: rotta invertita per la TDS e arrivo a Courmayeur",
+   "estratto": "Importanti novità attendono gli appassionati di trail running per l’ UTMB 2027 . In occasione della 24ª edizione della HOKA UTMB® Mont-Blanc, in programma dal 22 al 28 agosto…",
+   "link": "https://correre.it/utmb-2027-tds-courmayeur/",
+   "data": "2026-12-18",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/utmb_26_ghiacciaio_2.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "3f5feb6ba0bd",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Tanti Sport… un Solo Smartwatch per Dominarli Tutti",
+   "estratto": "Kettlebell e vogatore il lunedì, una corsa a metà settimana, la mountain bike il venerdì e, appena la neve lo permette, le pelli sotto gli sci la domenica: per molti appassionati…",
+   "link": "https://www.garmin.com/it-IT/blog/outdoor/fenix-smartwatch-multisport/",
+   "data": "2026-12-18",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/cosa-smartwatch-garmin-fenix.jpg",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "ee7f23e9ce3d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Suncity Run Club Cagliari: quando l’amicizia crea una grande community",
+   "estratto": "Allenamenti con coach, corse gratuite la domenica e tanta socialità: ecco come Stefano e Giovanni hanno acceso la passione per il running a Cagliari",
+   "link": "https://www.runnersworld.com/it/vip/a74733261/suncity-run-club-cagliari-gruppo/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f36154d9-1e39-41bd-8be5-d6ec1de0bb18.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "d6ea3da753a1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Stanco, in vacanza o pimpante: come gestire le tue corse a Natale",
+   "estratto": "Come gestire gli allenamenti durante le feste? Ascolta le tue sensazioni, resta attivo con passeggiate e cross training e, se hai energia, corri senza esagerare",
+   "link": "https://www.runnersworld.com/it/allenamento/a74729255/allenamento-corsa-natale/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ec143dbf-9d63-4d09-96e6-e9696d1a1f99.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9d7893e14e31",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Metodo norvegese: ripetute più piano",
+   "estratto": "Il metodo norvegese è davvero l'allenamento magico di cui parlano tutti? I professionisti fanno due lavori di soglia nello stesso giorno…",
+   "link": "https://www.youtube.com/shorts/P_lCz-ClXBo",
+   "data": "2026-12-18",
+   "immagine": "https://i1.ytimg.com/vi/P_lCz-ClXBo/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "b0c37f329401",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La novità di HYROX: medaglie a pagamento dal 2027. Il confronto con la corsa e il valore del traguardo",
+   "estratto": "Dal 2027 HYROX farà pagare la medaglia nelle gare in America e Canada. Una scelta che apre il confronto con le maratone e rilancia una domanda: quanto vale davvero il simbolo di…",
+   "link": "https://www.runnersworld.com/it/news/a74729281/hyrox-medaglie-a-pagamento-valore-medaglia/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d8ffe901-a2d2-4a1c-8900-890cedec3e69.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "df881a35dd92",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Italiani \"pigri\" in palestra, ma imbattibili di corsa: le donne prime in Europa",
+   "estratto": "L’analisi 2026 fatta da Amazfit presenta alcuni dati interessanti e testimonia che le runner italiane corrono più di tutte",
+   "link": "https://www.runnersworld.com/it/news/a74740543/analisi-amazfit-2026-dati-corsa/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/779aa0d7-56a4-4395-88a6-888f5e1e6663.jpeg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9a440f7d7aa3",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il passo corto per correre sulla neve fresca senza sprecare energie",
+   "estratto": "Sulla neve fresca si corre bene accorciando il passo, appoggiando il piede sotto il corpo e lasciando perdere il ritmo dell’orologio. Cosa rende la neve fresca così faticosa per…",
+   "link": "https://runlovers.it/2026/passo-corto-correre-neve-fresca-trail/",
+   "data": "2026-12-18",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/corsa-neve-tecnica-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "9d3ec4c1bdbe",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il ceppo influenzale H3N2 può durare settimane: i medici suggeriscono 7 modi per favorire la guarigione",
+   "estratto": "I medici spiegano perché questa variante influenzale può richiedere più tempo per essere debellata – e quali sono i semplici accorgimenti che aiutano davvero a guarire più in…",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74730426/h3n2-influenza-guarigione/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6bc98b9a-bba5-48c4-9029-b0e468a12abc.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "f3223ed213ab",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I paraorecchie per il running",
+   "estratto": "È questo l’accessorio da avere per correre nelle giornate invernali mantenendo le orecchie sempre al caldo",
+   "link": "https://www.runnersworld.com/it/equipment/accessori/g74696080/paraorecchie-per-running/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d4031169-41f9-4d39-852a-5aa74bddeb89.jpg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "a0fbf7581f3f",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Correre al buio smette di essere un problema privato",
+   "estratto": "Quando una città progetta l’illuminazione dei parchi come un’infrastruttura pubblica, uscire a correre al buio smette di essere un problema privato. Nei mesi invernali il buio…",
+   "link": "https://runlovers.it/2026/illuminazione-pubblica-correre-buio-citta/",
+   "data": "2026-12-18",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/08-202612180715-Correre-buio-C-Unsplash-Jeremie-Crausaz.jpeg?fit=1920%2C1200&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "8182155b629a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "5 orologi da corsa economici con GPS preciso, e una buona durata",
+   "estratto": "Un orologio da running base non è di scarsa qualità. Può offrire tutto ciò che serve per la corsa, senza troppi fronzoli che fanno aumentare il prezzo",
+   "link": "https://www.runnersworld.com/it/equipment/tech/a74739812/orologi-corsa-economici-gps-preciso/",
+   "data": "2026-12-18",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/89f2654d-1060-4cb7-a806-c8bea15ed307.png",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "4e793b101c43",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -137,6 +359,22 @@
     "scarico",
     "gara"
    ]
+  },
+  {
+   "id": "bed0017c0b2a",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "L’elastan che rende elastici leggings e magliette ha le prime alternative",
+   "estratto": "Leggings e magliette si allungano grazie all’elastan, una fibra difficile da riciclare. Nel 2026 arrivano le prime tre alternative industriali, da leggere con misura. Quasi tutti…",
+   "link": "https://runlovers.it/2026/elastan-alternative-leggings-magliette/",
+   "data": "2026-12-17",
+   "immagine": "https://runlovers.it/wp-content/uploads/2026/12/06-202612171235-Elastan-C-Unsplash-Alex-Shaw.jpeg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "9a1b4892ca1e",
