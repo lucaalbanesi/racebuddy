@@ -2,6 +2,147 @@
  "aggiornato": "2026-12-19",
  "contenuti": [
   {
+   "id": "8218f8629624",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Vuoi correre la maratona in meno di 5 ore? Allora fai così!",
+   "estratto": "Come preparare una maratona sotto le 5 ore, quale ritmo mantenere e come organizzare lunghi, ripetute e recupero in vista della gara",
+   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74716254/maratona-sotto-5-ore-allenamento/",
+   "data": "2026-12-19",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8cf173e3-9262-4b57-9f7f-6180e56ace0c.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "1c5bca0b0fdd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Regali di Natale per runner: le migliori idee a meno di 30 euro",
+   "estratto": "Non serve spendere una fortuna per sorprendere chi corre: ecco 14 idee regalo originali e utili, tutte sotto i 30 euro",
+   "link": "https://www.runnersworld.com/it/equipment/abbigliamento/a74733289/egali-natale-runner-sotto-30-euro/",
+   "data": "2026-12-19",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a554af18-4f7f-4078-9774-60aa5365a914.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "cf872e6fec18",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Mantenere la calma con i parenti a Natale con il metodo STOP",
+   "estratto": "Un minuto per fermarsi, respirare, guardarsi dentro e scegliere cosa dire: una pratica di consapevolezza che si fa a tavola senza che nessuno se ne accorga. Da dove viene il…",
+   "link": "https://runlovers.it/2026/metodo-stop-calma-parenti-natale/",
+   "data": "2026-12-19",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/stop-calma-natale-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "448b7d66f768",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "La mia routine di forza specifica per runner!",
+   "estratto": "La mia routine di forza specifica per runner! Sono SOLO 30 minuti per vedere dopo poco tempo già miglioramenti sia sul lato della…",
+   "link": "https://www.youtube.com/shorts/9B_qPkcHriQ",
+   "data": "2026-12-19",
+   "immagine": "https://i2.ytimg.com/vi/9B_qPkcHriQ/hqdefault.jpg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "510e9e1e7967",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Correre nel fango delle campestri, sei settimane per prepararsi",
+   "estratto": "Sei settimane da lunedì 21 dicembre per abituare gambe e caviglie al prato, alle salite corte e ai cambi di ritmo, e arrivare alla prima campestre pronti a correrla. Cosa chiede…",
+   "link": "https://runlovers.it/2026/programma-sei-settimane-corsa-campestre-fango/",
+   "data": "2026-12-19",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/corsa-campestre-preparazione-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "forza",
+    "gara"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "73bcef7e2e51",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "5 esercizi di mobilità per correre meglio anche negli ultimi chilometri",
+   "estratto": "Cinque esercizi di mobilità per runner da inserire nel riscaldamento per mantenere tecnica e controllo anche quando nei lunghi arriva la fatica",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74706182/esercizi-mobilita-correre-ultimi-chilometri/",
+   "data": "2026-12-19",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6e5e4126-e892-4615-ae4d-bd09ccc0be7e.jpeg",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "bf509f759a61",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "5 consigli pratici per ottimizzare la dieta del runner durante le feste",
+   "estratto": "Qualche giorno di festa non basta a smontare mesi di allenamento. Cinque consigli pratici per goderti il Natale e ritrovarti a gennaio senza dover ripartire da zero",
+   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74728387/consigli-dieta-runner-feste/",
+   "data": "2026-12-19",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f9a681ef-9d77-44a5-95bb-a9718d1deded.jpeg",
+   "argomenti": [
+    "alimentazione",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
    "id": "04c6f39eb717",
    "tipo": "articolo",
    "fonte": "Correre",
