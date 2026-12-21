@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T03:50Z",
+ "aggiornato": "2026-12-21T04:50Z",
  "novita": [
   {
    "id": "nea446ddd11d",
@@ -56,34 +56,6 @@
    "tipo": "articolo",
    "immagine": "https://www.milanomarathon.it/wp-content/uploads/2026/10/image005.jpg",
    "trovato": "2026-11-28T04:50Z"
-  },
-  {
-   "id": "n81586ca603b",
-   "gara": "La92f52eec5-k19.5",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Tre atleti Brooks e la sfida dei 21K: il dietro le quinte della preparazione verso la Mezza Maratona di Roma",
-   "link": "https://www.runnersworld.com/it/vip/a74092748/tre-atleti-brooks-e-la-sfida-dei-21k-il-dietro-le-quinte-della-preparazione-verso-la-mezza-maratona-di-roma/",
-   "data": "2026-10-21",
-   "fonte": "Runner's World Italia",
-   "ufficiale": false,
-   "tipo": "articolo",
-   "immagine": "https://hips.hearstapps.com/vidthumb/d27686f7-a310-4c02-8c0e-9212d27ed1bb/thumb_1920x1080.0000001.jpg",
-   "trovato": "2026-10-23T03:50Z"
-  },
-  {
-   "id": "n32a30ae3033",
-   "gara": "P8cb521dda8-42",
-   "tema": "notizia",
-   "urgenza": "mattino",
-   "titolo": "Tre atleti Brooks e la sfida dei 21K: il dietro le quinte della preparazione verso la Mezza Maratona di Roma",
-   "link": "https://www.runnersworld.com/it/vip/a74092748/tre-atleti-brooks-e-la-sfida-dei-21k-il-dietro-le-quinte-della-preparazione-verso-la-mezza-maratona-di-roma/",
-   "data": "2026-10-21",
-   "fonte": "Runner's World Italia",
-   "ufficiale": false,
-   "tipo": "articolo",
-   "immagine": "https://hips.hearstapps.com/vidthumb/d27686f7-a310-4c02-8c0e-9212d27ed1bb/thumb_1920x1080.0000001.jpg",
-   "trovato": "2026-10-15T08:36Z"
   },
   {
    "id": "nfaa31d43d1e",
@@ -376,7 +348,7 @@
    "fonte": "Sito ufficiale",
    "ufficiale": true,
    "tipo": "articolo",
-   "immagine": null,
+   "immagine": "https://www.lacorsadimiguel.it/miguel-newsite/wp-content/uploads/gregorio_20scorsetti_20gara_20di_20ritorno_20cile_201973_2066thand2nd_960x960_crop_center.png.webp",
    "trovato": "2026-12-21T03:50Z"
   },
   {
@@ -390,7 +362,7 @@
    "fonte": "Sito ufficiale",
    "ufficiale": true,
    "tipo": "articolo",
-   "immagine": null,
+   "immagine": "https://www.lacorsadimiguel.it/miguel-newsite/wp-content/uploads/The-Match-poster-70x100_ENGLISH_CMYK.jpg.webp",
    "trovato": "2026-12-21T03:50Z"
   },
   {
@@ -404,7 +376,7 @@
    "fonte": "Sito ufficiale",
    "ufficiale": true,
    "tipo": "articolo",
-   "immagine": null,
+   "immagine": "https://www.lacorsadimiguel.it/miguel-newsite/wp-content/uploads/81Q4TidiPxL.jpg",
    "trovato": "2026-12-21T03:50Z"
   },
   {
@@ -418,8 +390,22 @@
    "fonte": "Sito ufficiale",
    "ufficiale": true,
    "tipo": "articolo",
-   "immagine": null,
+   "immagine": "https://www.lacorsadimiguel.it/miguel-newsite/wp-content/uploads/IMG_7602-scaled.jpg",
    "trovato": "2026-12-21T03:50Z"
+  },
+  {
+   "id": "ne47c51f33d4",
+   "gara": "P8cb521dda8-42",
+   "tema": "medaglia",
+   "urgenza": "subito",
+   "titolo": "Run Rome The Marathon 2027, the medal",
+   "link": "https://www.youtube.com/shorts/2YGEZuXDXTM",
+   "data": "2026-09-25",
+   "fonte": "YouTube della gara",
+   "ufficiale": true,
+   "tipo": "video",
+   "immagine": "https://i3.ytimg.com/vi/2YGEZuXDXTM/hqdefault.jpg",
+   "trovato": "2026-12-21T04:50Z"
   },
   {
    "id": "n9cd36496b34",
