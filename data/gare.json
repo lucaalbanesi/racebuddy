@@ -1,170 +1,7 @@
 {
-  "aggiornato": "2026-12-14T04:18:32Z",
+  "aggiornato": "2026-12-21T04:18:39Z",
   "fonte": "Calendario FIDAL (https://www.fidal.it/calendario.php), calendario FIDAL di maratone e mezze dell'anno successivo e calendario di Gare Podistiche Lazio (https://www.garepodistichelazio.it/gare-lazio.php)",
   "gare": [
-    {
-      "id": "H1648e4a8fe-k11.5",
-      "nome": "Bra (CN) - 7a 3 Colli di Bra - Km. 11,5",
-      "data": "2026-12-20",
-      "luogo": "BRA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 11.5
-    },
-    {
-      "id": "Hc9da30d45c-10",
-      "nome": "I^ 10 Km",
-      "data": "2026-12-20",
-      "luogo": "RIBERA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H05d304edbd-10",
-      "nome": "I^ Grandapulia 71100 Run",
-      "data": "2026-12-20",
-      "luogo": "FOGGIA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H9a62c7c244-21",
-      "nome": "PODISTICA DI NATALE (14.8 e 21 Km)",
-      "data": "2026-12-20",
-      "luogo": "SAN MARINO",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Le162951f35-k9.5",
-      "nome": "Pico Run Day",
-      "data": "2026-12-20",
-      "luogo": "PICO",
-      "provincia": "FR",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Pico-Run-Day",
-      "km": 9.5,
-      "ora": "10:00",
-      "quota": "Termine Iscrizione: 18/12/2026"
-    },
-    {
-      "id": "Hded03093be-k6",
-      "nome": "Trino (VC) - 26a Corsa di Natale nel Bosco della Partecipanza - Km. 6",
-      "data": "2026-12-20",
-      "luogo": "TRINO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 6.0
-    },
-    {
-      "id": "L331017669b-k5.05",
-      "nome": "Trofeo degli Orsini",
-      "data": "2026-12-20",
-      "luogo": "VASANELLO",
-      "provincia": "VT",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "Gare Podistiche Lazio",
-      "url": "https://www.garepodistichelazio.it/info-gara-Trofeo-degli-Orsini",
-      "km": 5.05,
-      "ora": "10:00",
-      "quota": "Termine Iscrizione: 18/12/2026"
-    },
-    {
-      "id": "H4f84d874d4-21",
-      "nome": "VIII^ Half Marathon Arancia di Ribera D.O.P.",
-      "data": "2026-12-20",
-      "luogo": "RIBERA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H8418a804ed-k5",
-      "nome": "Vigliano Biellese (BI) - Corsa dei Babbi Natale - Km. 5",
-      "data": "2026-12-20",
-      "luogo": "VIGLIANO BIELLESE",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 5.0
-    },
-    {
-      "id": "H47154b0b21-k9.9",
-      "nome": "XI LA CLASSICA D'INVERNO - KM 9,900",
-      "data": "2026-12-20",
-      "luogo": "CASTELPAGANO",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "Ha6b6be26fb-k9.9",
-      "nome": "XII TROFEO CITTA' DI NOLA - KM 9,900",
-      "data": "2026-12-20",
-      "luogo": "NOLA",
-      "distanza": "10",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php",
-      "km": 9.9
-    },
-    {
-      "id": "Ha0a67fadd7-21",
-      "nome": "XIX^ Mezza Maratona di Pisa La Pisanina",
-      "data": "2026-12-20",
-      "luogo": "PISA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "Hf10abb3d13-21",
-      "nome": "XLVII^ Corrida del Progresso",
-      "data": "2026-12-20",
-      "luogo": "CASTEL MAGGIORE",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H4e5186abd6-42",
-      "nome": "XXVII^ Maratona di Pisa",
-      "data": "2026-12-20",
-      "luogo": "PISA",
-      "distanza": "42",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
-    {
-      "id": "H44b8793d8a-21",
-      "nome": "XX^ Maratonina della Citta' Murata",
-      "data": "2026-12-20",
-      "luogo": "CITTADELLA",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
-    },
     {
       "id": "Hc4284b5417-k9.5",
       "nome": "Asti (AT) - 51a Corsa del Panettone - Km. 9,5",
@@ -306,6 +143,17 @@
       "ora": "10:00"
     },
     {
+      "id": "H9718018f58-k9",
+      "nome": "Dronero (CN) - 26a Dronero/Sant'Anna di Roccabruna - Km. 9",
+      "data": "2027-01-06",
+      "luogo": "DRONERO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.0
+    },
+    {
       "id": "Ldb771f2075-k10.2",
       "nome": "Trofeo del'Epifania",
       "data": "2027-01-06",
@@ -399,6 +247,43 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "L22f10c4e7c-k14.8",
+      "nome": "X Milia",
+      "data": "2027-01-10",
+      "luogo": "ROMA",
+      "provincia": "RM",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-X-Milia",
+      "km": 14.8,
+      "ora": "09:00",
+      "quota": "€ 20",
+      "iscrizioni": "2027-01-07"
+    },
+    {
+      "id": "H28e5e6b130-k9",
+      "nome": "Alba (CN) - 16a CorriAlba - Km. 9",
+      "data": "2027-01-17",
+      "luogo": "ALBA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.0
+    },
+    {
+      "id": "Hcc0e24272e-k10.5",
+      "nome": "Fast Run Km. 10,5",
+      "data": "2027-01-17",
+      "luogo": "RAGUSA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 10.5
+    },
+    {
       "id": "H82f8118017-10",
       "nome": "I^ Losa Experience 10K",
       "data": "2027-01-17",
@@ -464,6 +349,21 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "L5202bb44ab-k9.9",
+      "nome": "Bracciano Run",
+      "data": "2027-01-24",
+      "luogo": "BRACCIANO",
+      "provincia": "RM",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Bracciano-Run",
+      "km": 9.9,
+      "ora": "10:30",
+      "quota": "€ 15",
+      "iscrizioni": "2027-01-18"
+    },
+    {
       "id": "Ha0f87b7a4a-21",
       "nome": "III^ Agnolotto Half Marathon di San Gaudenzio",
       "data": "2027-01-24",
@@ -515,8 +415,8 @@
       "km": 30.0
     },
     {
-      "id": "H10e64aa129-21",
-      "nome": "MARATONINA DEI 3 COMUNI (DA APPROVARE)",
+      "id": "H5015b20544-21",
+      "nome": "MARATONINA DEI 3 COMUNI",
       "data": "2027-01-24",
       "luogo": "NEPI",
       "distanza": "21",
@@ -535,7 +435,9 @@
       "fonte": "Gare Podistiche Lazio",
       "url": "https://www.garepodistichelazio.it/2027-info-gara-Scorrendo-Tra-Le-Fonti",
       "km": 9.0,
-      "ora": "10:00"
+      "ora": "10:00",
+      "quota": "€ 12",
+      "iscrizioni": "2027-01-20"
     },
     {
       "id": "Hcc2168846c-21",
@@ -953,6 +855,39 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "Hffdaaab09e-k14",
+      "nome": "III^ Trofeo Porta dei Nebrodi 14 KM",
+      "data": "2027-02-14",
+      "luogo": "S.AGATA DI MILITELLO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 14.0
+    },
+    {
+      "id": "H11753cb925-k5",
+      "nome": "Monasterolo di Savigliano (CN) - 3° Memorial Gianluigi Otella - Km. 5",
+      "data": "2027-02-14",
+      "luogo": "MONASTEROLO DI SAVIGLIANO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
+    },
+    {
+      "id": "He47934275f-k9.5",
+      "nome": "Sozzago (NO) - 11a Sozzago in Love - Km. 9,5",
+      "data": "2027-02-14",
+      "luogo": "SOZZAGO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 9.5
+    },
+    {
       "id": "H0a666cd844-10",
       "nome": "VII^ Arona 10K",
       "data": "2027-02-14",
@@ -1043,20 +978,31 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "H934c8dd9c9-10",
+      "id": "H12c7203d36-k5.6",
+      "nome": "Mongrando (BI) - 12a Mongrando in Alto - Km. 5,6",
+      "data": "2027-02-20",
+      "luogo": "MONGRANDO",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.6
+    },
+    {
+      "id": "H35e0b7649f-10",
       "nome": "VI^ Ultraconero - 10KM",
       "data": "2027-02-20",
-      "luogo": "RECANATI",
+      "luogo": "PORTO RECANATI",
       "distanza": "10",
       "annullata": false,
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "H106afd7bbe-k30",
+      "id": "H3741c70204-k30",
       "nome": "VI^ Ultraconero - 30KM",
       "data": "2027-02-20",
-      "luogo": "RECANATI",
+      "luogo": "PORTO RECANATI",
       "distanza": "21",
       "annullata": false,
       "fonte": "FIDAL",
@@ -1064,10 +1010,10 @@
       "km": 30.0
     },
     {
-      "id": "He8861882b8-k50",
+      "id": "H2ba1e278bb-k50",
       "nome": "VI^ Ultraconero - 50KM",
       "data": "2027-02-20",
-      "luogo": "RECANATI",
+      "luogo": "PORTO RECANATI",
       "distanza": "42",
       "annullata": false,
       "fonte": "FIDAL",
@@ -1102,7 +1048,10 @@
       "distanza": "10",
       "annullata": false,
       "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
+      "url": "https://www.fidal.it/calendario.php",
+      "ora": "09:30",
+      "provincia": "RM",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Trofeo-Citta'-di-Ladispoli"
     },
     {
       "id": "H80ff1d64e1-21",
@@ -1203,6 +1152,17 @@
       "annullata": false,
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "Heb20c02d7f-k5",
+      "nome": "Biella (BI) - 3a Nursind Run - Km. 5",
+      "data": "2027-02-28",
+      "luogo": "BIELLA",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php",
+      "km": 5.0
     },
     {
       "id": "H9b7d0eb5d1-21",
@@ -1694,8 +1654,8 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "H128267c86b-10",
-      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 3^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
+      "id": "Hfd8ccb6280-10",
+      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 2^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
       "data": "2027-03-21",
       "luogo": "SDD",
       "distanza": "10",
@@ -1704,8 +1664,8 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
-      "id": "H128267c86b-k5",
-      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 3^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
+      "id": "Hfd8ccb6280-k5",
+      "nome": "CAMPIONATI ITALIANI INDIVIDUALI (e di SOCIETA') ASSOLUTI, PROMESSE e JUNIORES KM 10 su STRADA (valido come 2^ prova del C.D.S. ASSOLUTO di CORSA) e CAMPIONATO ITALIANO INDIVIDUALE ALLIEVI di CORSA su STRADA (km 10 A/i - km 5 A/e)",
       "data": "2027-03-21",
       "luogo": "SDD",
       "distanza": "10",
@@ -2128,6 +2088,19 @@
       "ora": "08:00"
     },
     {
+      "id": "L8f97976b8f-k9.8",
+      "nome": "Arce Race ~ Memorial Mauro Germani",
+      "data": "2027-04-11",
+      "luogo": "ARCE",
+      "provincia": "FR",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Arce-Race-~-Memorial-Mauro-Germani",
+      "km": 9.8,
+      "ora": "09:00"
+    },
+    {
       "id": "Hce9fee1647-k5",
       "nome": "II^ 5K Alessandria Sud",
       "data": "2027-04-11",
@@ -2467,6 +2440,20 @@
       "annullata": false,
       "fonte": "FIDAL",
       "url": "https://www.fidal.it/calendario.php"
+    },
+    {
+      "id": "L368ad58291-k11.6",
+      "nome": "Straccapaesi",
+      "data": "2027-04-18",
+      "luogo": "VIGNANELLO",
+      "provincia": "VT",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Straccapaesi",
+      "km": 11.6,
+      "ora": "10:00",
+      "quota": "€ 13"
     },
     {
       "id": "Hca0e339aa5-21",
@@ -2848,6 +2835,21 @@
       "km": 45.0
     },
     {
+      "id": "Lcac414f549-k9.8",
+      "nome": "Formia ~ Gaeta (9.8K)",
+      "data": "2027-05-02",
+      "luogo": "FORMIA",
+      "provincia": "LT",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Formia-~-Gaeta-(9.8K)",
+      "km": 9.8,
+      "ora": "08:45",
+      "quota": "€ 10 - 12",
+      "iscrizioni": "2027-04-28"
+    },
+    {
       "id": "Hec926e0d4f-10",
       "nome": "III^ Stabia Sea Run",
       "data": "2027-05-02",
@@ -2905,7 +2907,12 @@
       "distanza": "21",
       "annullata": false,
       "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
+      "url": "https://www.fidal.it/calendario.php",
+      "ora": "08:45",
+      "quota": "€ 20 - 30",
+      "iscrizioni": "2027-04-28",
+      "provincia": "LT",
+      "scheda_lazio": "https://www.garepodistichelazio.it/2027-info-gara-Formia-~-Gaeta-"
     },
     {
       "id": "L3e5625ac45-21",
@@ -5152,6 +5159,21 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "L5828063e12-k9.3",
+      "nome": "Maratonina del Marrone",
+      "data": "2027-10-24",
+      "luogo": "LATERA",
+      "provincia": "VT",
+      "distanza": "10",
+      "annullata": false,
+      "fonte": "Gare Podistiche Lazio",
+      "url": "https://www.garepodistichelazio.it/2027-info-gara-Maratonina-del-Marrone",
+      "km": 9.3,
+      "ora": "10:00",
+      "quota": "€ 13-15",
+      "iscrizioni": "2027-10-22"
+    },
+    {
       "id": "He087ea6c14-10",
       "nome": "VIII^ STAD10 - La Stracittadina di Terni",
       "data": "2027-10-24",
@@ -5232,6 +5254,16 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "H12a7966f41-21",
+      "nome": "XII^ Laus Half Marathon",
+      "data": "2027-10-24",
+      "luogo": "LODI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL",
+      "url": "https://www.fidal.it/calendario.php"
+    },
+    {
       "id": "H8089508018-21",
       "nome": "XI^ Mezza e Dieci che Vale",
       "data": "2027-10-24",
@@ -5302,6 +5334,16 @@
       "url": "https://www.fidal.it/calendario.php"
     },
     {
+      "id": "P9975c22219-21",
+      "nome": "Laus Half Marathon",
+      "data": "2027-10-31",
+      "luogo": "LODI",
+      "distanza": "21",
+      "annullata": false,
+      "fonte": "FIDAL maratone e mezze",
+      "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
+    },
+    {
       "id": "H166f78c14a-21",
       "nome": "V^ Costa dei Trabocchi BCC Half Marathon",
       "data": "2027-10-31",
@@ -5350,16 +5392,6 @@
       "annullata": false,
       "fonte": "FIDAL maratone e mezze",
       "url": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf"
-    },
-    {
-      "id": "Heb2b78ad4e-21",
-      "nome": "XII^ Laus Half Marathon",
-      "data": "2027-10-31",
-      "luogo": "LODI",
-      "distanza": "21",
-      "annullata": false,
-      "fonte": "FIDAL",
-      "url": "https://www.fidal.it/calendario.php"
     },
     {
       "id": "H2f8985b1e4-21",
