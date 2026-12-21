@@ -2,6 +2,305 @@
  "aggiornato": "2026-12-21",
  "contenuti": [
   {
+   "id": "dbf7ddc0e509",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "TOR60: la famiglia del Tor des Géants si allarga",
+   "estratto": "Una nuova distanza entra nel programma del TORX® 2027 . Si tratta del TOR60 – La Vapelenentse , un trail di 60 chilometri e 3.800 metri di dislivello positivo che debutterà il 16…",
+   "link": "https://correre.it/tor60-tor-des-geants-2027/",
+   "data": "2026-12-21",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/torx_2026_1.jpg",
+   "argomenti": [
+    "rifornimento",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "e397cc7889dd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Saltata Pisa: 8 maratone in Italia per non sprecare la preparazione",
+   "estratto": "Saltata la maratona di Pisa o un altro obiettivo di fine anno? Ecco il calendario completo delle 42K italiane d'inizio 2027",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74759014/maratone-italia-gennaio-febbraio-2027/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/11be3f9b-9ded-488a-bf1c-56b854b07213.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "9a42fab983ab",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Regali dell'ultimo minuto per runner: gli integratori che funzionano davvero",
+   "estratto": "Cerchi un regalo dell’ultimo minuto per un runner? Tra caffeina, gel, proteine e altri integratori, ecco quali hanno prove a sostegno, per chi possono essere utili e quali è…",
+   "link": "https://www.runnersworld.com/it/alimentazione/integratori/a74758732/regali-runner-integratori-efficaci/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d4295091-af0b-4263-9563-f8f88d49328a.jpeg",
+   "argomenti": [
+    "rifornimento",
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "0152eccecce9",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Quante proteine servono dopo i quarant’anni per i muscoli",
+   "estratto": "Il muscolo lavora come un muratore: consegnargli tutti i mattoni a cena lo rallenta. Ecco come calcolarne la dose sul peso e distribuirla nei pasti. Il riferimento generale per…",
+   "link": "https://runlovers.it/2026/proteine-dopo-quarant-anni-muscoli/",
+   "data": "2026-12-21",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/01-202612211235-Proteine-W-Unsplash-Nilufar-Nattaq.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "6cf75a38ee56",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Nike Alphafly 4: la scarpa da gara più comoda?",
+   "estratto": "Nike Alphafly 4: sono davvero all'altezza della concorrenza? In questo video vi racconto come si sono comportate ai miei piedi, dopo i…",
+   "link": "https://www.youtube.com/watch?v=dp3-c8dPHvo",
+   "data": "2026-12-21",
+   "immagine": "https://i1.ytimg.com/vi/dp3-c8dPHvo/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "9c79f786c75c",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "L’allenamento per tutto il corpo senza salti e senza rumore",
+   "estratto": "Un allenamento per tutto il corpo senza salti e senza rumore dura venti minuti su un tappetino: cinque esercizi a corpo libero, resi faticosi da discese lente, tenute e pause…",
+   "link": "https://runlovers.it/2026/allenamento-corpo-intero-senza-salti-rumore-wow/",
+   "data": "2026-12-21",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/workout-silenzio-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "729fd538df21",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Infortuni in maratona: perché oggi sono triplicati e come evitarli",
+   "estratto": "Fino al 30% dei maratoneti ricorre ai medici in gara. L'allenamento non basta: ecco quali sono le zone più colpite in maratona, perché il rischio è salito e come ridurlo",
+   "link": "https://www.runnersworld.com/it/salute/infortuni/a74752914/infortuni-maratona-oggi-triplicati-come-evitarli/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fc8528d2-4765-49f3-83f2-5de4869da515.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "214a42c292d1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I migliori orologi da corsa premium con le funzioni più avanzate per i runner",
+   "estratto": "Per chi cerca un orologio da corsa premium con tutte le funzioni più avanzate proponiamo una lista di orologi di alta gamma a misura di runner e amanti delle avventure outdoor",
+   "link": "https://www.runnersworld.com/it/equipment/tech/a74755674/migliori-orologi-corsa-premium-funzioni-avanzate-running-sportwatch/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d5eeb8ca-f1bb-430e-b3fb-6e72bc959bf9.jpeg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0ea037a03eee",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cos'è successo davvero alla Maratona di Pisa? Caos, maltempo ed errori di comunicazione: parola agli organizzatori",
+   "estratto": "Dopo l’annullamento della maratona e una mezza ridotta a 18 km, l’organizzatore Massimiliano Rovatti ricostruisce la sequenza di decisioni e comunicazioni che ha portato al caos…",
+   "link": "https://www.runnersworld.com/it/news/a74756137/maratona-pisa-cosa-e-successo/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/52d7d1a1-0ff2-4730-83d0-d3f39aa2ac2a.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "af8c74100e55",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Come Dosare lo Sforzo e Affrontare le Salite nel Trail Running",
+   "estratto": "Ai piedi della salita le gambe sono fresche, il sentiero sale regolare e il gruppo davanti allunga il passo. Seguire quel ritmo sembra la scelta più naturale. Poi, a metà ascesa…",
+   "link": "https://www.garmin.com/it-IT/blog/outdoor/come-affrontare-salite-trail-running/",
+   "data": "2026-12-21",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/come-gestire-salita-trail-running.jpg",
+   "argomenti": [
+    "allenamento",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "5d3c544184a7",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Busto Arsizio (VA) – Babbo Run, un successo da 500 partecipanti",
+   "estratto": "21 dicembre – Il Natale corre con la Free Runners team: il 20 dicembre 2026 la Babbo Run si conferma, anche quest’anno, un appuntamento atteso e apprezzato, capace di richiamare…",
+   "link": "https://podisti.net/busto-arsizio-va-babbo-run-un-successo-da-500-partecipanti/",
+   "data": "2026-12-21",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC_5147-podisti-net-1.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "f2d8123e9c09",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Bufera a Pisa, cross-show a Milano",
+   "estratto": "Il nostro consueto riepilogo del weekend di corsa si apre questa volta con il commento del nostro direttore responsabile, Daniele Menarini , sulle difficoltà che hanno…",
+   "link": "https://correre.it/maratona-di-pisa-2026/",
+   "data": "2026-12-21",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/eset_cross_challenge_2026_aabdelkarim_ezzouhti.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
+   "id": "34bfc5192ba5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Anche deboli: segnali da tenere d'occhio e soluzioni per migliorare la tua corsa",
+   "estratto": "Quando i muscoli attorno a questa articolazione fondamentale non sono abbastanza forti, potresti avvertire dolori in zone inaspettate, oltre a perdere velocità e potenza durante…",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74743674/anche-deboli-soluzioni/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/84ae7924-7f74-4ce7-b1c5-9cb28982c062.jpeg",
+   "argomenti": [
+    "alimentazione",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "d191213ddac4",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Alphafly 3 contro Alphafly 4: cosa è cambiato",
+   "estratto": "Alphafly 3 contro Alphafly 4: cosa è cambiato davvero? Nuova schiuma ZoomX LT in alto, più morbida e più reattiva, unità Air Zoom…",
+   "link": "https://www.youtube.com/shorts/Zendv6K4ak8",
+   "data": "2026-12-21",
+   "immagine": "https://i3.ytimg.com/vi/Zendv6K4ak8/hqdefault.jpg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "27fbc3a0a867",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "5 allenamenti per mantenere la velocità in inverno",
+   "estratto": "Continua a correre e rinnova la tua routine di allenamento con queste sessioni di velocità consigliate dagli allenatori",
+   "link": "https://www.runnersworld.com/it/allenamento/a74752087/allenamenti-velocita-inverno/",
+   "data": "2026-12-21",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e4056061-97d1-4a91-878b-8035d2c4d29c.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
    "id": "e25604e61ac5",
    "tipo": "articolo",
    "fonte": "Podisti.net",
