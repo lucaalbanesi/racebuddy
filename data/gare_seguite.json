@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "gare": [
   {
    "id": "L12edf35333-10",
@@ -110,6 +110,17 @@
    "prima_aggiunta": "2026-12-03",
    "aggiunte": 1,
    "ultima_aggiunta": "2026-12-03"
+  },
+  {
+   "id": "H4cb2381ae2-42",
+   "nome": "XXVI^ Verona Run Marathon",
+   "data": "2027-11-21",
+   "luogo": "VERONA",
+   "distanza": "42",
+   "fonte": "FIDAL",
+   "prima_aggiunta": "2026-12-20",
+   "aggiunte": 1,
+   "ultima_aggiunta": "2026-12-20"
   }
  ]
 }
