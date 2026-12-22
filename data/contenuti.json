@@ -2,6 +2,268 @@
  "aggiornato": "2026-12-22",
  "contenuti": [
   {
+   "id": "539ada7887f9",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Tornare a toccarsi le punte dei piedi con un mese di esercizi",
+   "estratto": "Cinque esercizi di allungamento per la parte posteriore del corpo, cinque giorni a settimana per un mese, avvicinano le dita alle punte dei piedi: i centimetri guadagnati cambiano…",
+   "link": "https://runlovers.it/2026/programma-mensile-toccare-punte-piedi/",
+   "data": "2026-12-22",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/toccarsi-punte-esercizi-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "cd8ec3c85a6a",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Running coach, tra competenze e marketing: chi c’è dietro la tabella?",
+   "estratto": "Il coaching online cresce insieme ai social network. Ma tra promozione personale, programmi personalizzati e nuove figure professionali, una domanda diventa inevitabile…",
+   "link": "https://podisti.net/running-coach-tra-competenze-e-marketing-chi-ce-dietro-la-tabella/",
+   "data": "2026-12-22",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/RunningCoachAI-GeneratedImage.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "ca53b212a1b5",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Mondiali di maratona Age Group: nel 2028 si correrà a Berlino",
+   "estratto": "Dopo sei anni, i Mondiali di maratona Age Group torneranno in Europa. Sarà la Generali Berlin-Marathon a ospitare nel 2028 l’ottava edizione degli Abbott World Marathon Majors Age…",
+   "link": "https://correre.it/mondiali-di-maratona-age-group-2028-berlino/",
+   "data": "2026-12-22",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/maratona_berlino_3.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "scarico"
+   ]
+  },
+  {
+   "id": "ddde677091bf",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Maratona di Pisa e La Pisanina Mezza Maratona, arrivederci al 2027, oppure 2028, oppure 2029",
+   "estratto": "Pisa, 22 dicembre 2026 – Nel ribadire il proprio rammarico e le proprie responsabilità per quanto avvenuto domenica 20 dicembre, lo staff organizzativo della XXVII Maratona di…",
+   "link": "https://podisti.net/xxvii-maratona-di-pisa-e-la-pisanina-mezza-maratona-arrivederci-al-2027-oppure-2028-oppure-2029/",
+   "data": "2026-12-22",
+   "immagine": "https://podisti.net/wp-content/uploads/2025/07/Podisti-Net.png",
+   "argomenti": [
+    "rifornimento",
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
+   ]
+  },
+  {
+   "id": "3791629b97b1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona di Bergamo, il grande ritorno: non solo 42K, gare per ogni runner",
+   "estratto": "Scelto il nome definitivo e aperte le iscrizioni della maratona (e non solo) che torna a Bergamo dopo 16 anni",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74763201/nuova-maratona-bergamo-2027/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f89349a5-e6b2-4e16-8736-f6f8052444a9.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "91f6369949e4",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le posizioni yoga per sciogliere la cervicale rigida",
+   "estratto": "Un tappo incastrato non si svita strappando il vetro: cinque posizioni dolci sbloccano il collo lavorando su scapole e torace. Ruotare la testa di scatto a fine giornata irrita un…",
+   "link": "https://runlovers.it/2026/yoga-posizioni-cervicale-rigida/",
+   "data": "2026-12-22",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/02-202612221235-Yoga-Cervicale-W-Unsplash-Vitaly-Gariev.jpg?fit=1920%2C1080&quality=75&ssl=1",
+   "argomenti": [
+    "forza",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "6bcd9fef2e31",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il nemico invisibile dei runner che affrontano la maratona",
+   "estratto": "Una ricerca ha analizzato gli effetti durante la corsa arrivando a interessanti conclusioni. Tienilo a mente quando sceglierai la prossima gara",
+   "link": "https://www.runnersworld.com/it/news/a69247180/inquinamento-peggiorare-tempo-gara/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/the-47th-istanbul-marathon-known-as-the-worlds-only-news-photo-1762266210.pjpeg?crop=1.00xw:0.753xh;0,0.0782xh&resize=1200:*",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "3852275dfdd5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I numeri del running 2026: record mondiali, boom delle Major e i dati da podio dell'Italia",
+   "estratto": "Dal muro delle 2 ore abbattuto nella maratona ai 328.485 finisher delle Major: scopri tutti i numeri del running 2026 nel mondo e i record dell'Italia",
+   "link": "https://www.runnersworld.com/it/news/a74767747/numeri-running-2026-record-mondiali-italia-maratona-major/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/kenyas-sabastian-sawe-crosses-the-line-to-win-the-mens-race-news-photo-1769761713.pjpeg?crop=1xw:0.7499xh;center,top&resize=1200:*",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "d318e25cb1e9",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Fortunato show sul tapis roulant: il marciatore vola nei 5 km sotto i 15 minuti ed è primo in Italia",
+   "estratto": "Abituato a dominare la marcia, Francesco Fortunato sorprende anche sul tapis roulant: è primo in Italia. \"Mica male per essere un marciatore!\"",
+   "link": "https://www.runnersworld.com/it/news/a74762733/fortunato-tapis-roulant-cinque-chilometri/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/2c18b35b-68d9-42a6-99d7-ad1ea24b76d4.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0f9d2441657f",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Correre rovina le ginocchia? Corsa, cartilagine e artrosi",
+   "estratto": "Correre rovina le ginocchia? La verità scientifica sul rapporto tra corsa, cartilagine e artrosi SOMMARIO Il timore di consumare le articolazioni accompagna molti podisti…",
+   "link": "https://podisti.net/correre-rovina-le-ginocchia-corsa-cartilagine-e-artrosi/",
+   "data": "2026-12-22",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Correre-e-salute-delle-ginocchia.jpg",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "8ae5cb5b3827",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Che Cos’è la Stamina e Come Funziona",
+   "estratto": "Negli allenamenti ad alta intensità si raggiunge spesso un punto di svolta, quando lo sforzo si fa estremo e i muscoli perdono efficacia. A governare la risposta dell’atleta in…",
+   "link": "https://www.garmin.com/it-IT/blog/running/stamina-significato/",
+   "data": "2026-12-22",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/come-migliorare-la-stamina.jpg",
+   "argomenti": [
+    "allenamento",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "79013b3d9b30",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Camminare 5 minuti ogni ora può aiutare a controllare la glicemia, secondo un nuovo studio",
+   "estratto": "Un nuovo studio suggerisce che, per limitare le oscillazioni della glicemia, la frequenza delle camminate può essere importante quanto il tempo complessivo dedicato all’attività…",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74760994/camminare-5-minuti-ogni-ora-glicemia/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/805c02d3-5798-4b91-8d22-8ba34452930a.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "146b12ba3499",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "6 esercizi di forza, 10 minuti al giorno: il programma di 21 giorni per correre meglio",
+   "estratto": "Rendi l'allenamento della forza una parte integrante della tua routine",
+   "link": "https://www.runnersworld.com/it/allenamento/esercizi/a74766982/10-minuti-sfida-forza-corsa/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c57cc62b-bc98-4e58-9f8a-8446a2973bb6.jpg",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "ff3180aceb92",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "11 libri sulla corsa da leggere (o regalare) a Natale",
+   "estratto": "Dai racconti di corse leggendarie ai memoir, dai libri sul trail ai romanzi: una selezione di letture da regalare a Natale a chi ama correre e camminare",
+   "link": "https://www.runnersworld.com/it/news/a74758087/libri-corsa-leggere-natale/",
+   "data": "2026-12-22",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/06937ae7-ed67-4824-a13a-11df19685de3.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "dbf7ddc0e509",
    "tipo": "articolo",
    "fonte": "Correre",
@@ -231,7 +493,7 @@
    "tipo": "articolo",
    "fonte": "Podisti.net",
    "fonteId": "podistinet",
-   "titolo": "Dal Molin ed Ezzouthi sono loro le stelle del Cross Challange di Milano",
+   "titolo": "Dal Molin ed Ezzouthi sono loro le stelle del Cross Challenge di Milano",
    "estratto": "20 dicembre – L’assolo di Luisa Gaia Dal Molin e il finale vincente di Abdelkarim Ezzouhti: sono loro le firme apposte sull’edizione 2026 dell’ESET Cross Challenge di Milano, la…",
    "link": "https://podisti.net/dal-molin-ed-ezzouthi-sono-loro-le-stelle-del-cross-challange-di-milano/",
    "data": "2026-12-21",
