@@ -2,6 +2,221 @@
  "aggiornato": "2026-12-23",
  "contenuti": [
   {
+   "id": "14eec44f628a",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Una seduta a settimana basta per mantenere la forza",
+   "estratto": "La forza è come il fuoco del camino: una volta acceso, per tenerlo vivo basta un ceppo ogni tanto, purché sia un ceppo e non un rametto. In breve I giorni di allenamento e le…",
+   "link": "https://runlovers.it/2026/una-seduta-settimana-mantenere-forza/",
+   "data": "2026-12-23",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/seduta-mantenimento-forma-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "303064fec13a",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Quanto si ingrassa davvero a Natale?",
+   "estratto": "Quanto si ingrassa davvero sotto le feste? 5 chili? 3? Uno studio su 195 persone pesate prima e dopo le feste: in media hanno preso 0,37…",
+   "link": "https://www.youtube.com/shorts/NUg4qamE4VY",
+   "data": "2026-12-23",
+   "immagine": "https://i3.ytimg.com/vi/NUg4qamE4VY/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "293b5e524950",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Quanto si ingrassa a Natale? Perdo forma?",
+   "estratto": "Fra poco è Natale e come ogni anno arrivano le stesse domande: se mi fermo due giorni perdo la forma? Con le feste prenderò un paio di…",
+   "link": "https://www.youtube.com/watch?v=OHauWsDqAXE",
+   "data": "2026-12-23",
+   "immagine": "https://i4.ytimg.com/vi/OHauWsDqAXE/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "1c477d28acb5",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Le funzioni dei Forerunner per chi inizia a correre",
+   "estratto": "Tornata centrale nelle abitudini di chi cerca uno sport accessibile, la corsa ha smesso da tempo di essere solo una questione di cronometri e tabelle. È un modo per stare in…",
+   "link": "https://www.garmin.com/it-IT/blog/running/funzioni-forerunner-iniziare-a-correre/",
+   "data": "2026-12-23",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/funzioni-forerunner-iniziare-a-correre.jpg",
+   "argomenti": [
+    "allenamento",
+    "tecnologia",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "390db6968349",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La passeggiata dopo i pranzi delle feste per digerire meglio",
+   "estratto": "La fila di cappotti che esce dal portone mentre qualcuno sparecchia: non ripara il pranzo delle feste, lo completa con passo leggero. Esci entro mezz’ora dalla fine del pasto e…",
+   "link": "https://runlovers.it/2026/passeggiata-dopo-pranzi-feste-digestione/",
+   "data": "2026-12-23",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/04-202612231235-Passeggiata-post-W-Unsplash-Alexander-Bagno.jpeg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "6d9700fa3b95",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La migliore strategia di allenamento per una maratona invernale",
+   "estratto": "Questo semplice approccio può aiutarti a mantenere la costanza, a vedere i tuoi progressi e a sfruttare al meglio i tuoi km in inverno",
+   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74773064/ymaratona-invernale-strategia-allenamento/",
+   "data": "2026-12-23",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/54b9c535-037d-415e-bd4d-73735afadba8.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "f20811bce0f0",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I 5 allenamenti per correre più veloce e migliorare il VO2 max: il più difficile è quello lento",
+   "estratto": "Dalle ripetute sui 500 metri alla corsa lenta, come unire intensità, volume e recupero per migliorare la capacità cardiorespiratoria",
+   "link": "https://www.runnersworld.com/it/allenamento/a74761534/allenamenti-correre-piu-veloce-migliorare-vo2-max/",
+   "data": "2026-12-23",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/64f2d1e2-c26e-4266-9d9a-2cb8daaa846c.jpeg",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "2a698cb666d8",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Gli strati base da avere per correre durante la fredda stagione",
+   "estratto": "Anche se le temperature sono gelide, con questo intimo termico è possibile mantenere il corpo al caldo e continuare ad allenarsi senza difficoltà",
+   "link": "https://www.runnersworld.com/it/equipment/a74696205/strati-base-correre-fredda-stagione/",
+   "data": "2026-12-23",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/628c7e0b-a772-4ab5-ac28-2a3035966530.jpg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "46597ea82beb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Geografia della maratona 2026: sfida Kenya-Etiopia (c'è anche l'Italia), numeri e curiosità",
+   "estratto": "Le 100 maratone più veloci del 2026: Kenya ed Etiopia dominano, ma chi vince di più? C'è spazio anche per l'Italia e la sorpresa Finlandia",
+   "link": "https://www.runnersworld.com/it/news/a74778015/geografia-maratona-2026/",
+   "data": "2026-12-23",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/461ca790-47aa-425c-9690-73765632843a.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "16db59ef0e28",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Classifica maratone italiane 2026: Roma è la regina",
+   "estratto": "Il boom della corsa continua, come un’onda che pare inarrestabile. Basta frequentare i parchi delle nostre città per rendersene conto: nonostante il freddo e il precoce buio…",
+   "link": "https://correre.it/classifica-maratone-italiane-2026-roma-e-la-regina/",
+   "data": "2026-12-23",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/milano_marathon_2026.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "abbigliamento",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "ce7221f6a734",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "12 minuti di esercizi per allenare il core con metodo EMOM",
+   "estratto": "Un allenamento breve e intenso per rinforzare il core alternando tre esercizi ogni minuto. Ecco come funziona il metodo EMOM, Every Minute On the MInute",
+   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74772352/core-runner-allenamento-emom/",
+   "data": "2026-12-23",
+   "immagine": "https://hips.hearstapps.com/vidthumb/f9a6a040-8d30-4f3f-a6bf-5c46741ab4d3/edfe221c-8cf6-40b7-a8b6-99ad4b78091b.png",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
    "id": "539ada7887f9",
    "tipo": "articolo",
    "fonte": "Runlovers",
