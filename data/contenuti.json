@@ -2,6 +2,216 @@
  "aggiornato": "2026-12-24",
  "contenuti": [
   {
+   "id": "dfa46797f311",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Trail running e Natale: cosa si perde davvero e come riprendere la forma",
+   "estratto": "Con qualche giorni di stop per le feste: quanto si perde davvero? Dai battiti più alti alla tenuta in discesa, ecco cosa succede al tuo corpo e come ripartire sui sentieri senza…",
+   "link": "https://www.runnersworld.com/it/trail/allenamento-preparazione/a74770484/trail-running-stop-natale-riprendere-forma/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8027e9c0-2745-4050-b362-5e2c9e40587d.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "cea56b862f9e",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Ripetute intense con recupero doppio: quali stimoli allenano?",
+   "estratto": "Ripetute ad altissima intensità con recupero doppio: quali stimoli allenano? SOMMARIO Correre forte per 30 secondi e recuperare per un minuto: una formula semplice, ma non…",
+   "link": "https://podisti.net/ripetute-intense-con-recupero-doppio-quali-stimoli-allenano/",
+   "data": "2026-12-24",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Infografica-sulla-scienza-delle-ripetute-intense.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "70b238c3803b",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Respirare con il diaframma per calmarsi in pochi minuti",
+   "estratto": "Un palloncino che si gonfia piano in tutte le direzioni: smetti di alzare le spalle e rimetti il respiro al suo posto. Quando sei teso il respiro sale sul petto. La respirazione…",
+   "link": "https://runlovers.it/2026/respirazione-diaframmatica-calmarsi/",
+   "data": "2026-12-24",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/06-202612241235-Diaframma-W-Unsplash-Flowerflister.jpeg?fit=1920%2C1272&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "0d80cae7c63a",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Quando iniziare a preparare una mezza maratona: dal principiante all'esperto",
+   "estratto": "Dall’esordio di chi parte da zero alla preparazione di chi corre già con regolarità: ecco quanto tempo serve per preparare una mezza maratona e come organizzare gli allenamenti",
+   "link": "https://www.runnersworld.com/it/allenamento/mezza-maratona/a74762740/quanto-tempo-preparare-mezza/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e77474f6-4a9b-4fc6-a517-ee8b9965f858.jpeg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "6bb8c0d9da86",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona, la graduatoria dei primi 1000 italiani nel 2026 con i tempi migliori",
+   "estratto": "La sempre attesissima graduatoria con i nomi e le prestazioni dei migliori italiani del 2026 nella maratona",
+   "link": "https://www.runnersworld.com/it/news/a74767570/maratona-graduatoria-italiani-2026/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3c114c80-b3e5-4f43-8baf-d093b8818394.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "c181533c274b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "La bellezza di essere in tanti: le società di running più numerose d’Italia e i segreti del loro successo",
+   "estratto": "Dalle grandi città ai piccoli paesi, numeri, storie e strategie delle società di atletica e running con più tesserati in Italia",
+   "link": "https://www.runnersworld.com/it/news/a74789663/societa-running-piu-numerose-italia/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/37a7e865-2816-4ed7-944e-393dd4666727.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "002a69f159fd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Intersuole delle scarpe da running: la verità sui foam oltre i nomi di marketing",
+   "estratto": "Dietro i nomi commerciali delle intersuole si nascondono 5 diverse schiume: scopri differenze tra EVA, TPU, TPEE, PEBA e A-TPU e quale scegliere per correre.",
+   "link": "https://www.runnersworld.com/it/scarpe/a74779857/intersuole-scarpe-corsa-runningverita-foam-nomi-marketing/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3837343d-7429-4648-a0e9-e5c2424b5d74.jpeg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "740970272614",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Due giorni di stop a Natale: si perde la forma?",
+   "estratto": "Se a Natale saltate due o tre giorni di allenamento, perdete la forma? Uno studio su 15 fondisti fermi per 10 giorni: il VO2max non era…",
+   "link": "https://www.youtube.com/shorts/_mqA8_sjoI8",
+   "data": "2026-12-24",
+   "immagine": "https://i4.ytimg.com/vi/_mqA8_sjoI8/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "c943049a1c07",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cosa succede (davvero) al tuo corpo se smetti di correre nella settimana di Natale?",
+   "estratto": "Ecco perché una pausa durante le feste può farti bene e come riprendere a correre nel modo giusto",
+   "link": "https://www.runnersworld.com/it/allenamento/a74674499/cosa-succede-corpo-smetti-correre-settimana-natale/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/67a93455-9742-4aec-9ff8-83ee2df1c786.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "51314109e159",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "5 funzioni di Forerunner per diventare un runner più forte",
+   "estratto": "Superata la fase delle prime uscite, per molti runner arriva un momento preciso: la corsa smette di essere soltanto un modo per stare in forma e diventa una pratica, con le sue…",
+   "link": "https://www.garmin.com/it-IT/blog/running/come-diventare-runner-piu-forte/",
+   "data": "2026-12-24",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/funzioni-garmin-per-correre-piu-forte-3.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "tecnologia",
+    "racconti"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "4dfbfecba143",
+   "tipo": "video",
+   "fonte": "Andrea Vignone",
+   "fonteId": "yt_crazyvigno",
+   "titolo": "**LA DAKAR TORNA IN AFRICA! 🏜️ 2 ORE DI TRAINING e NAVIGAZIONE NEL DESERTO | ON BOARD POV**",
+   "estratto": "**LA DAKAR TORNA IN AFRICA! 🏜️ 2 ORE DI TRAINING e NAVIGAZIONE NEL DESERTO | ON BOARD POV** La **DAKAR TORNA IN AFRICA!** 🏜️ E mentre…",
+   "link": "https://www.youtube.com/watch?v=LpLECmOqdS8",
+   "data": "2026-12-24",
+   "immagine": "https://i1.ytimg.com/vi/LpLECmOqdS8/hqdefault.jpg",
+   "argomenti": [
+    "mente",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara"
+   ]
+  },
+  {
    "id": "ff0ce0a5eaac",
    "tipo": "articolo",
    "fonte": "Runlovers",
