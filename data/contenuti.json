@@ -1,6 +1,43 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-25",
  "contenuti": [
+  {
+   "id": "374f5cfe0bc1",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "A Natale fermiamo il cronometro, non il cuore",
+   "estratto": "25 dicembre – A Natale anche il cronometro può riposare. Per un giorno lasciamo in pace il GPS, dimentichiamo il passo al chilometro, le ripetute, i dislivelli e quella vocina che…",
+   "link": "https://podisti.net/a-natale-fermiamo-il-cronometro-non-il-cuore/",
+   "data": "2026-12-25",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/pn-natale.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "tecnologia",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico"
+   ]
+  },
+  {
+   "id": "59e9141dde31",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Valanga in Engadina: muore Josef Caccia, scialpinista e trail runner bergamasco",
+   "estratto": "Esperto scialpinista, aveva partecipato a diverse gare di trail, l'ultima la 120km del Monte Rosa. Fatale una valanga sul Corvatsch",
+   "link": "https://www.runnersworld.com/it/news/a74790465/josef-caccia-tragedia/",
+   "data": "2026-12-24",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f0e0dcd1-0e87-410f-a077-54a1e0bcd46e.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
   {
    "id": "dfa46797f311",
    "tipo": "articolo",
@@ -98,6 +135,20 @@
    "fasi": []
   },
   {
+   "id": "08c839f21897",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "La lettera del runner pentito a Babbo Natale",
+   "estratto": "Caro Babbo Natale, quest’anno sono stato molto, molto buono. Giuro che non è un formula di rito, ma un insieme di azioni concrete che vado ad elencare. Per prima cosa ho smesso di…",
+   "link": "https://podisti.net/lettera-del-runner-pentito-a-babbo-natale/",
+   "data": "2026-12-24",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/BABBO-LAKE.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "c181533c274b",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -129,6 +180,28 @@
     "si_parte",
     "costruzione",
     "picco"
+   ]
+  },
+  {
+   "id": "30e1ad6dd0da",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Grazie, detto con il fiato corto",
+   "estratto": "Un bicchiere di carta che si piega e un grazie detto con il fiato corto: due gesti per smettere di passare invisibili. Il ringraziamento più vero nasce dal corpo, quando manca…",
+   "link": "https://runlovers.it/2026/grazie-sorriso-corsa-gesti-fatica/",
+   "data": "2026-12-24",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/07-202612241730-Fiato-corto-L-Unsplash-Maxim-Tolchinskiy.jpeg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "rifornimento",
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "picco",
+    "scarico"
    ]
   },
   {
@@ -19076,353 +19149,6 @@
    "fasi": [
     "costruzione"
    ]
-  },
-  {
-   "id": "10fc9b8fb872",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "World Pasta Day: la pasta giusta per ogni allenamento",
-   "estratto": "Per il World Pasta Day, una guida per runner: quale pasta scegliere, quando mangiarla e cinque ricette da abbinare ai diversi momenti dell’allenamento",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74204347/world-pasta-day-pasta-per-corsa/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/11c2e38e-4813-45f8-8a2c-cd4836528e5c.jpeg",
-   "argomenti": [
-    "alimentazione",
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "a4b766cced7f",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "StraSalerno vista mare: Vitolo e Bruno firmano la 21K",
-   "estratto": "Marco Pascarella ed Erica Sorrentino si impongono nella 10 km, al termine di una gara disputata sul nuovo percorso cittadino, pianeggiante e affacciato sul mare. 25 ottobre…",
-   "link": "https://podisti.net/strasalerno-vista-mare-vitolo-e-bruno-firmano-la-21k/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/VincitoriStrasalerno2026Fotoorganizzatori.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "10"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "26bfc20e122e",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Se la scarpa con piastra vuoi usare, il modello dell'anno precedente dovrai comprare!",
-   "estratto": "Se la scarpa con piastra vuoi usare, il modello dell'anno precedente dovrai comprare! Il segreto per avere scarpe prestanti a un prezzo…",
-   "link": "https://www.youtube.com/shorts/BXc_p74xGdw",
-   "data": "2026-10-25",
-   "immagine": "https://i3.ytimg.com/vi/BXc_p74xGdw/hqdefault.jpg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "8da76844455a",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Puglia by UTMB® 2026 cinque gare in tre giorni",
-   "estratto": "Dal belga Nicolas Thomas al keniota Sammy Rotich Chelangat: tutti i vincitori della seconda edizione Enrica Dematteis vince la 140k, doppietta spagnola nella 85k. I fratelli…",
-   "link": "https://podisti.net/puglia-by-utmb-2026-cinque-gare-in-tre-giorni/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/PODIO-MASCHILE.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "d11506713d2d",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Novembre è il mese delle maratone italiane: 9 gare da non perdere",
-   "estratto": "Stai pensando di correre una maratona in Italia entro la fine dell’anno? A novembre il calendario è ricco di appuntamenti dal grande appeal",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74225494/maratone-italiane-novembre-2026/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1e31265b-a5ec-4be3-9a59-a3b875719e62.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "3ae3ca41f089",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Molfetta (BA) – 20^ CorriMolfetta, si affermano Butoyi e Marinelli",
-   "estratto": "25 ottobre – Ventesima edizione della CorriMolfetta, che per festeggiare questo grande traguardo numerico sposta la gara in zona Stadio Cozzoli, abbandonando la tradizionale sede…",
-   "link": "https://podisti.net/molfetta-ba-20-corrimolfetta-si-affermano-butoyi-e-marinelli/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/IMG_0129-1.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "0214a96811be",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Mezza maratona di Valencia, Kwizera da paura. Ma il suo record europeo non sarà omologato",
-   "estratto": "L'atleta burundese con passaporto spagnolo è più veloce di Almgren, ma World Athletics blocca tutto. Ottima prova per l'Italiano Selvarolo",
-   "link": "https://www.runnersworld.com/it/news/a74240536/mezza-maratona-valencia-kwizera/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/df0deeb3-07da-40a9-9a93-77bd24089124.jpg",
-   "argomenti": [
-    "gara",
-    "mente",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "be3ba66e0455",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Venezia, Ndorobo vince con record: tutti i risultati",
-   "estratto": "Nella 40esima edizione della Maratone di Venezia è grande festa con Kenya ed Etiopia a dominare. I primi italiani e i risultati",
-   "link": "https://www.runnersworld.com/it/news/a74231930/maratona-venezia-2026-risultati/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/5b25ff37-0a75-4e04-bf1e-e68dc20652fe.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "cb081bae3e93",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Lodi – Doppietta keniana con Njeri e Jeptoo alla 11esima Laus Half Marathon",
-   "estratto": "25 ottobre 2026. Un bella giornata, grazie anche a favorevoli condizioni meteo, con oltre 2.000 presenze (segue dettaglio), tra la tradizionale mezza maratona e le due corse non…",
-   "link": "https://podisti.net/lodi-doppietta-keniana-con-njeri-e-jeptoo-alla11esima-laus-half-marathon/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Lodi-2026-partenza-Davide.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "a839a387cad8",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "L'energia della montagna: un'esperienza magica! ✨",
-   "estratto": "Ti sei mai chiesto perché la montagna riesce a rigenerare corpo e mente in modo così profondo? In questo video esploriamo l'energia della…",
-   "link": "https://www.youtube.com/shorts/W4j8QetTDrQ",
-   "data": "2026-10-25",
-   "immagine": "https://i4.ytimg.com/vi/W4j8QetTDrQ/hqdefault.jpg",
-   "argomenti": [
-    "racconti"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "868b3b0576f5",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Il piano di recupero giorno per giorno dopo una mezza maratona o una maratona",
-   "estratto": "Dalla fase di scarico rigenerante alla programmazione del nuovo obiettivo: come gestire il post-gara basandosi sulle evidenze scientifiche e sui consigli degli esperti",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74195927/recupero-dopo-maratona-mezza-maratona/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/0146bd31-ef2e-4a50-80ef-0c735015cea3.jpeg",
-   "argomenti": [
-    "recupero",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "4995812335ad",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Dieci d’Autunno (con video) da dieci e lode",
-   "estratto": "La mattinata odierna, domenica 25 ottobre l’abbiamo trascorsa a Novi Ligure (AL), croce e delizia di studenti e concorrenti di quiz, in quanto i meno preparati la collocano in…",
-   "link": "https://podisti.net/dieci-dautunno-con-video-da-dieci-e-lode/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Arrivo-Ilaria-Zavanone-Dieci-d-Autunno-2026-1.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "3208b6770048",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Comprare l’attrezzatura per la versione di noi che non esce mai",
-   "estratto": "Il cartellino ancora attaccato Cercavo i guanti leggeri, quelli che a fine ottobre tornano utili per le prime uscite con il fiato che fa fumo. Erano scivolati in fondo all’armadio…",
-   "link": "https://runlovers.it/2026/attrezzatura-comprata-mai-usata-identita/",
-   "data": "2026-10-25",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/attrezzatura-versione-noi-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "rifornimento",
-    "gara",
-    "abbigliamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico"
-   ]
-  },
-  {
-   "id": "a0767901014a",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Come passare dai 10 km alla mezza maratona in otto settimane",
-   "estratto": "Otto settimane, tre uscite a settimana e un lungo che sale per gradini bassi: il percorso per arrivare alla prima mezza maratona partendo dai 10 km che corri già. Un programma su…",
-   "link": "https://runlovers.it/2026/da-10-km-mezza-maratona-otto-settimane/",
-   "data": "2026-10-25",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/da-10k-alla-mezza-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "21",
-    "10"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "0e1bcaf2bdff",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Cambio dell’ora: il rituale serale di recovery a misura di runner",
-   "estratto": "Cala il buio, tu dedicati al recupero",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74180555/cambio-ora-rituale-serale-recovery/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/8c38948a-6a36-4a21-915c-a497987afaf7.jpeg",
-   "argomenti": [
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "dopo"
-   ]
-  },
-  {
-   "id": "b1aa8953cf2b",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Cambio dell’ora e corsa: cosa cambia davvero per i runner",
-   "estratto": "Dalla gestione della gara al passaggio all'ora solare e legale, fino agli allenamenti invernali al buio: come sincronizzare l'orologio biologico basandosi sulle evidenze…",
-   "link": "https://www.runnersworld.com/it/allenamento/a74240538/cambio-ora-corsa-effetti/",
-   "data": "2026-10-25",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b15fc24a-a806-4e6b-94c1-abf0cc95bb2c.jpeg",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "37802c829a0a",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Alla Corsa Podistica Campocervaro trionfano Esposito e Nyabochoa",
-   "estratto": "Cimetta di Codognè (Treviso), 25 ottobre 2026 – Quarantasei anni e non sentirli. La Corsa Podistica Campocervaro archivia un’altra edizione da ricordare: ben 2800 gli iscritti…",
-   "link": "https://podisti.net/alla-corsa-podistica-campocervaro-trionfano-esposito-e-nyabochoa/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/CAMPOCERVARO.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "27a7fe526da7",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "40^ Wizz Air Venicemarathon, Kwemoi da record, Jerono regina di Venezia",
-   "estratto": "Il keniano vince in 2h07’31” e riscrive il primato della maratona veneziana, con tre atleti sotto le 2h08’. Tra le donne Jackline Jerono si impone in 2h26’16”, terzo tempo di…",
-   "link": "https://podisti.net/40-wizz-air-venicemarathon-kwemoi-da-record-jerono-regina-di-venezia/",
-   "data": "2026-10-25",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/VincotoreVeniceMarathon2026FotoOrganizzatori.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21",
-    "10"
-   ],
-   "fasi": []
   }
  ]
 }
