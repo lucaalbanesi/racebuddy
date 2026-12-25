@@ -2,6 +2,126 @@
  "aggiornato": "2026-12-25",
  "contenuti": [
   {
+   "id": "7e32cc1d4abd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Maratona, la graduatoria delle prime 1000 italiane del 2026 con i tempi migliori",
+   "estratto": "La graduatoria Fidal femminile della maratona: i nomi e le prestazioni delle 1000 italiane più veloci del 2026",
+   "link": "https://www.runnersworld.com/it/news/a74770805/maratona-graduatoria-donne-2026-italia/",
+   "data": "2026-12-25",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ac60250d-b666-41f0-b0af-e3f56f04cb13.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "61943f4ac7e0",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le strade di casa sono più corte di come le ricordavamo",
+   "estratto": "Le strade non si sono accorciate, hai solo cambiato passo: in pochi minuti si sovrappongono chi eri e chi sei diventato. L’apertura parte da un gesto silenzioso sulla soglia di…",
+   "link": "https://runlovers.it/2026/correre-strade-casa-infanzia-ritorno/",
+   "data": "2026-12-25",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/08-202612251235-Strade-casa-L.jpg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "dopo"
+   ]
+  },
+  {
+   "id": "c4b9c1881843",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il 2026 del trail running: le 5 (+1) imprese da record dell'anno",
+   "estratto": "A livello internazionale è stato un anno con svariati record abbattuti, soprattutto nel mondo ultra. Difficile scegliere quali siano state le più importanti, ma ci abbiamo provato",
+   "link": "https://www.runnersworld.com/it/trail/ultra-trail/a74706791/migliori-prestazioni-trail-2026/",
+   "data": "2026-12-25",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/6d5b0784-4274-4f4c-9476-9bfa600b77a8.jpg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "657e7f02c208",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il \"Metodo Magnani\" dietro i successi del fondo azzurro: \"Basta mode, al centro c'è sempre l'atleta\"",
+   "estratto": "Dai risultati di Aouani, Palmero, Lonedo e Del Buono ai Mondiali di Pechino e Los Angeles 2028: Massimo Magnani racconta il suo approccio all’allenamento, tra metodo, ascolto e…",
+   "link": "https://www.runnersworld.com/it/vip/a74752973/massimo-magnani-metodo-allenamenti-maratona/",
+   "data": "2026-12-25",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ab197914-9d71-4b41-8988-17f8471dc747.jpg",
+   "argomenti": [
+    "allenamento",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "ddf4133561d0",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Charity running, le corse che fanno bene: quando ogni chilometro vale di più",
+   "estratto": "Dalla maratona alla staffetta, quando correre significa tagliare un traguardo che vale molto più di una medaglia",
+   "link": "https://www.runnersworld.com/it/news/a74790238/charity-running-corse-solidarieta/",
+   "data": "2026-12-25",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ab511c19-c6c5-48f1-b8bb-f577bb8bf9f4.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "aafd90032076",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Allenare la testa alla fatica per correre più a lungo",
+   "estratto": "Con la testa stanca lo stesso ritmo costa di più, e a quella stanchezza ci si può abituare un po’ come ci si abitua alle salite. In breve La stanchezza mentale fa sembrare più…",
+   "link": "https://runlovers.it/2026/allenamento-mentale-fatica-corsa-resistenza/",
+   "data": "2026-12-25",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/allenare-testa-fatica-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "forza",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
    "id": "374f5cfe0bc1",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -20,6 +140,24 @@
    "distanze": [],
    "fasi": [
     "scarico"
+   ]
+  },
+  {
+   "id": "ca49f4125520",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "3 fattori che i runner trascurano quando sentono dolore al ginocchio",
+   "estratto": "Questi autotest e verifiche dell'allenamento possono aiutarti a interrompere il dolore ricorrente al ginocchio",
+   "link": "https://www.runnersworld.com/it/salute/infortuni/a74739685/fattori-corsa-trascuare-dolore-ginocchio/",
+   "data": "2026-12-25",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3614624b-093b-4ec5-bd4e-d23d19877c51.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
    ]
   },
   {
@@ -172,6 +310,26 @@
    "link": "https://www.runnersworld.com/it/scarpe/a74779857/intersuole-scarpe-corsa-runningverita-foam-nomi-marketing/",
    "data": "2026-12-24",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/3837343d-7429-4648-a0e9-e5c2424b5d74.jpeg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "8c36efcd21bf",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "HO TROVATO UNA CASCATA NASCOSTA NEL BOSCO! 😱 Trail Running verso Slap Mostnice, Slovenia 🇸🇮",
+   "estratto": "#TrailRunning #Slovenia #Bohinj Una corsa tra boschi, montagne e panorami incredibili… fino a scoprire una cascata nascosta nel cuore della…",
+   "link": "https://www.youtube.com/watch?v=Rs23CYE7iFI",
+   "data": "2026-12-24",
+   "immagine": "https://i3.ytimg.com/vi/Rs23CYE7iFI/hqdefault.jpg",
    "argomenti": [
     "scarpe"
    ],
