@@ -376,16 +376,17 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Percorso dell'edizione 2027 non ancora pubblicato.",
+  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Mappa del percorso 2027 non ancora pubblicata.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-12-18",
+  "verificato": "2026-12-26",
   "edizione": "2027",
   "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-14. Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1. Servono documento, email di conferma e, per la competitiva, tessera con certificato valido.",
   "deposito": "Nelle aree di partenza e arrivo, custodito.",
-  "ristori": "Un ristoro intermedio e uno finale."
+  "ristori": "Un ristoro intermedio e uno finale.",
+  "percorsoDescrizione": "Senso invertito rispetto al 2026, stesse strade: Ponte della Musica, ciclabile di Via Capoprati fino a Ponte Milvio, Lungotevere Flaminio fino a Ponte Risorgimento, ritorno sul Lungotevere della Vittoria con il giro di Piazza del Fante, poi Foro Italico e arrivo dentro lo Stadio Olimpico."
  },
  "L950d7c45f5-10": {
   "partenza": "9:30",
@@ -536,16 +537,17 @@
    "Corsa di Miguel",
    "La Corsa di Miguel"
   ],
-  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Percorso dell'edizione 2027 non ancora pubblicato.",
+  "note": "28ª edizione, 9,9 km. Orario di partenza da confermare: il regolamento 2027 indica sia le 8:50 sia le 9:00. Iscrizioni competitiva su ENDU fino all'8/1/2027 alle 23:59 (20 €), non competitiva fino al 12/1; last minute al Villaggio 20 € + 3 € se restano pettorali. Mappa del percorso 2027 non ancora pubblicata.",
   "fonti": [
    "https://www.lacorsadimiguel.it/regolamento/",
    "https://www.lacorsadimiguel.it/"
   ],
-  "verificato": "2026-12-18",
+  "verificato": "2026-12-26",
   "edizione": "2027",
   "pettorale": "Palestra Monumentale dell'Università Foro Italico (Piazzale Lauro De Bosis): venerdì 15 gennaio 10-19, sabato 16 gennaio 9-14. Domenica 7-8:15 solo fuori regione, su prenotazione a info@lacorsadimiguel.it entro il 12/1. Servono documento, email di conferma e, per la competitiva, tessera con certificato valido.",
   "deposito": "Nelle aree di partenza e arrivo, custodito.",
-  "ristori": "Un ristoro intermedio e uno finale."
+  "ristori": "Un ristoro intermedio e uno finale.",
+  "percorsoDescrizione": "Senso invertito rispetto al 2026, stesse strade: Ponte della Musica, ciclabile di Via Capoprati fino a Ponte Milvio, Lungotevere Flaminio fino a Ponte Risorgimento, ritorno sul Lungotevere della Vittoria con il giro di Piazza del Fante, poi Foro Italico e arrivo dentro lo Stadio Olimpico."
  },
  "P3b1e99ee8f-42": {
   "partenza": "8:15",
@@ -611,7 +613,7 @@
    "https://www.vienna-marathon.com/?go=timetable",
    "https://www.vienna-marathon.com/?go=course"
   ],
-  "verificato": "2026-12-11",
+  "verificato": "2026-12-26",
   "edizione": "2027"
  },
  "H4cb2381ae2-42": {
