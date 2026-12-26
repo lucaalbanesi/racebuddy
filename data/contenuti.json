@@ -2,6 +2,99 @@
  "aggiornato": "2026-12-26",
  "contenuti": [
   {
+   "id": "72ac75e91b54",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Perché non pesarsi il 26 dicembre",
+   "estratto": "Il 26 vi pesate e la bilancia segna due chili in più? Per un chilo di grasso servono circa 7.700 calorie in più di quelle che consumate: in…",
+   "link": "https://www.youtube.com/shorts/XDig3jwdaWY",
+   "data": "2026-12-26",
+   "immagine": "https://i1.ytimg.com/vi/XDig3jwdaWY/hqdefault.jpg",
+   "argomenti": [
+    "alimentazione"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "b9fbb5884b64",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Mezza maratona, la graduatoria delle prime 1000 italiane nel 2026 con i tempi migliori",
+   "estratto": "Nomi e tempi delle 1000 italiane più veloci in mezza maratona osservando la graduatoria Fidal Assoluti del 2026",
+   "link": "https://www.runnersworld.com/it/news/a74773151/mezza-maratona-graduatoria-italia-2026/",
+   "data": "2026-12-26",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a0eef76e-a190-4478-9d55-0c9a98be38b0.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "bdad70f837d6",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La protesi da corsa disegnata per essere guardata",
+   "estratto": "Una curva nera sull’asfalto non imita una gamba: quando la protesi smette di nascondersi, il disagio passa dalla parte di chi guarda. Il progetto Salomon Adaptive nasce da una…",
+   "link": "https://runlovers.it/2026/protesi-corsa-lama-design/",
+   "data": "2026-12-26",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/10-202612261235-Protesi-C.jpg?fit=1920%2C1161&quality=75&ssl=1",
+   "argomenti": [
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "dopo"
+   ]
+  },
+  {
+   "id": "749a4350d1e4",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il 2026 d'oro del trail italiano: da Minoggio a Puppi, le 5 imprese degli azzurri",
+   "estratto": "Dalle 100 miglia americane alle creste tecniche delle Alpi: il racconto di un'annata azzurra in 5 imprese",
+   "link": "https://www.runnersworld.com/it/trail/ultra-trail/a74709236/trail-running-migliori-risultati-italiani-2026/",
+   "data": "2026-12-26",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/94ec81a0-5d22-402f-bcca-7964f44a1bde.jpg",
+   "argomenti": [
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "86d4bf26ab87",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Gli esercizi per rinforzare i tricipiti e tonificare le braccia",
+   "estratto": "Le braccia passano la giornata piegate: per renderle più forti devi tornare a farle spingere, anche sopra la testa. In breve Il tricipite è il muscolo sul retro del braccio e…",
+   "link": "https://runlovers.it/2026/esercizi-rinforzare-tricipiti-braccia/",
+   "data": "2026-12-26",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/esercizi-tricipiti-braccia-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "forza",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
    "id": "7e32cc1d4abd",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
