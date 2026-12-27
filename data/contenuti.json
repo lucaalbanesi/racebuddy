@@ -2,6 +2,205 @@
  "aggiornato": "2026-12-27",
  "contenuti": [
   {
+   "id": "34d622b9bc58",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Una tigre si aggira nella foresta: annullata la gara di trail",
+   "estratto": "Dagli orsi ai cervi, fino alle rane, non è il primo caso di animali che interrompono una corsa",
+   "link": "https://www.runnersworld.com/it/news/a74797731/tigre-trail-lampang/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/26f72e37-d5ac-419c-bc25-6ffab2e577ca.jpeg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "261a7572772d",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Tisane per runner: detox, drenanti e digestive, a tutta salute",
+   "estratto": "Perfette (anche) dopo gli eccessi delle feste natalizie",
+   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74729227/tisane-per-runner/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e6f299bd-9201-4423-9d3c-a2e14acb8ca8.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "e87d484a3e11",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Ruggiero resiste, Palomba domina: Forio d’Ischia ha i suoi campioni",
+   "estratto": "Chukhrauk prova la rimonta nell’ultimo giro, ma il successo resta al portacolori dell’ASD Casale…sì. Al femminile Francesca Palomba della Caivano Runners domina dal primo metro…",
+   "link": "https://podisti.net/ruggiero-resiste-palomba-domina-forio-dischia-ha-i-suoi-campioni/",
+   "data": "2026-12-27",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/PartenzaForioInCorsa2026FotoCarloCantales.jpeg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "fefe8196c9fa",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Mezza maratona, la graduatoria dei primi 1000 italiani nel 2026 con i tempi migliori",
+   "estratto": "Arriva la graduatoria Fidal Assoluti del 2026 sulla mezza maratona: ecco nomi e prestazioni dei 1000 più veloci dell'ann0",
+   "link": "https://www.runnersworld.com/it/news/a74773132/mezza-maratona-graduatoria-italiadei-2026/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4a14ef71-e133-4903-abee-3cb4025ff525.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "8984d2a34c58",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Le salite del trail si preparano anche in pianura",
+   "estratto": "Alle gambe servono una pendenza e il tempo per spingerci sopra: si trovano anche dove la montagna si vede soltanto nelle giornate limpide. In breve Cavalcavia, argini, scale e…",
+   "link": "https://runlovers.it/2026/allenare-salite-trail-pianura/",
+   "data": "2026-12-27",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/salite-trail-citta-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "e6d144fea13e",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il programma per ricominciare a correre dopo mesi di pausa",
+   "estratto": "Un corpo fermo da mesi è come una casa rimasta chiusa: ci rientri quando vuoi, ma le stanze conviene riaprirle una alla volta. In breve Il gesto della corsa resta anche dopo mesi…",
+   "link": "https://runlovers.it/2026/programma-ricominciare-correre-dopo-pausa/",
+   "data": "2026-12-27",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ricominciare-correre-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "a6129845d7cd",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il miglior esercizio per le donne over 50: rafforza tutto il corpo",
+   "estratto": "Coinvolge core, gambe, glutei e parte superiore del corpo e può aiutare a mantenere forza, equilibrio e postura con l’avanzare dell’età",
+   "link": "https://www.runnersworld.com/it/allenamento/indoor/a74649766/miglior-esercizio-donne-over-50-plank/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/67928f45-5867-4641-bc45-69f773b49927.jpg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "f01c4cc46c43",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Heat vs cold training: perché il freddo non allena come il caldo",
+   "estratto": "Se l'\"heat training\" è sempre più utilizzato come forma di allenamento, non esiste invece un \"cold training\". Vediamo perché",
+   "link": "https://www.runnersworld.com/it/allenamento/a74767687/adattamento-freddo-adattamento-caldo/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/556f3c8b-d461-42de-af1c-42645c7be729.jpeg",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "24e3090f55fe",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Alphafly 4, Metaspeed o Deviate Elite?",
+   "estratto": "Alphafly 4, Metaspeed o Deviate Elite: quale scegliere? Le Deviate Elite hanno una pianta più stretta, sono più secche e più leggere. Le…",
+   "link": "https://www.youtube.com/shorts/pCvKMIdLzBE",
+   "data": "2026-12-27",
+   "immagine": "https://i1.ytimg.com/vi/pCvKMIdLzBE/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "3f0dc749e781",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Allenarsi durante le feste: i 5 consigli del coach",
+   "estratto": "Flessibilità, percorsi più lunghi e passeggiate in famiglia: ecco qualche pillola per continuare a restare in forma per le festività natalizie",
+   "link": "https://www.runnersworld.com/it/allenamento/a74785847/allenamento-feste-consigli-coach/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ac702ba9-02c1-4bc2-ae0f-189baa8a49fd.jpeg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "60d6db4f4a19",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "10 Km del Club Vai!, Lakriti e Stellato: la festa è doppia",
+   "estratto": "Il portacolori dell’ASD Casale…Si vince in 31’30”, Teresa Stellato si conferma regina della gara femminile in 37’52”. Sono 578 gli atleti classificati e 128 le società presenti…",
+   "link": "https://podisti.net/10-km-del-club-vai-lakriti-e-stellato-la-festa-e-doppia/",
+   "data": "2026-12-27",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Vincitore10kmClubVai2026FotoIcronCam.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
    "id": "71bb6a0f17be",
    "tipo": "articolo",
    "fonte": "Podisti.net",
