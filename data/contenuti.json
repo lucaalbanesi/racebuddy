@@ -1,6 +1,34 @@
 {
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-27",
  "contenuti": [
+  {
+   "id": "71bb6a0f17be",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Sant’ilario Milanese di Nerviano (MI) – Corsa di Santo Stefano Sant’Ilario Milanese di Nerviano",
+   "estratto": "",
+   "link": "https://podisti.net/santilario-milanese-di-nerviano-mi-corsa-di-santo-stefano-santilario-milanese-di-nerviano/",
+   "data": "2026-12-26",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/DSC_4094.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "10c97fbfd263",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Pugno duro sul doping in Kenya: cambierà davvero il vento?",
+   "estratto": "26 dicembre 2026. Qualcosa doveva succedere, del resto con la prospettiva dei mondiali di atletica che si terranno in Kenya nel 2029 era impossibile fare finta di niente. Quindi…",
+   "link": "https://podisti.net/pugno-duro-sul-doping-in-kenya-cambiera-davvero-il-vento/",
+   "data": "2026-12-26",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Kenya-bandiera.png",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
   {
    "id": "72ac75e91b54",
    "tipo": "video",
@@ -39,6 +67,22 @@
    "fasi": []
   },
   {
+   "id": "e7b166181c14",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare da correre a San Silvestro, Capodanno ed Epifania",
+   "estratto": "Quale modo migliore per salutare l’anno (e accogliere il nuovo) se non di corsa?",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74693246/gare-correre-san-silvestro-capodanno-epifania-2026/",
+   "data": "2026-12-26",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/62ae9756-f3b7-4fd7-8b82-ed0aaffb511a.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "bdad70f837d6",
    "tipo": "articolo",
    "fonte": "Runlovers",
@@ -55,6 +99,22 @@
    "fasi": [
     "dopo"
    ]
+  },
+  {
+   "id": "3ebfee870c40",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Il Trofeo Zà Zà a Mohammed El Quardy e alle gemelle Lucaci",
+   "estratto": "La classica di Santo Stefano conferma la tradizione. Il Trofeo Zà Zà, giunto alla 26esima edizione, tradizionale appuntamento podistico del dopo Natale organizzato dal GS Maiano e…",
+   "link": "https://podisti.net/il-trofeo-za-za-a-mohammed-el-quardy-e-alle-gemelle-lucaci/",
+   "data": "2026-12-26",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Partenza-za-za-2026.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "749a4350d1e4",
@@ -92,6 +152,26 @@
     "costruzione",
     "scarico",
     "gara"
+   ]
+  },
+  {
+   "id": "fc6c86143784",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Ballare fino a sudare allena il cuore e la coordinazione",
+   "estratto": "Una canzone ha già la forma di un allenamento a intervalli: il ritornello tira, la strofa fa recuperare, e a te resta solo da ballarla sul serio. In breve Il ballo si conta come…",
+   "link": "https://runlovers.it/2026/ballare-cross-training-cuore-coordinazione/",
+   "data": "2026-12-26",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/ballare-cross-training-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "dopo"
    ]
   },
   {
@@ -18679,344 +18759,6 @@
    "data": "2026-10-28",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/82a0fd12-f9d6-4db5-a57b-569e37e94488.jpg",
    "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "49a91a3d0fef",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Valencia, regina della velocità: qui 15 dei 20 migliori tempi di sempre nella mezza maratona",
-   "estratto": "Da Gidey a Kejelcha e Kiplimo, le strade valenciane regalano sempre risultati clamorosi. Tutti i numeri",
-   "link": "https://www.runnersworld.com/it/news/a74257276/valencia-regina-velocita-migliori-tempi-mezza-maratona/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ff3c429e-e384-42cf-908d-b3397dccd465.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "d3694c12206c",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Una corretta alimentazione in gara ti fa guadagnare più di una scarpa da 300 euro.",
-   "estratto": "Una bella e una BELLISSIMA notizia! Una corretta alimentazione in gara ti fa guadagnare più di una scarpa da 300 euro. Alimentarsi nel modo…",
-   "link": "https://www.youtube.com/shorts/EVBT8mG78ok",
-   "data": "2026-10-27",
-   "immagine": "https://i2.ytimg.com/vi/EVBT8mG78ok/hqdefault.jpg",
-   "argomenti": [
-    "alimentazione",
-    "scarpe",
-    "allenamento",
-    "recupero"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "gara",
-    "dopo"
-   ]
-  },
-  {
-   "id": "f5f9fc7a2db5",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Runner over 40: cinque esercizi per migliorare la resistenza nella corsa",
-   "estratto": "La capacità di sostenere alte intensità tende a ridursi con l'età: ecco 5 esercizi per allenarla",
-   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74246374/runner-over-40-esercizi-resistenza-corsa/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/vidthumb/7b76965c-5c3c-4e6e-9415-fbbb6514c565/118ad4ea-4df0-4258-ac3d-f5024cff5e24.png",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "c0ba8e78afe1",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Plateau: perché i progressi si fermano e come ripartire",
-   "estratto": "Quando i carichi non salgono più, il corpo ha finito di adattarsi allo stimolo che riceve: capire quale variabile lo tiene fermo indica anche quale cambiare. Cosa succede al corpo…",
-   "link": "https://runlovers.it/2026/plateau-allenamento-progressi-fermi-ripartire/",
-   "data": "2026-10-27",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/plateau-training-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "recupero",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "b7693dbbb6ba",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Parlarsi in terza persona per gestire lo stress",
-   "estratto": "Pronunciare il proprio nome nel dialogo interiore abbassa la temperatura emotiva, garantendo la distanza psicologica necessaria per processare e gestire lo stress. L’uso della…",
-   "link": "https://runlovers.it/2026/parlarsi-terza-persona-stress-self-distancing/",
-   "data": "2026-10-27",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/02-20261027-1235-Terza-persona-W-Unsplash-De-Andre-Bush.jpeg?fit=1920%2C1279&quality=75&ssl=1",
-   "argomenti": [
-    "mente"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "918c5046e07e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "New York, la maratona che ha insegnato al mondo a correre insieme",
-   "estratto": "Da 2.090 iscritti nel 1976 a oltre 59 mila arrivati nel 2025. Cinquant’anni dopo, la corsa che attraversa i cinque distretti continua a raccontare qualcosa che va oltre lo sport",
-   "link": "https://www.runnersworld.com/it/news/a74257517/new-york-maratona-corsa-storia-eventi/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3b7a8068-7698-44f6-8019-3459980e0513.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "79816507b5c1",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Mezza maratona: più chilometri e meno forza per correre 10 minuti più veloce del previsto",
-   "estratto": "Aumentare il volume di corsa non significa eliminare il lavoro di forza. Ecco come una runner ha trovato un equilibrio migliore tra chilometri, palestra e recupero",
-   "link": "https://www.runnersworld.com/it/allenamento/mezza-maratona/a74244531/mezza-maratona-chilometri-forza-allenamento/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1e102a6b-094e-457f-8c8d-73986742bbd3.jpeg",
-   "argomenti": [
-    "forza",
-    "recupero",
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "18edd7eadca0",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona di Torino 2026, quante novità: classifica per esordienti e due giorni di gare",
-   "estratto": "Due giorni di gare, un traguardo separato per la mezza maratona e una classifica dedicata a chi corre la sua prima 42 km: ecco le novità della Maratona di Torino 2026",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74261917/maratona-torino-2026-novita/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/357ba7df-9f82-45b0-8568-be4da4a4d76e.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "9bbf53f20daf",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Lettera aperta al “Club del Miglio”",
-   "estratto": "Lo scorso 3 ottobre si è chiusa l’edizione 2026 del Club del Miglio. Purtroppo soltanto quattro tappe. Con tante difficoltà, dovute ad errori, fatti e persone che non vogliamo…",
-   "link": "https://podisti.net/lettera-aperta-al-club-del-miglio/",
-   "data": "2026-10-27",
-   "immagine": "https://podisti.net/wp-content/uploads/Legacy/k2-cache/abee0abc7390017b9e9a9a019be29161_XL.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "17a395aa63b6",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Lega un bambino di 9 anni e lo trascina durante la mezza maratona: squalificato per tre anni",
-   "estratto": "L’episodio è stato ripreso da un runner e il video è diventato virale",
-   "link": "https://www.runnersworld.com/it/news/a74258295/mezza-maratona-zhengzhou-uomo-lega-bambino-trascina/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9d5f56f1-d63e-4e31-a0b4-d3f2bcd73c0e.png",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "180905911e25",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "La SETTIMANA della GARA cosa fare (e cosa non fare) | PODCAST",
-   "estratto": "Hai fatto mesi di preparazione e adesso arriva la settimana più delicata. In questo episodio del podcast io e Daniele vediamo cosa fare nei…",
-   "link": "https://www.youtube.com/watch?v=Z2k5exT8R3w",
-   "data": "2026-10-27",
-   "immagine": "https://i3.ytimg.com/vi/Z2k5exT8R3w/hqdefault.jpg",
-   "argomenti": [
-    "rifornimento",
-    "alimentazione",
-    "scarpe",
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco",
-    "scarico",
-    "dopo"
-   ]
-  },
-  {
-   "id": "42ee82198829",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "INTERVISTA Yeman Crippa, alla maratona di New York con la consapevolezza di poter fare bene",
-   "estratto": "Dalla vittoria di Parigi alla sfida della maratona di New York: Yeman Crippa racconta la nuova consapevolezza, i suoi limiti e la voglia di crescere",
-   "link": "https://www.runnersworld.com/it/vip/a74244647/yeman-crippa-corsa-maratona-new-york/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a31b97c1-7c17-4c77-8c2b-027f4debd82a.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "e0450c0e4c5d",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Correre in salita e discesa: ritmo e dislivello",
-   "estratto": "Correre in salita e in discesa: perché il ritmo al chilometro può ingannare Il passo GPS racconta quanto velocemente ci muoviamo. Non racconta, da solo, quanta energia spendiamo…",
-   "link": "https://podisti.net/correre-in-salita-e-discesa-ritmo-e-dislivello/",
-   "data": "2026-10-27",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/Correre-tra-salite-e-discese.png",
-   "argomenti": [
-    "allenamento",
-    "mente",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "b446393e33ea",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Correndo al buio nelle gallerie! 🔦",
-   "estratto": "Correndo al buio nelle gallerie! 🔦 In questo video vi porto in un'avventura adrenalinica: una corsa notturna attraverso tunnel e gallerie…",
-   "link": "https://www.youtube.com/shorts/MdKeYdOT55s",
-   "data": "2026-10-27",
-   "immagine": "https://i2.ytimg.com/vi/MdKeYdOT55s/hqdefault.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "e77d0f4b5251",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Aria inquinata e corsa, quando conviene rallentare il ritmo",
-   "estratto": "L’aria del giorno entra nella lista dei controlli prima di uscire, accanto a meteo e vento: si legge in mezzo minuto da un’app gratuita e, nei giorni peggiori, suggerisce come…",
-   "link": "https://runlovers.it/2026/aria-inquinata-corsa-biossido-azoto-ritmo/",
-   "data": "2026-10-27",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/inquinamento-aria-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "gara",
-    "abbigliamento",
-    "tecnologia"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "759e7d228122",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Ancora lui: dopo lo straripante record master 50 in mezza, Kiptoo si prende anche la maratona",
-   "estratto": "Solo una ventina di giorni fa aveva conquistato il record di categoria in mezza maratona, ora raddoppia con il primato anche in maratona",
-   "link": "https://www.runnersworld.com/it/news/a74257223/mark-kitptoo-record-maratona-master/",
-   "data": "2026-10-27",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e5c1b18f-3277-4e0e-9585-b7340a4dac6c.jpeg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "a7c5a3e4da8d",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Alla Maratonina Città di Arezzo è festa per Peter Kiprot Kosgey e Adeline Musabyeyezu",
-   "estratto": "Arezzo, 26 ottobre 2026 – Una grande giornata di sport ha animato ieri le strade di Arezzo in occasione della 27ª edizione della Maratonina Città di Arezzo, manifestazione…",
-   "link": "https://podisti.net/alla-maratonina-citta-di-arezzo-e-festa-per-peter-kiprot-kosgey-e-adeline-musabyeyezu/",
-   "data": "2026-10-27",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/MARATONINA-AREZZO.jpg",
-   "argomenti": [
-    "gara"
-   ],
    "distanze": [],
    "fasi": []
   }
