@@ -2,6 +2,192 @@
  "aggiornato": "2026-12-28",
  "contenuti": [
   {
+   "id": "34796c688ac3",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "XXV Scalata Venafro, Liberatore fa il vuoto. Scaccia firma il bis",
+   "estratto": "Il portacolori della Podistica Solidarietà vince in 43’16” e precede Belpiano e Curtis. Tra le donne Alessandra Scaccia si prende la scena in 51’47”, davanti a D’Orsi e Corbo. Una…",
+   "link": "https://podisti.net/xxv-scalata-venafro-liberatore-fa-il-vuoto-scaccia-firma-il-bis/",
+   "data": "2026-12-28",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/IMG_20261228_114013.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "d03169ec5e54",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Sfortuna nera a Bangkok durante la corsa!",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/Lq94R2DqYTM",
+   "data": "2026-12-28",
+   "immagine": "https://i1.ytimg.com/vi/Lq94R2DqYTM/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "4fcbe7562ef2",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Quanti passi al giorno bastano per stare meglio",
+   "estratto": "Camminare di più somiglia a salire una scala mobile ferma: ogni gradino serve, ma è il primo tratto a portarti via dal pianterreno. In breve Settemila passi al giorno sono un…",
+   "link": "https://runlovers.it/2026/quanti-passi-giorno-bastano/",
+   "data": "2026-12-28",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/quanti-passi-camminare-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte",
+    "gara"
+   ]
+  },
+  {
+   "id": "0db706752f6c",
+   "tipo": "articolo",
+   "fonte": "Garmin Blog Italia",
+   "fonteId": "garmin_blog",
+   "titolo": "Prima mezza maratona: al traguardo in 4 mesi",
+   "estratto": "Una mezza maratona misura 21,0975 chilometri e sulla carta sembra una distanza enorme. Eppure, con meno di quattro mesi di preparazione , è alla portata anche di chi ha iniziato a…",
+   "link": "https://www.garmin.com/it-IT/blog/running/prima-mezza-maratona/",
+   "data": "2026-12-28",
+   "immagine": "https://s22643.pcdn.co/it-IT/blog/wp-content/uploads/2026/12/prima-mezza-maratona.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "gara"
+   ]
+  },
+  {
+   "id": "09d9d674b9cb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Fa il record del mondo in maratona... Squalificato influencer",
+   "estratto": "Aveva tagliato il traguardo della maratona di Taipei con un tempo di 10 secondi inferiore al record di Sabastian Sawe. Ma il sistema di cronometraggio ha raccontato un'altra…",
+   "link": "https://www.runnersworld.com/it/news/a74801281/record-mondo-corsa-maratona-squalificato-influencer-barare/",
+   "data": "2026-12-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c473afb6-2d7b-429a-a7b2-235fba626e89.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "d851bc5db21c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dieci chilometri, la graduatoria dei primi 1000 italiani nel 2026 con i tempi migliori",
+   "estratto": "La graduatoria Fidal Assoluti del 2026 sui 10km: i 1000 italiani più veloci dell'anno e le loro prestazioni",
+   "link": "https://www.runnersworld.com/it/news/a74798225/dieci-chilometri-graduatoria-italiani-2026/",
+   "data": "2026-12-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/895a40f0-c800-49b5-8172-c7179d79a4d1.jpeg",
+   "argomenti": [],
+   "distanze": [
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "057afe81d096",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dall’Italia al mondo: storia e fascino delle corse di San Silvestro",
+   "estratto": "Dalla BoClassic di Bolzano alla São Silvestre di San Paolo, passando per la Vallecana e la We Run Rome: come sono nate e perché le corse di San Silvestro sono diventate una…",
+   "link": "https://www.runnersworld.com/it/news/a74767744/corse-di-san-silvestro-italia-mondo/",
+   "data": "2026-12-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4c41133a-aa17-42c8-b361-0c451b4d9d56.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "e2a3c8eb1504",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Correre la Maratona di Roma con un pacer personale: la novità per i 50mila iscritti",
+   "estratto": "Un pacer tutto per te, al tuo fianco dal via al traguardo: alla Maratona di Roma il servizio personale",
+   "link": "https://www.runnersworld.com/it/news/a74741264/maratona-roma-pacer-personale/",
+   "data": "2026-12-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9efc435c-7a40-488c-8e0d-82efc741bdc2.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "85142537c9bb",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come migliorare nella corsa alternando intensità e recupero",
+   "estratto": "Alternare le intensità e concedersi il giusto recupero è fondamentale per fare progressi. E c’è una semplice regola per capire se stai esagerando con la qualità",
+   "link": "https://www.runnersworld.com/it/allenamento/a74768378/come-migliorare-corsa-intensita-recupero/",
+   "data": "2026-12-28",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1398853436-687a01e523248.jpg",
+   "argomenti": [
+    "recupero",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "007502fdfa2d",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Allenare gambe, braccia e addominali senza mai sdraiarsi",
+   "estratto": "L’addome è il centro che tiene fermo tutto il resto: se resta attivo mentre braccia e gambe si muovono, ogni esercizio in piedi diventa anche un esercizio per la pancia. In breve…",
+   "link": "https://runlovers.it/2026/allenamento-piedi-corpo-intero-senza-tappetino-wow/",
+   "data": "2026-12-28",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/allenamento-verticale-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "forza",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
    "id": "34d622b9bc58",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
