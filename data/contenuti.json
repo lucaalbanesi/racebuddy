@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27",
+ "aggiornato": "2026-12-28",
  "contenuti": [
   {
    "id": "34d622b9bc58",
@@ -46,6 +46,25 @@
    ],
    "distanze": [],
    "fasi": []
+  },
+  {
+   "id": "d86289426f42",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Otranto (LE) – 1^ Alba d’Oriente, vincono Micheli e De Luca",
+   "estratto": "27 dicembre – Organizzata dalla Podistica Magliese, con il patrocinio del Comune di Otranto, si è corsa stamani la 1^ edizione della “Alba d’Oriente – Le dieci miglia di Otranto”…",
+   "link": "https://podisti.net/otranto-le-1-alba-doriente-vincono-micheli-e-de-luca/",
+   "data": "2026-12-27",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/20265264_Mo7CWkaPhUFPWtblRCb5X3J.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "gara"
+   ]
   },
   {
    "id": "fefe8196c9fa",
@@ -140,6 +159,40 @@
    "fasi": [
     "costruzione"
    ]
+  },
+  {
+   "id": "f3a19fd810ac",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Fissate date e sedi dei Campionati Italiani 2027",
+   "estratto": "Maratona, mezza, ultra, pista, trail, montagna, nordic walking: ecco le gare che assegnano i titoli tricolori",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74795508/date-sedi-campionati-italiani-atletica-2027/",
+   "data": "2026-12-27",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/f484c94c-2df2-490b-898e-c206338fcdf3.png",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "88ea1d013c45",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Cisternino (BR) – 4^ CorriCisternino, s’impongono Cecere e Diviggiano",
+   "estratto": "27 dicembre – Si è conclusa oggi l’edizione 2026 del Circuito Provinciale di Brindisi “Sulle vie di Brento” in quel di Cisternino, in occasione della quarta CorriCisternino…",
+   "link": "https://podisti.net/cisternino-br-4-corricisternino-simpongono-cecere-e-diviggiano/",
+   "data": "2026-12-27",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/0509-1.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "24e3090f55fe",
@@ -630,6 +683,29 @@
     "costruzione",
     "scarico",
     "gara"
+   ]
+  },
+  {
+   "id": "7e6ba322ef86",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Quanto aspettare per correre dopo un pranzo abbondante",
+   "estratto": "Lo stomaco pieno è uno zaino che sbatte a ogni passo: più lo hai caricato, e più vuoi spingere, più conviene dargli il tempo di assestarsi. In breve Dopo un pranzo abbondante…",
+   "link": "https://runlovers.it/2026/quanto-aspettare-correre-dopo-pranzo/",
+   "data": "2026-12-24",
+   "immagine": "https://runlovers.it/wp-content/uploads/2026/12/attesa-corsa-pranzo-abbondante-foto.jpg",
+   "argomenti": [
+    "alimentazione",
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico"
    ]
   },
   {
@@ -18664,302 +18740,6 @@
     "si_parte",
     "costruzione"
    ]
-  },
-  {
-   "id": "1cdc7a658ff3",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "“Se non è su Strava, non è successo”: ora le atlete caricano anche il parto",
-   "estratto": "Su Strava non si condividono più solo corse e allenamenti: alcune atlete hanno registrato anche il travaglio",
-   "link": "https://www.runnersworld.com/it/news/a74269929/registrare-parto-strava/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9c66cbe0-183e-40a8-b059-ca5366261e7d.jpeg",
-   "argomenti": [
-    "allenamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "2bef5681c633",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Vittoria for woman Run, quando a vincere è la solidarietà",
-   "estratto": "28 ottobre – Con la 4^ Vittoria for Woman Run, disputata sabato 24 ottobre al campo XXV Aprile di Milano, si è concluso il Vittoria for Women Tour, l’iniziativa, come ha ricordato…",
-   "link": "https://podisti.net/vittoria-for-woman-run-quando-a-vincere-e-la-solidarieta/",
-   "data": "2026-10-28",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/VITTORIA-FOR-WOMEN-PARTENZA.jpg",
-   "argomenti": [
-    "notizie"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "829e2e5355f4",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Trail running in autunno: come adattare gli allenamenti quando arriva il buio",
-   "estratto": "Con il cambio dell'ora e giornate sempre più corte, cambiano anche abitudini e necessità per chi corre sui sentieri. Ecco alcuni consigli su come gestire il cambio di stagione",
-   "link": "https://www.runnersworld.com/it/trail/allenamento-preparazione/a74260133/ora-solare-cambia-allenamento-trail-runner/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/49793007-0486-4c29-9a2d-f218aaf6775a.jpg",
-   "argomenti": [
-    "allenamento"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione"
-   ]
-  },
-  {
-   "id": "f3e1bb62516d",
-   "tipo": "video",
-   "fonte": "ricsvlog",
-   "fonteId": "yt_ricsvlog",
-   "titolo": "Smetti di pentirti delle tue scelte #mindset #sviluppopersonale",
-   "estratto": "Hai mai avuto la sensazione di aver sprecato tempo prezioso dopo aver cambiato direzione nella vita o nel lavoro? In questo video rifletto…",
-   "link": "https://www.youtube.com/shorts/1Z_RkuDT95g",
-   "data": "2026-10-28",
-   "immagine": "https://i2.ytimg.com/vi/1Z_RkuDT95g/hqdefault.jpg",
-   "argomenti": [
-    "mente",
-    "racconti"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "ec1946f9095b",
-   "tipo": "video",
-   "fonte": "Personal Running Coach",
-   "fonteId": "yt_personalrunningcoach",
-   "titolo": "Sei mai partito a tutta e hai pagato il conto negli ultimi chilometri?",
-   "estratto": "Sei mai partito a tutta e hai pagato il conto negli ultimi chilometri? Succede a tutti: l’adrenalina del via, il gruppo che ti trascina, le…",
-   "link": "https://www.youtube.com/shorts/9KxfRThqmng",
-   "data": "2026-10-28",
-   "immagine": "https://i2.ytimg.com/vi/9KxfRThqmng/hqdefault.jpg",
-   "argomenti": [
-    "allenamento",
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "649a8b4383f6",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Puglia by UTMB, caos sulla 50 km: divampa la polemica social",
-   "estratto": "Puglia by UTMB, il weekend di trail pugliese è stato una festa, ma non tutto è andato come previsto",
-   "link": "https://www.runnersworld.com/it/news/a74268414/puglia-by-utmb-problemi-polemiche/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7447e150-e1a2-4812-9313-d2c9c66f68ca.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "f84b546c0ed2",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Proteine prima della corsa? Sì, puoi assumerle",
-   "estratto": "Temi che le proteine prima di correre causino disturbi gastrointestinali? Uno studio offre nuove indicazioni. Scopri cinque cibi vegetariani per variare la tua dieta",
-   "link": "https://www.runnersworld.com/it/alimentazione/food-drink/a74261658/proteine-prima-corsa-cosa-mangiare/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/eca0ac64-e49f-4cfb-abfb-e59da7b6c972.jpeg",
-   "argomenti": [
-    "alimentazione"
-   ],
-   "distanze": [],
-   "fasi": [
-    "costruzione",
-    "scarico"
-   ]
-  },
-  {
-   "id": "ff1f88c39a14",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Peres Jepchirchir positiva all’EPO: buona o cattiva notizia?",
-   "estratto": "La notizia è di pochi giorni fa. C’è un nuovo caso di doping nell’atletica keniana. Riguarda una figura di primissimo piano. Parliamo di Peres Jepchirchir, campionessa olimpica…",
-   "link": "https://podisti.net/peres-jepchirchir-positiva-allepo-e-una-buona-o-una-cattiva-notizia/",
-   "data": "2026-10-28",
-   "immagine": "https://podisti.net/wp-content/uploads/2025/07/Podisti-Net.png",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42",
-    "21"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "82fc2a0976cd",
-   "tipo": "articolo",
-   "fonte": "Correre",
-   "fonteId": "correre",
-   "titolo": "Maratona di New York 2026: domenica la carica dei 60.000",
-   "estratto": "In pieno clima Halloween (sabato 31 ottobre), New York si prepara a ospitare gli oltre 60.000 partecipanti , di cui circa 2.600 italiani, alla New York City Marathon 2026 , che…",
-   "link": "https://correre.it/maratona-di-new-york-2026/",
-   "data": "2026-10-28",
-   "immagine": "https://correre.it/wp-content/uploads/2026/10/Kipruto_Mutiso_Maratona_-New_York_-2025.jpg",
-   "argomenti": [
-    "gara",
-    "notizie"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "gara"
-   ]
-  },
-  {
-   "id": "53a6420ff90e",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Lo squat bulgaro per gambe e glutei più forti anche a casa",
-   "estratto": "Con il piede dietro appoggiato su una sedia o sul divano, una gamba sola si prende il lavoro che a due gambe chiederebbe un bilanciere: serve solo trovare la distanza giusta e…",
-   "link": "https://runlovers.it/2026/squat-bulgaro-tecnica-gambe-glutei/",
-   "data": "2026-10-28",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/squat-bulgaro-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "b6255d0d9e4c",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Little Italy del running: come l’Italia ha fatto la storia alla Maratona di New York",
-   "estratto": "Quando l’Italia era il Kenya: vittorie, podi e grandi piazzamenti azzurri sulle strade di New York, dagli anni ’80 a oggi",
-   "link": "https://www.runnersworld.com/it/news/a74267995/maratona-new-york-storia-italiani/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/20709df5-e91a-4c58-9cf0-28a3a7f7486c.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "931da67664a5",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le scarpe da corsa sono diventate le scarpe di tutti i giorni",
-   "estratto": "La gomma ingegnerizzata per la strada e la roccia domina le sale riunioni imponendo un nuovo standard di identità e comodità quotidiana. Le scarpe tecniche hanno ormai conquistato…",
-   "link": "https://runlovers.it/2026/scarpe-corsa-uso-quotidiano-moda/",
-   "data": "2026-10-28",
-   "immagine": "https://runlovers.it/wp-content/uploads/2026/10/04-20261028-1730-Scarpe-da-corsa-C-Unsplash-Liana-S.jpeg",
-   "argomenti": [
-    "scarpe"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "picco"
-   ]
-  },
-  {
-   "id": "14528d0b0e25",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le gare del weekend dell'1 novembre",
-   "estratto": "Nel fine settimana dominato dalla Maratona di New York la corsa in Italia non si ferma, sono tantissime le gare in programma nel weekend",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74262157/gare-corsa-uno-novembre-2026/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/156c8e2f-ae99-4c66-856a-24fea3e5f476.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "8ab380fa9613",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "La bellezza delle passeggiate a caccia di castagne",
-   "estratto": "Lascia l’orologio sul comodino e prendi un cesto: camminare in collina per cercare castagne ti cambia la concezione lineare del movimento. Quando vai a caccia di castagne, il…",
-   "link": "https://runlovers.it/2026/passeggiate-raccolta-castagne-colline/",
-   "data": "2026-10-28",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/03-20261028-0715-Passeggiata-castagne-W-Unsplash-Wolfgang-Weiser.jpeg?fit=1918%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "mente",
-    "abbigliamento",
-    "tecnologia"
-   ],
-   "distanze": [],
-   "fasi": [
-    "scarico",
-    "gara"
-   ]
-  },
-  {
-   "id": "10bbc0ba0f74",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Gianni Poli, 40 anni fa il trionfo a New York: “L’ho combinata veramente grossa”",
-   "estratto": "A quarant’anni dalla vittoria a Central Park, Gianni Poli racconta l’impresa del 1986, il boom della corsa e la magia di New York",
-   "link": "https://www.runnersworld.com/it/vip/a74261891/gianni-poli-40-anni-fa-trionfo-maratona-new-york/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/gianni-poli-new-york-64647fb5059ca.jpeg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "0c741b12c69e",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "A cosa pensi quando corri?",
-   "estratto": "Una riflessione su corsa, silenzio e bisogno di stimoli nell'epoca della connessione continua",
-   "link": "https://www.runnersworld.com/it/news/a74261488/a-cosa-pensi-quando-corri/",
-   "data": "2026-10-28",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/82a0fd12-f9d6-4db5-a57b-569e37e94488.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
   }
  ]
 }
