@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T10:50Z",
+ "aggiornato": "2026-12-29T15:50Z",
  "novita": [
   {
    "id": "ndd24f54c41c",
@@ -14,6 +14,34 @@
    "tipo": "articolo",
    "immagine": "https://romaostia.it/wp-content/uploads/2026/12/preview.webp",
    "trovato": "2026-12-29T10:50Z"
+  },
+  {
+   "id": "n896321c2678",
+   "gara": "P8cb521dda8-42",
+   "tema": "pettorale",
+   "urgenza": "subito",
+   "titolo": "Mezza maratona di Roma, arriva il ballottaggio: il pettorale adesso si sorteggia",
+   "link": "https://www.runnersworld.com/it/news/a74810427/mezza-maratona-roma-ballottaggio-corsa-pettorale-sorteggio/",
+   "data": "2026-12-29",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1ed2a530-a2eb-44cb-a9bc-21d934ef5e86.jpg",
+   "trovato": "2026-12-29T15:50Z"
+  },
+  {
+   "id": "n07d9cd1ad1c",
+   "gara": "La92f52eec5-k19.5",
+   "tema": "pettorale",
+   "urgenza": "subito",
+   "titolo": "Mezza maratona di Roma, arriva il ballottaggio: il pettorale adesso si sorteggia",
+   "link": "https://www.runnersworld.com/it/news/a74810427/mezza-maratona-roma-ballottaggio-corsa-pettorale-sorteggio/",
+   "data": "2026-12-29",
+   "fonte": "Runner's World Italia",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1ed2a530-a2eb-44cb-a9bc-21d934ef5e86.jpg",
+   "trovato": "2026-12-29T15:50Z"
   },
   {
    "id": "nbb33cc1ec67",
