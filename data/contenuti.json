@@ -2,6 +2,256 @@
  "aggiornato": "2026-12-29",
  "contenuti": [
   {
+   "id": "88250dbfbdca",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Perché correre in zona 2 è importante anche se non stai preparando una gara",
+   "estratto": "Come alternare corsa lenta e allenamenti di velocità per migliorare la resistenza e mantenersi in forma anche senza una gara in calendario",
+   "link": "https://www.runnersworld.com/it/allenamento/a74778020/corsa-zona-2-benefici-allenamento/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fb648788-108c-496c-a215-d3a2f1c8eb06.jpeg",
+   "argomenti": [
+    "allenamento",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "76a6a66746e8",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Paglieta (CH) – Bulgarelli e Tossici vincono la 8 ore, Di Santo e Fabiani la 6",
+   "estratto": "27 dicembre – La stagione podistica è ai titoli di coda e il calendario si chiude con le gare aperte a tutti, dai più esperti agli amatori, accomunati dalla stessa passione per la…",
+   "link": "https://podisti.net/paglieta-ch-bulgarelli-e-tossici-vincono-la-8-ore-di-santo-e-fabiani-la-6/",
+   "data": "2026-12-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/6-8-Ore-di-Paglieta-27122026-2-1.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "e75447ec4152",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Padova Marathon 2027: sport, arte e bellezza in 5 gare per tutti",
+   "estratto": "Il 18 aprile torna la Padova Marathon, con la 42K, la mezza e una 10K. Un percorso tra Colli Euganei, terme e tesori UNESCO, per un evento che unisce running, turismo e cultura.",
+   "link": "https://www.runnersworld.com/it/eventi/a74808320/padova-marathon-2027-corsa-sport-arte-e-bellezza-mezza-10k/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3fc8f318-9a6b-43d0-82f5-0a3779e80eb8.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "42",
+    "21",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "279efae171ce",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Migliori scarpe da corsa 2026: lento, ripetute e gara - PODCAST",
+   "estratto": "Fine anno, è il momento di tirare le somme: quali sono state le scarpe da corsa che io e Daniele abbiamo usato di più nel 2026, e quali ci…",
+   "link": "https://www.youtube.com/watch?v=eZyYXXGfSio",
+   "data": "2026-12-29",
+   "immagine": "https://i2.ytimg.com/vi/eZyYXXGfSio/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "gara",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "028270de77f7",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Mezza maratona di Roma, arriva il ballottaggio: il pettorale adesso si sorteggia",
+   "estratto": "Il boom della corsa porta l’estrazione anche nella Capitale. Come funziona una lottery, quali grandi gare la usano già, che cosa ci guadagni e che cosa rischi",
+   "link": "https://www.runnersworld.com/it/news/a74810427/mezza-maratona-roma-ballottaggio-corsa-pettorale-sorteggio/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1ed2a530-a2eb-44cb-a9bc-21d934ef5e86.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "scarico"
+   ]
+  },
+  {
+   "id": "c8d3e6fddcfc",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Le corse di Santo Stefano 2026: risultati",
+   "estratto": "Sabato 26 dicembre, le corse di Santo Stefano hanno animato una giornata come sempre ricca di appuntamenti di grande tradizione. Le corse di Santo Stefano in Italia Vallecchia di…",
+   "link": "https://correre.it/le-corse-di-santo-stefano-2026/",
+   "data": "2026-12-29",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/santagata_bolognese_santo_stefano_2026_guidotti.jpg",
+   "argomenti": [
+    "allenamento",
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "3cccd85aa771",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le 10 corse più folli del 2026: adorabili \"pazzie\" del running",
+   "estratto": "Tra vino, gradini vestiti da Pikachu e assenza di gravità, nel 2026 il running ci ha regalato perle meravigliose. Ecco le 10 corse più assurde (e geniali)",
+   "link": "https://www.runnersworld.com/it/news/a74768856/corse-piu-folli-2026/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/d89ccd55-8bad-4d18-8dd0-04bb17d7fa1a.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "bbc93aee5646",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il mese per rimettersi in forma che comincia da dieci minuti",
+   "estratto": "La seduta giusta per ricominciare è quella che ti lascia la voglia di farne un’altra: prima si ritrovano i gesti, poi si aggiunge la fatica. In breve Una prima settimana leggera…",
+   "link": "https://runlovers.it/2026/programma-mensile-gennaio-rimettersi-forma-casa/",
+   "data": "2026-12-29",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/mese-rimettersi-forma-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "5b62c71afd2e",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I leggings foderati in pile per il periodo invernale",
+   "estratto": "Con questi pantaloni è possibile continuare ad allenarsi anche quando le temperature diventano rigide",
+   "link": "https://www.runnersworld.com/it/equipment/abbigliamento/g74696374/leggings-foderati-in-pile/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/9eb0d7aa-74df-403f-b1bd-e8ac59e5c91e.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "f91000961240",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "I buoni propositi durano di più se aggiungono invece di togliere",
+   "estratto": "Un divieto ti lascia con le mani vuote proprio quando dovresti averle occupate: un proposito scritto bene dice già che cosa farai in quel momento. In breve Un divieto va difeso…",
+   "link": "https://runlovers.it/2026/buoni-propositi-aggiungere-togliere/",
+   "data": "2026-12-29",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/buoni-propositi-aggiungere-foto.jpg?fit=1920%2C1278&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "dopo"
+   ]
+  },
+  {
+   "id": "9a190e3016de",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Ecco quanto costa questo smartwatch definitivo!",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/kVZ85nVbfQw",
+   "data": "2026-12-29",
+   "immagine": "https://i4.ytimg.com/vi/kVZ85nVbfQw/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "c8a9defdb5a5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dopo l'annullamento del record di Kiplimo, arriva la regola anti-scia",
+   "estratto": "A quasi due anni dal controverso 56'52\" di Jakob Kiplimo, World Athletics mette nero su bianco la distanza minima per auto e moto nelle corse su strada",
+   "link": "https://www.runnersworld.com/it/news/a74802661/world-athletics-regola-anti-scia-kiplimo/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/a4d7bb97-4e13-4db8-b346-a29de3eb1d92.jpeg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0fc6b95fcd49",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Dieci chilometri, la graduatoria delle prime 1000 italiane del 2026 con i tempi migliori",
+   "estratto": "La graduatoria Fidal Assoluti del 2026 sui 10 chilometri: ecco le 1000 italiane più veloci dell'anno con relative prestazioni",
+   "link": "https://www.runnersworld.com/it/news/a74798268/dieci-chilometri-graduatoria-italiane-2026/",
+   "data": "2026-12-29",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7f65d8fc-c3df-4aa8-a312-2b5663d95a9a.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "3fb6db6ec3d3",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Calze e abbigliamento a compressione: fanno davvero correre più veloce?",
+   "estratto": "Calze e abbigliamento a compressione: fanno davvero correre più veloce? SOMMARIO Calze alte, gambali e pantaloncini compressivi sono ormai familiari sulle linee di partenza. Ma la…",
+   "link": "https://podisti.net/calze-e-abbigliamento-a-compressione-fanno-davvero-correre-piu-veloce/",
+   "data": "2026-12-29",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Infografica-sulle-calze-a-compressione.jpg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
    "id": "34796c688ac3",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -118,6 +368,20 @@
    "distanze": [
     "42"
    ],
+   "fasi": []
+  },
+  {
+   "id": "f7e396da7b09",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Mappe offline e schermo pazzesco sotto il sole",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/HulC1vRkitA",
+   "data": "2026-12-28",
+   "immagine": "https://i1.ytimg.com/vi/HulC1vRkitA/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
    "fasi": []
   },
   {
