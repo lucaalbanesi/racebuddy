@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T03:50Z",
+ "aggiornato": "2026-12-29T04:50Z",
  "novita": [
   {
    "id": "nbb33cc1ec67",
@@ -14,6 +14,20 @@
    "tipo": "articolo",
    "immagine": "https://hips.hearstapps.com/hmg-prod/images/9efc435c-7a40-488c-8e0d-82efc741bdc2.jpg",
    "trovato": "2026-12-28T15:50Z"
+  },
+  {
+   "id": "n0788d695f9c",
+   "gara": "P8cb521dda8-42",
+   "tema": "pacer",
+   "urgenza": "mattino",
+   "titolo": "Pacer privati alla maratona di Roma",
+   "link": "https://podisti.net/pacer-privati-alla-maratona-di-roma/",
+   "data": "2026-12-28",
+   "fonte": "Podisti.net",
+   "ufficiale": false,
+   "tipo": "articolo",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Racephoto-Reggio-Emilia.jpg",
+   "trovato": "2026-12-29T04:50Z"
   },
   {
    "id": "nea446ddd11d",
