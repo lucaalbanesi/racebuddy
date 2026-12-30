@@ -2,6 +2,256 @@
  "aggiornato": "2026-12-30",
  "contenuti": [
   {
+   "id": "ba4104eacbeb",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Topo Specter 3: la sorpresa del 2026",
+   "estratto": "Topo Specter 3: la sorpresa del 2026. Intersuola tutta reattiva, geometria aggressiva e niente piastra in carbonio. Ci si fanno anche i…",
+   "link": "https://www.youtube.com/shorts/Ou_HBloxh_Q",
+   "data": "2026-12-30",
+   "immagine": "https://i4.ytimg.com/vi/Ou_HBloxh_Q/hqdefault.jpg",
+   "argomenti": [
+    "scarpe",
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "d4da6289f010",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "San Silvestro e Capodanno di corsa in Italia e nel mondo",
+   "estratto": "Fra giovedì 31 dicembre e venerdì primo gennaio le strade di tutto il mondo si riempiranno di runner per le tradizionali corse di San Silvestro e Capodanno . Non è certo una…",
+   "link": "https://correre.it/corse-di-san-silvestro-2026/",
+   "data": "2026-12-30",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/bo_classic_2025.jpg",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [
+    "10"
+   ],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "ed5d5b192050",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Running coach, le responsabilità di chi allena sul web",
+   "estratto": "Qualifiche, programmi di allenamento e tariffe. Cosa verificare prima di affidarsi a un running coach online e quali sono le sue responsabilità professionali",
+   "link": "https://www.runnersworld.com/it/news/a74791487/running-coach-responsabilita-web/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/02a94f02-1a1e-42a4-94f1-bbb2530591f8.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "50037a4f2440",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Pancia gonfia dopo il cenone: meglio lo yoga del divano",
+   "estratto": "Una bottiglia d’acqua frizzante appoggiata su un fianco tiene ferme le bolle finché non la inclini: con l’aria nella pancia succede qualcosa di simile, e a inclinarla sei tu. In…",
+   "link": "https://runlovers.it/2026/yoga-pancia-gonfia-cenoni/",
+   "data": "2026-12-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/rimedi-pancia-gonfia-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0448782b4a9e",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Lenticchie di Capodanno: perché mangiarle tutto l’anno",
+   "estratto": "La pancia impara: un piatto di lenticchie ogni tanto è una sorpresa, un piatto frequente diventa un pasto qualunque, che sazia e non si fa notare. In breve La fibra delle…",
+   "link": "https://runlovers.it/2026/lenticchie-capodanno-tutto-anno-longevita/",
+   "data": "2026-12-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/benefici-lenticchie-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "alimentazione",
+    "gara"
+   ],
+   "distanze": [
+    "21"
+   ],
+   "fasi": [
+    "costruzione",
+    "scarico"
+   ]
+  },
+  {
+   "id": "11bd5c09e2f3",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "La lunga tradizione delle corse di San Silvestro e Capodanno",
+   "estratto": "Dalla Scozia alla Cornovaglia, da Madrid a San Paolo, passando per Bolzano e Roma: San Silvestro e Capodanno hanno un calendario podistico tutto loro. 30 dicembre – C’è chi saluta…",
+   "link": "https://podisti.net/la-lunga-tradizione-delle-corse-di-san-silvestro-e-capodanno/",
+   "data": "2026-12-30",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/file_00000000e79c9210b02351f9e3cb0954.png",
+   "argomenti": [
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "scarico"
+   ]
+  },
+  {
+   "id": "64ee9f6d26a7",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "I 9 momenti che hanno reso leggendario il 2026 dell’atletica italiana",
+   "estratto": "Record abbattuti dopo mezzo secolo, ritorni impossibili e trionfi al fotofinish: viaggio nell’età dell’oro dell’atletica azzurra",
+   "link": "https://www.runnersworld.com/it/news/a74815198/momenti-atletica-italiana-2026/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/fa43caf0-69e0-4c26-a980-4499635f0b21.jpeg",
+   "argomenti": [
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "6d2243280cb9",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "GPS e display assurdi: il test estremo a Bangkok",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/vRWgyPRYl1I",
+   "data": "2026-12-30",
+   "immagine": "https://i3.ytimg.com/vi/vRWgyPRYl1I/hqdefault.jpg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "55b1f8e1c273",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cosa succede al tuo cuore quando corri e come cambia con l’allenamento",
+   "estratto": "Dall’aumento dei battiti agli adattamenti del muscolo cardiaco, ecco come reagisce il cuore durante la corsa e quali benefici offre allenarsi con regolarità",
+   "link": "https://www.runnersworld.com/it/allenamento/a74791558/cosa-succede-cuore-quando-corri/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4388e046-cff8-4385-9e71-768bc4e29490.jpg",
+   "argomenti": [
+    "allenamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9c17ff314b42",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cortina Dobbiaco Run, nuova partenza per la 30 km delle Dolomiti",
+   "estratto": "La Cortina Dobbiaco Run passa a FollowYourPassion. La 30 km delle Dolomiti si correrà il 30 maggio 2027, con iscrizioni già aperte",
+   "link": "https://www.runnersworld.com/it/eventi/a74810607/cortina-dobbiaco-run-corsa-dolomiti-running-gara/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4f4f18a0-e883-4e46-b467-b9095f4c5b1f.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
+   "id": "ae5347c84e7b",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cinque chilometri, la graduatoria dei primi 1000 italiani nel 2026 con i tempi migliori",
+   "estratto": "Ci sei anche tu nella graduatoria Fidal Assoluti del 2026 sui 5km? Scopri i 1000 italiani più veloci dell'anno e le loro prestazioni",
+   "link": "https://www.runnersworld.com/it/news/a74808388/cinque-chilometri-graduatoria-italiani-2026/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/127427ff-6914-47a7-ac95-ecb2ca6fdb56.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "91646508f148",
+   "tipo": "articolo",
+   "fonte": "Correre",
+   "fonteId": "correre",
+   "titolo": "Campionati italiani 2027: sedi e date",
+   "estratto": "Campionati italiani “Assoluti” su pista a Grosseto (31 luglio-primo agosto, con anche il Challenge assoluto nella stessa sede, il 30 e 31 luglio), Finale Scudetto a Bressanone…",
+   "link": "https://correre.it/campionati-italiani-2027/",
+   "data": "2026-12-30",
+   "immagine": "https://correre.it/wp-content/uploads/2026/12/campionati_italiani_2027_sedi_date_cover.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42",
+    "21",
+    "10"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "72442e36d5d5",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Allenamento total body per runner: circuito AMRAP da 15 minuti",
+   "estratto": "Un circuito a corpo libero per allenare forza e resistenza e imparare a gestire le energie. Tre blocchi da 5 minuti con 2 minuti di recupero tra le serie. Da provare!",
+   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74804845/allenamento-total-body-runner-circuito-amrap/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/vidthumb/bca18ff6-5608-4919-a8f7-f9f493894aae/2dd5d1d9-e4c8-4324-a7b1-653287d3141f.png",
+   "argomenti": [
+    "allenamento",
+    "forza",
+    "recupero"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "dopo"
+   ]
+  },
+  {
+   "id": "466211da2596",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Provo il nuovo Kospet Tank T5 nel caos di Bangkok!",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/jFvG32-EoFk",
+   "data": "2026-12-29",
+   "immagine": "https://i3.ytimg.com/vi/jFvG32-EoFk/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "183e8370a255",
    "tipo": "articolo",
    "fonte": "Podisti.net",
