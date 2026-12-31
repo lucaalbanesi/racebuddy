@@ -1,6 +1,216 @@
 {
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "contenuti": [
+  {
+   "id": "5b2c99b5748f",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Tapis roulant o corsa all’aperto: differenze e allenamento",
+   "estratto": "Tapis roulant o corsa all’aperto: ci si allena davvero allo stesso modo? SOMMARIO Quando fuori piove, fa freddo o il terreno è scivoloso, il tapis roulant consente di non…",
+   "link": "https://podisti.net/tapis-roulant-o-corsa-allaperto-differenze-e-allenamento/",
+   "data": "2026-12-31",
+   "immagine": "https://podisti.net/wp-content/uploads/2026/12/Tapis-roulant-o-corsa-allaperto_-1.jpg",
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "44a53d48d800",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "MEGABLAST, c'è altro da dire?",
+   "estratto": "MEGABLAST, c'è altro da dire? La mia scarpa preferita del 2025, e nel 2026 è ancora una delle migliori sul mercato: davvero completa e…",
+   "link": "https://www.youtube.com/shorts/E1irrKhCBKg",
+   "data": "2026-12-31",
+   "immagine": "https://i2.ytimg.com/vi/E1irrKhCBKg/hqdefault.jpg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "d2fcf86a0b8d",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "La corsa di Capodanno è più bella se vai piano",
+   "estratto": "Dopo una notte corta il ritmo è un peso in più: se lo lasci a casa, ti resta una città intera da guardare senza fretta. In breve Una notte corta abbassa la resistenza, e il ritmo…",
+   "link": "https://runlovers.it/2026/correre-capodanno-dormito-poco/",
+   "data": "2026-12-31",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/corsa-capodanno-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "allenamento",
+    "recupero",
+    "mente",
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "gara",
+    "dopo"
+   ]
+  },
+  {
+   "id": "cc3026ce83e8",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "In corsa nel centro di Bangkok per testare il T5!",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/mDK2dVPE1a4",
+   "data": "2026-12-31",
+   "immagine": "https://i2.ytimg.com/vi/mDK2dVPE1a4/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "63fbe36e7a67",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Il 2026 dei record nell'atletica: la maratona sotto le 2 ore, Duplantis e l'exploit azzurro",
+   "estratto": "Da Sawe a Kejelcha, da Kerr ad Assefa: la rassegna dei 22 primati che hanno riscritto l’atletica leggera nell’anno senza Mondiali e Olimpiadi",
+   "link": "https://www.runnersworld.com/it/news/a74732098/record-mondiali-atletica-2026/",
+   "data": "2026-12-31",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7c73de92-de0e-4ee5-9112-638bee8bee54.jpeg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": []
+  },
+  {
+   "id": "5ba067db5100",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Correre sotto zero, quando il freddo diventa pericoloso e come allenarsi in sicurezza",
+   "estratto": "Fino a quale temperatura si può correre in inverno? Gli effetti del freddo sui polmoni e gli accorgimenti per allenarsi anche con il gelo",
+   "link": "https://www.runnersworld.com/it/allenamento/indoor/a74795711/correre-sotto-zero-freddo-allenarsi/",
+   "data": "2026-12-31",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/06f32186-5f3f-419d-9d64-5234f4fa5e39.jpeg",
+   "argomenti": [
+    "abbigliamento"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "a0691bb037c1",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cinque chilometri, la graduatoria delle prime 1000 italiane nel 2026 con i tempi migliori",
+   "estratto": "Nomi e tempi delle 1000 italiane più veloci sui 5km osservando la graduatoria Fidal Assoluti del 2026",
+   "link": "https://www.runnersworld.com/it/news/a74808463/cinque-chilometri-graduatoria-italiane-2026/",
+   "data": "2026-12-31",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/93f581d9-560b-4eee-b4df-75351fe71535.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "2924c1ae835e",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "CORSA KAMIKAZE NEL BUIO TOTALE! 😱 QUALCOSA MI INSEGUIVA NEL BOSCO | Lago di Bohinj, Slovenia",
+   "estratto": "#TrailRunning #Bohinj #Slovenia Lago di Bohinj, Slovenia. Buio pesto, una torcia in mano e un sentiero mai visto prima. Doveva essere una…",
+   "link": "https://www.youtube.com/watch?v=3aqywH8Q2ag",
+   "data": "2026-12-31",
+   "immagine": "https://i4.ytimg.com/vi/3aqywH8Q2ag/hqdefault.jpg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "gara"
+   ]
+  },
+  {
+   "id": "873ee86d3c88",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "BOclassic 2026, immensa Nadia Battocletti. Crippa danneggiato da una caduta, in luce Francesco Guerra",
+   "estratto": "La campionessa trentina conquista per la quarta volta consecutiva la corsa di San Silvestro di Bolzano. Nella gara maschile successo dell’etiope Kerenso Degefa, con Francesco…",
+   "link": "https://www.runnersworld.com/it/news/a74823128/boclassic-2026-corsa-gara-battocletti-crippa-bolzano/",
+   "data": "2026-12-31",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/94ece358-25ac-45d4-91ff-4e01dc68fdbb.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "0295dacbd500",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "6 regole sottovalutate che ti aiutano a migliorare nella corsa",
+   "estratto": "Running coach indicano le cose più importanti che i loro atleti devono fare",
+   "link": "https://www.runnersworld.com/it/allenamento/a74808300/regole-sottovalutate-migliorare-corsa/",
+   "data": "2026-12-31",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/1ecb355b-c463-4ca0-b71c-b5d8ee27289e.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "336a6864c9b8",
+   "tipo": "video",
+   "fonte": "Andrea Vignone",
+   "fonteId": "yt_crazyvigno",
+   "titolo": "**23 ORE DI ENDURO: IL TEAR OFF KIT FUNZIONA DAVVERO?! 😱 Test MARCHALD FILTERS**",
+   "estratto": "Quanto dura davvero il **TEAR OFF KIT di MARCHALD FILTERS**? Dopo ben **23 ORE DI UTILIZZO** è arrivato il momento di mostrarvi il…",
+   "link": "https://www.youtube.com/watch?v=lfnvsTu8Vrg",
+   "data": "2026-12-31",
+   "immagine": "https://i1.ytimg.com/vi/lfnvsTu8Vrg/hqdefault.jpg",
+   "argomenti": [
+    "allenamento",
+    "racconti"
+   ],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "273103ad3781",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Valle d'Aosta pronta a candidarsi per ospitare i mondiali trail 2029",
+   "estratto": "Regione Valle d'Aosta ha contattato World Athletics per sondare il terreno in vista di una possibile candidatura per la rassegna iridata nel 2029",
+   "link": "https://www.runnersworld.com/it/news/a74817143/valle-aosta-mondiali-trail-2029/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/642b8812-0065-4329-b2d7-2ef3441044d3.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
   {
    "id": "ba4104eacbeb",
    "tipo": "video",
@@ -115,6 +325,20 @@
    ]
   },
   {
+   "id": "99ca6b65fddb",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Il miglior smartwatch economico per lo sport?",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/nPTnH9mSm1k",
+   "data": "2026-12-30",
+   "immagine": "https://i3.ytimg.com/vi/nPTnH9mSm1k/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "64ee9f6d26a7",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -181,6 +405,20 @@
    ]
   },
   {
+   "id": "61160bc291b6",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come aumentare la massa muscolare con la tua camminata quotidiana",
+   "estratto": "I passi che compi ogni giorno restano un supereroe del fitness poco celebrato.",
+   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74801174/aumentare-massa-muscolare-camminata/",
+   "data": "2026-12-30",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/7eb9153d-9f66-4971-b6a8-8df48b98c8fa.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "ae5347c84e7b",
    "tipo": "articolo",
    "fonte": "Runner's World Italia",
@@ -236,6 +474,22 @@
     "costruzione",
     "dopo"
    ]
+  },
+  {
+   "id": "6759d491b63c",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Al concerto di Capodanno il pubblico non riesce a stare fermo",
+   "estratto": "Il direttore si gira Ogni primo gennaio, all’ora di pranzo, sono sul divano con i piedi sul tavolino. In cucina qualcuno scalda gli avanzi della sera prima. Sullo schermo c’è la…",
+   "link": "https://runlovers.it/2026/concerto-capodanno-vienna-pubblico-fermo/",
+   "data": "2026-12-30",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/concerto-capodanno-foto.jpg?fit=1920%2C1281&quality=75&ssl=1",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "466211da2596",
@@ -18833,185 +19087,6 @@
    "argomenti": [
     "gara"
    ],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "05d6151daaa1",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Yoga o pilates: qual è il cross-training migliore per i runner",
-   "estratto": "Entrambi possono migliorare mobilità, stabilità e recupero, ma lavorano in modo diverso. Tre esperti spiegano quale può essere più utile per chi corre",
-   "link": "https://www.runnersworld.com/it/salute/benessere-sport/a74251851/yoga-pilates-runner-cross-training/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/b4c6264d-d393-4b82-bb44-5f9913e57f90.jpeg",
-   "argomenti": [
-    "forza",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "09f5278b2cf7",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Un mese con gli elastici per allenare tutto il corpo",
-   "estratto": "Quattro settimane di allenamento per tutto il corpo con un elastico e una porta di casa, a partire da lunedì 2 novembre. Sette esercizi per gambe, schiena, petto e addome…",
-   "link": "https://runlovers.it/2026/programma-mensile-elastici-corpo-intero/",
-   "data": "2026-10-31",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/esercizi-elastico-foto.jpg?fit=1920%2C1281&quality=75&ssl=1",
-   "argomenti": [
-    "allenamento",
-    "forza"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione"
-   ]
-  },
-  {
-   "id": "ecbbb0a0aacc",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Roberto Di Sante e il mal di New York",
-   "estratto": "Il celebre scrittore di \" Corri. Dall'Inferno a Central Park \", quest'anno non sarà al via della maratona di New York. Con il suo stile, ci racconta il mal di New York",
-   "link": "https://www.runnersworld.com/it/news/a74302119/roberto-di-sante-corsa-mal-new-york-maratona/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/dsc00016-6924401eb3e80.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "df6b495d25df",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Pilates e corsa: Tiziana Nardulli è \"Coach del mese\" di novembre di Runner's World",
-   "estratto": "Quanto Pilates serve a un runner? Tiziana Nardulli, insegnante di Pilates e runner, propone quattro circuiti per costruire un corpo più forte, equilibrato e consapevole",
-   "link": "https://www.runnersworld.com/it/allenamento/coach-del-mese-allenamenti/a74296566/pilates-corsa-coach-del-mese-runnersworld/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/50d0d3e9-36c8-4aab-9b9d-2a7c2c273f46.png",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "d9a2c808ddd3",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Pensa come Claude Shannon: 6 strategie per risolvere problemi nel trail",
-   "estratto": "Nel 1952 il padre della teoria dell'informazione (e a cui l'AI Claude deve il proprio nome) spiegò ai colleghi come risolvere problemi. Le sue strategie funzionano anche sui…",
-   "link": "https://www.runnersworld.com/it/trail/allenamento-preparazione/a74280601/claude-shannon-strategie-problemi-trail/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4bc9b739-f69d-4cda-a53f-e423a8090d6d.jpg",
-   "argomenti": [],
-   "distanze": [],
-   "fasi": []
-  },
-  {
-   "id": "fb586cc473a3",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Maratona: 5 lezioni che molti runner scoprono troppo tardi",
-   "estratto": "Partire troppo forte, sprecare energie tra la folla o sottovalutare il dopo gara: tre coach spiegano come prepararsi agli imprevisti della maratona",
-   "link": "https://www.runnersworld.com/it/allenamento/maratona/a74244524/maratona-errori-giorno-gara-consigli-runner/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/43d9bcb5-2131-4137-8a62-3f2e28e22f42.jpeg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "d0fb4b418032",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Linus torna a correre la maratona di New York dopo 15 anni e sogna la decima medaglia",
-   "estratto": "L'amore di Linus per la maratona di New York è una storia che attraversa un quarto di secolo. Il conduttore radiofonico torna a correrla. Questa volta con un obiettivo speciale…",
-   "link": "https://www.runnersworld.com/it/news/a74301672/linus-correre-maratona-new-york-medaglia/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/891d4e86-d311-4bc0-9840-a19691a1e048.jpeg",
-   "argomenti": [
-    "gara",
-    "racconti"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": [
-    "si_parte"
-   ]
-  },
-  {
-   "id": "f5dc67258db3",
-   "tipo": "articolo",
-   "fonte": "Runner's World Italia",
-   "fonteId": "runnersworld",
-   "titolo": "Le gare più belle da correre in Italia a novembre",
-   "estratto": "Novembre, il mese delle grandi maratone ma non solo: il calendario gare non è mai stato così ricco e variegato",
-   "link": "https://www.runnersworld.com/it/eventi/gare/a74257471/gare-piu-belle-correre-italia-novembre-2026/",
-   "data": "2026-10-31",
-   "immagine": "https://hips.hearstapps.com/hmg-prod/images/e2439c0a-ea44-4f49-905d-02563ad15360.jpg",
-   "argomenti": [
-    "gara"
-   ],
-   "distanze": [
-    "42"
-   ],
-   "fasi": []
-  },
-  {
-   "id": "e4f9034eb4ce",
-   "tipo": "articolo",
-   "fonte": "Runlovers",
-   "fonteId": "runlovers",
-   "titolo": "Le arti marziali come cross training per equilibrio e controllo",
-   "estratto": "Le arti marziali riprogrammano la tua stabilità articolare e ti insegnano l’ingegneria del movimento controllato. Le arti marziali offrono un lavoro profondo su equilibrio e…",
-   "link": "https://runlovers.it/2026/arti-marziali-cross-training-equilibrio-controllo/",
-   "data": "2026-10-31",
-   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/10/08-20261030-1235-Arti-Marziali-W-Unsplash-Nguyen-Hung.jpeg?fit=1920%2C1280&quality=75&ssl=1",
-   "argomenti": [
-    "forza",
-    "recupero"
-   ],
-   "distanze": [],
-   "fasi": [
-    "si_parte",
-    "costruzione",
-    "dopo"
-   ]
-  },
-  {
-   "id": "fd61011cc5a6",
-   "tipo": "articolo",
-   "fonte": "Podisti.net",
-   "fonteId": "podistinet",
-   "titolo": "Cardana di Besozzo (VA) – Cardana di Besozzo Cross dei 2 Pini 22^ edizione",
-   "estratto": "",
-   "link": "https://podisti.net/cardana-di-besozzo-va-cardana-di-besozzo-cross-dei-2-pini-22-edizione/",
-   "data": "2026-10-31",
-   "immagine": "https://podisti.net/wp-content/uploads/2026/10/DSC_4542.jpg",
-   "argomenti": [],
    "distanze": [],
    "fasi": []
   }
