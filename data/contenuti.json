@@ -2,6 +2,224 @@
  "aggiornato": "2027-01-01",
  "contenuti": [
   {
+   "id": "56c097a3eb06",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Skechers Aero Elite, la recensione della prima scarpa in carbonio del marchio",
+   "estratto": "Skechers fa il suo debutto nel segmento delle super shoes con un modello altamente prestativo, leggero e rivoluzionario per chi vuole correre davvero velocemente",
+   "link": "https://www.runnersworld.com/it/scarpe/scarpe-running/a74717183/skechers-aero-elite-scarpe-corsa-recensione-carbonio/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/3c81d477-2326-4206-bb89-02116fcc7635.jpg",
+   "argomenti": [
+    "scarpe"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco"
+   ]
+  },
+  {
+   "id": "6e52c6815d87",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Le gare italiane da non perdere nel 2027: dove ci porterà la corsa nei prossimi mesi",
+   "estratto": "Dodici proposte che renderanno le tue corse indimenticabili, qualsiasi obiettivo tu abbia: dal record personale alle sfide più insolite",
+   "link": "https://www.runnersworld.com/it/eventi/gare/a74793325/gare-corsa-italia-2027/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/45d3cccd-7e12-41a4-8302-acedfb039e4c.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "51029111db49",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "L'oroscopo del runner di gennaio 2027: nuovo anno, nuove sfide, stessa voglia di correre",
+   "estratto": "Si riparte da buoni propositi, gare da scegliere e nuove routine da costruire: ecco come affrontare gennaio tra allenamento, recupero, alimentazione e voglia di correre.",
+   "link": "https://www.runnersworld.com/it/news/a74804047/oroscopo-runner-gennaio-2027/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/ae3c8601-cfdd-4b59-b08b-649538b96958.jpeg",
+   "argomenti": [
+    "alimentazione",
+    "allenamento",
+    "recupero",
+    "gara"
+   ],
+   "distanze": [],
+   "fasi": [
+    "costruzione",
+    "scarico",
+    "dopo"
+   ]
+  },
+  {
+   "id": "7cfe99ec4296",
+   "tipo": "articolo",
+   "fonte": "Runlovers",
+   "fonteId": "runlovers",
+   "titolo": "Il primo gennaio abbiamo le stesse gambe di ieri",
+   "estratto": "Carta rossa sull’asfalto La carta comincia subito fuori dal portone. È rossa, bruciata ai bordi, ammucchiata dove qualcuno si è chinato con l’accendino e poi sparsa per metri…",
+   "link": "https://runlovers.it/2027/stesse-gambe-ieri-primo-gennaio/",
+   "data": "2027-01-01",
+   "immagine": "https://i0.wp.com/runlovers.it/wp-content/uploads/2026/12/corsa-capodanno-2-foto.jpg?fit=1920%2C1280&quality=75&ssl=1",
+   "argomenti": [
+    "scarpe",
+    "allenamento",
+    "mente"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione",
+    "picco",
+    "scarico",
+    "gara"
+   ]
+  },
+  {
+   "id": "3cf0e159bb11",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Corsa epica tra i grattacieli e parchi di Bangkok",
+   "estratto": "",
+   "link": "https://www.youtube.com/shorts/prO7SRlQRbc",
+   "data": "2027-01-01",
+   "immagine": "https://i1.ytimg.com/vi/prO7SRlQRbc/hqdefault.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "cba31432fcfa",
+   "tipo": "video",
+   "fonte": "Personal Running Coach",
+   "fonteId": "yt_personalrunningcoach",
+   "titolo": "Con l'età si perde soprattutto la forza",
+   "estratto": "Qual è la capacità che si perde davvero con l'età? La forza. Un 60enne allenato batte un ventenne da divano, e la forza va di pari passo…",
+   "link": "https://www.youtube.com/shorts/E-4Uga_cycw",
+   "data": "2027-01-01",
+   "immagine": "https://i2.ytimg.com/vi/E-4Uga_cycw/hqdefault.jpg",
+   "argomenti": [
+    "forza"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "56519378d774",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Come iniziare a correre a 70 anni: consigli pratici per principianti",
+   "estratto": "Se stai pensando di muovere i primi passi nel mondo della corsa, o se hai intenzione di ricominciare dopo una lunga pausa, ecco la nostra guida su dove partire",
+   "link": "https://www.runnersworld.com/it/allenamento/corsa-principianti/a74801168/iniziare-correre-70-anni/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/4e522005-3576-4635-99ff-ed69257f75d8.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": [
+    "si_parte"
+   ]
+  },
+  {
+   "id": "8be151638216",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Cinque buone abitudini per correre meglio nel 2027: la scienza della continuità",
+   "estratto": "È arrivato il 2027, dai un impulso alla tua corsa con queste 5 buone abitudini che ti aiuteranno davvero",
+   "link": "https://www.runnersworld.com/it/allenamento/a74675337/cinque-abitudini-correre-meglio/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/c9847f43-e918-4292-9079-2054f5f01c0b.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "a1115008e24f",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Cadono tutti i record alla 7 Km di San Silvestro a Calderara di Reno",
+   "estratto": "Luis Matteo Ricciardi e Michela Guidotti firmano i nuovi primati del percorso nella 5ª edizione della manifestazione organizzata dalla Podistica Lippo Calderara. In gara anche le…",
+   "link": "https://podisti.net/cadono-tutti-i-record-alla-7-km-di-san-silvestro-a-calderara-di-reno/",
+   "data": "2027-01-01",
+   "immagine": "https://podisti.net/wp-content/uploads/2027/01/VincitoriSanSilvestroACalderaraDiReno2026FotoOrganizzatori.jpg",
+   "argomenti": [
+    "gara",
+    "notizie"
+   ],
+   "distanze": [
+    "42"
+   ],
+   "fasi": [
+    "gara"
+   ]
+  },
+  {
+   "id": "7b72f69cc6fa",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "Buon 2027: che sia un anno di corsa, sorrisi e fair play",
+   "estratto": "Nel 2026 abbiamo raccontato atleti capaci di andare oltre il risultato. Ma nel mondo della corsa, dove tutto si misura al secondo, sappiamo ancora riconoscere ciò che non entra in…",
+   "link": "https://podisti.net/buon-2027-che-sia-un-anno-di-corsa-sorrisi-e-fair-play/",
+   "data": "2027-01-01",
+   "immagine": "https://podisti.net/wp-content/uploads/2027/01/I-vincitori-del-Fair-Play-Award.jpg",
+   "argomenti": [
+    "forza",
+    "notizie"
+   ],
+   "distanze": [],
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
+  },
+  {
+   "id": "9a73b359563c",
+   "tipo": "articolo",
+   "fonte": "Runner's World Italia",
+   "fonteId": "runnersworld",
+   "titolo": "Atletica, running e trail, tutti gli appuntamenti del 2027: il calendario completo",
+   "estratto": "Dal cross ai Mondiali di Pechino, passando per gli Europei indoor e le grandi novità delle Majors: tutte le date da segnare in agenda per chi corre",
+   "link": "https://www.runnersworld.com/it/news/a74808591/calendario-atletica-running-2027/",
+   "data": "2027-01-01",
+   "immagine": "https://hips.hearstapps.com/hmg-prod/images/457ec624-b9db-4b74-a1ff-d6bce3846e44.jpeg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
+   "id": "58e09aef6ff5",
+   "tipo": "articolo",
+   "fonte": "Podisti.net",
+   "fonteId": "podistinet",
+   "titolo": "A Milano il Capodanno si festeggia correndo il KiloMetrObliquO",
+   "estratto": "Giunto alla sua edizione numero 16, alle ore 11 di stamattina 1 Gennaio è scattato il primo partecipante del KiloMetrObliquO, una non competitiva organizzata dal Road Runners Club…",
+   "link": "https://podisti.net/a-milano-il-capodanno-si-festeggia-correndo-il-kilometrobliquo/",
+   "data": "2027-01-01",
+   "immagine": "https://podisti.net/wp-content/uploads/2027/01/Kilometrobliquo2027-gruppo-allarrivo-foto-lorenzo-ravelli.jpg",
+   "argomenti": [],
+   "distanze": [],
+   "fasi": []
+  },
+  {
    "id": "5b2c99b5748f",
    "tipo": "articolo",
    "fonte": "Podisti.net",
@@ -20,6 +238,22 @@
     "si_parte",
     "costruzione"
    ]
+  },
+  {
+   "id": "27e697f28c84",
+   "tipo": "video",
+   "fonte": "ricsvlog",
+   "fonteId": "yt_ricsvlog",
+   "titolo": "Smartwatch indistruttibile con torcia integrata!",
+   "estratto": "Cerchi uno smartwatch indistruttibile capace di resistere a ogni avventura? In questo video scopriamo un wearable ultra-resistente dotato…",
+   "link": "https://www.youtube.com/shorts/c6jpmM4Byq8",
+   "data": "2026-12-31",
+   "immagine": "https://i4.ytimg.com/vi/c6jpmM4Byq8/hqdefault.jpg",
+   "argomenti": [
+    "tecnologia"
+   ],
+   "distanze": [],
+   "fasi": []
   },
   {
    "id": "44a53d48d800",
@@ -566,11 +800,14 @@
    "fonte": "ricsvlog",
    "fonteId": "yt_ricsvlog",
    "titolo": "Provo il nuovo Kospet Tank T5 nel caos di Bangkok!",
-   "estratto": "",
+   "estratto": "Ho testato il nuovo Kospet Tank T5 nel cuore pulsante e caotico di Bangkok! In questo video, metto alla prova la resistenza, le…",
    "link": "https://www.youtube.com/shorts/jFvG32-EoFk",
    "data": "2026-12-29",
    "immagine": "https://i3.ytimg.com/vi/jFvG32-EoFk/hqdefault.jpg",
-   "argomenti": [],
+   "argomenti": [
+    "allenamento",
+    "abbigliamento"
+   ],
    "distanze": [],
    "fasi": []
   },
@@ -808,13 +1045,18 @@
    "fonte": "ricsvlog",
    "fonteId": "yt_ricsvlog",
    "titolo": "Ecco quanto costa questo smartwatch definitivo!",
-   "estratto": "",
+   "estratto": "È finalmente arrivato il momento di scoprire il prezzo dello smartwatch definitivo! In questo video analizziamo nel dettaglio tutte le…",
    "link": "https://www.youtube.com/shorts/kVZ85nVbfQw",
    "data": "2026-12-29",
    "immagine": "https://i4.ytimg.com/vi/kVZ85nVbfQw/hqdefault.jpg",
-   "argomenti": [],
+   "argomenti": [
+    "forza"
+   ],
    "distanze": [],
-   "fasi": []
+   "fasi": [
+    "si_parte",
+    "costruzione"
+   ]
   },
   {
    "id": "c8a9defdb5a5",
