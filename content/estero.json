@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01",
+  "aggiornato": "2027-01-01",
   "nota": "Gare estere curate: Abbott World Marathon Majors, SuperHalfs, European Marathon Classics e grandi gare europee (circa 15.000 arrivati o più). Aggiornato ogni mese dal workflow \"Gare estere\" (docs/gare-estere.md).",
   "circuiti": {
     "major": {
@@ -65,22 +65,6 @@
   },
   "gare": [
     {
-      "id": "E-valencia-42-2026",
-      "nome": "Maratón Valencia Trinidad Alfonso Zurich",
-      "luogo": "Valencia",
-      "paese": "Spagna",
-      "data": "2026-12-06",
-      "distanza": "42",
-      "circuiti": [
-        "grandi"
-      ],
-      "sito": "https://www.valenciaciudaddelrunning.com/maraton/",
-      "iscrizione": "ballottaggio",
-      "notaIscrizione": "Pettorali assegnati con sorteggio; iscrizioni chiuse, resta la lista d'attesa.",
-      "racconto": "Si parte dalla Plaça de la Marató per un percorso pianeggiante pensato per correre veloci, tra il Cabanyal e il centro storico, con il pubblico lungo le strade dall'inizio alla fine. L'arrivo è alla Città delle Arti e delle Scienze, su una passerella blu che galleggia sull'acqua.",
-      "verificato": "2026-12-01"
-    },
-    {
       "id": "E-barcellona-mezza-21-2027",
       "nome": "Hyundai Mitja Marató Barcelona by Brooks",
       "luogo": "Barcellona",
@@ -127,6 +111,22 @@
       "notaIscrizione": "Pettorali assegnati con un sorteggio gratuito (dal 23 aprile al 19 maggio 2026, esito a giugno); restano agenzie di viaggio e charity partner ufficiali.",
       "racconto": "Si parte a metà del ponte 25 de Abril, sopra il Tago, dove il pubblico non può salire: ci si arriva in treno e il ponte è tutto dei runner. L'arrivo è davanti al Monastero dos Jerónimos, nel cuore di Lisbona.",
       "verificato": "2026-12-01"
+    },
+    {
+      "id": "E-parigi-mezza-21-2027",
+      "nome": "HOKA Semi de Paris",
+      "luogo": "Parigi",
+      "paese": "Francia",
+      "data": "2027-03-07",
+      "distanza": "21",
+      "circuiti": [
+        "grandi"
+      ],
+      "sito": "https://www.hokasemimarathondeparis.com/",
+      "iscrizione": "ballottaggio",
+      "notaIscrizione": "Pettorali assegnati con un sorteggio, ora chiuso; resta la piattaforma ufficiale di riassegnazione dei pettorali «Seconde chance», oltre a pettorali solidali, offerte aziendali e charity internazionali.",
+      "racconto": "Si parte dal Pont Alexandre-III, davanti agli Invalides, e si corre tutta sulla riva destra: i lungosenna con il Louvre e l'Hôtel de Ville, la Bastiglia, République, Belleville e il Canal Saint-Martin. Poi i Grands Boulevards con l'Opéra e la Madeleine, fino alla salita verso l'Étoile e all'arrivo all'Arco di Trionfo.",
+      "verificato": "2027-01-01"
     },
     {
       "id": "E-tokyo-42-2027",
@@ -482,6 +482,22 @@
       "verificato": "2026-12-01"
     },
     {
+      "id": "E-lisbona-42-2027",
+      "nome": "EDP Lisbon Marathon",
+      "luogo": "Lisbona",
+      "paese": "Portogallo",
+      "data": "2027-10-09",
+      "distanza": "42",
+      "circuiti": [
+        "classics"
+      ],
+      "sito": "https://maratonaclubedeportugal.com/en/",
+      "iscrizione": "libera",
+      "notaIscrizione": "Iscrizioni 2027 non ancora aperte: c'è la lista d'attesa per essere avvisati (non riserva il posto); ci sono anche charity e agenzie di viaggio autorizzate.",
+      "racconto": "Si parte alle 8 da Carcavelos e si corre verso Lisbona sulla strada costiera dell'Atlantico e poi lungo il Tago, passando davanti alla Torre di Belém e al Monastero dei Jerónimos. L'arrivo è nella grande Praça do Comércio, affacciata sul fiume, su un percorso quasi tutto in piano.",
+      "verificato": "2027-01-01"
+    },
+    {
       "id": "E-chicago-42-2027",
       "nome": "Bank of America Chicago Marathon",
       "luogo": "Chicago",
@@ -557,9 +573,25 @@
       ],
       "sito": "https://www.nyrr.org/tcsnycmarathon",
       "iscrizione": "ballottaggio",
-      "notaIscrizione": "Ballottaggio generale atteso a inizio 2027, date non ancora pubblicate.",
+      "notaIscrizione": "Ballottaggio generale: domande dal 3 al 24 febbraio 2027, estrazione il 3 marzo 2027; restano tempi di qualificazione, charity e programma 9+1.",
       "racconto": "Dal 1976 la maratona attraversa tutti e cinque i quartieri di New York: si parte a Staten Island ai piedi del ponte di Verrazzano, poi Brooklyn, Queens e il Bronx, fino all'arrivo in Manhattan, dentro Central Park. Quasi 60.000 runner al via, la prima domenica di novembre.",
-      "verificato": "2026-10-18"
+      "verificato": "2027-01-01"
+    },
+    {
+      "id": "E-valencia-42-2027",
+      "nome": "Maratón Valencia Trinidad Alfonso Zurich",
+      "luogo": "Valencia",
+      "paese": "Spagna",
+      "data": "2027-12-05",
+      "distanza": "42",
+      "circuiti": [
+        "grandi"
+      ],
+      "sito": "https://www.valenciaciudaddelrunning.com/maraton/",
+      "iscrizione": "ballottaggio",
+      "notaIscrizione": "Iscrizione al sorteggio dal 15 al 21 dicembre 2026 (dopo il periodo riservato a chi ha corso il 2026), estrazione davanti al notaio il 12 gennaio 2027, esiti il 13 e iscrizione dei sorteggiati entro il 20 gennaio; a febbraio la lista d'attesa.",
+      "racconto": "Si parte dalla Plaça de la Marató per un percorso pianeggiante pensato per correre veloci, tra il Cabanyal e il centro storico, con il pubblico lungo le strade dall'inizio alla fine. L'arrivo è alla Città delle Arti e delle Scienze, su una passerella blu che galleggia sull'acqua.",
+      "verificato": "2027-01-01"
     }
   ]
 }
